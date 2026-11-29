@@ -1,0 +1,348 @@
+{
+  "date": "2026-11-29",
+  "updatedAt": "2026-11-29T07:30:00+01:00",
+  "une": {
+    "key": "monde",
+    "index": 0
+  },
+  "overview": [
+    "Russie et Ukraine ont de nouveau frappé leurs infrastructures énergétiques samedi 28 novembre ; les attaques russes ont tué au moins dix civils en Ukraine.",
+    "En Afghanistan, une explosion près d'une école d'Asadabad a tué au moins dix élèves ; à Gaza, deux employés de MSF ont été tués dans une frappe israélienne.",
+    "En France, environ 44 500 personnes ont manifesté samedi contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur.",
+    "Côté économie, le PIB saoudien a reculé de 3,8 % au troisième trimestre, et SAP envisagerait au moins 10 000 suppressions de postes, selon Bloomberg.",
+    "En Ligue 1, le PSG a battu Lorient (2-0) et le Lensois Abdallah Sima a marqué cinq buts à Angers."
+  ],
+  "overview_en": [
+    "Russia and Ukraine again struck each other's energy infrastructure on Saturday, November 28; Russian attacks killed at least ten civilians in Ukraine.",
+    "In Afghanistan, a blast next to a school in Asadabad killed at least ten students; in Gaza, two MSF staff were killed in an Israeli strike.",
+    "In France, some 44,500 people marched on Saturday against violence against women and the high cost of living, according to the Interior Ministry.",
+    "In the economy, Saudi GDP shrank 3.8% in the third quarter, and SAP is reportedly weighing at least 10,000 job cuts, according to Bloomberg.",
+    "In Ligue 1, PSG beat Lorient 2-0 and Lens striker Abdallah Sima scored five goals at Angers."
+  ],
+  "chiffres": [
+    {
+      "value": "44 500",
+      "label": "manifestants en France samedi contre les violences faites aux femmes et la vie chère, selon l'Intérieur",
+      "value_en": "44,500",
+      "label_en": "protesters in France on Saturday against violence against women and the high cost of living, per the Interior Ministry",
+      "key": "france"
+    },
+    {
+      "value": "−3,8 %",
+      "label": "recul du PIB réel de l'Arabie saoudite au troisième trimestre",
+      "value_en": "−3.8%",
+      "label_en": "drop in Saudi Arabia's real GDP in the third quarter",
+      "key": "eco"
+    },
+    {
+      "value": "10 000",
+      "label": "postes au moins que SAP envisagerait de supprimer, selon Bloomberg",
+      "value_en": "10,000",
+      "label_en": "jobs, at least, that SAP is reportedly weighing cutting, according to Bloomberg",
+      "key": "tech"
+    },
+    {
+      "value": "5",
+      "label": "buts d'Abdallah Sima lors de la victoire de Lens à Angers (5-2)",
+      "value_en": "5",
+      "label_en": "goals scored by Abdallah Sima in Lens's 5-2 win at Angers",
+      "key": "sport"
+    }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "Ukraine : nouvelles frappes croisées sur l'énergie, au moins dix civils tués",
+          "summary": "Samedi 28 novembre, la Russie a dit avoir touché une sous-station à Kyiv et une centrale thermique dans sa région. L'Ukraine a frappé une raffinerie dans la région de Rostov et deux sites pétroliers à Samara et au Bachkortostan. Les drones russes ont tué au moins dix civils, dont sept dans une entreprise de Nijyn.",
+          "why": "À l'entrée de l'hiver, la guerre de l'énergie pèse sur les civils ukrainiens et sur la sécurité énergétique de l'Europe.",
+          "en": {
+            "title": "Ukraine: fresh tit-for-tat energy strikes, at least ten civilians killed",
+            "summary": "On Saturday, November 28, Russia said it hit a substation in Kyiv and a thermal power station in the surrounding region. Ukraine struck a refinery in Russia's Rostov region and two oil facilities in Samara and Bashkortostan. Russian drones killed at least ten civilians, seven of them at a business in Nizhyn.",
+            "why": "As winter sets in, the energy war is hitting Ukrainian civilians and weighing on Europe's energy security."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+          "sourceDate": "2026-11-28",
+          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+          "lieu": {
+            "nom": "Nijyn, Ukraine",
+            "nom_en": "Nizhyn, Ukraine",
+            "lat": 51.05,
+            "lon": 31.89
+          }
+        },
+        {
+          "title": "Afghanistan : au moins dix élèves tués par une explosion près d'une école",
+          "summary": "Samedi 28 novembre, une explosion dans une maison voisine d'un collège d'Asadabad, dans la province de Kunar, a tué au moins dix élèves et blessé environ 110 personnes, selon le ministère de l'Intérieur. De la dynamite destinée à l'exploitation minière y était stockée ; les autorités évoquent une négligence.",
+          "en": {
+            "title": "Afghanistan: at least ten students killed in blast next to a school",
+            "summary": "On Saturday, November 28, an explosion in a house next to a middle school in Asadabad, Kunar province, killed at least ten students and injured about 110 people, according to the Interior Ministry. Dynamite for mining was stored there; officials blamed negligence."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "At least 10 students killed in blast beside school in Afghanistan’s Kunar",
+          "sourceDate": "2026-11-28",
+          "url": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region",
+          "lieu": {
+            "nom": "Asadabad, Afghanistan",
+            "nom_en": "Asadabad, Afghanistan",
+            "lat": 34.87,
+            "lon": 71.15
+          }
+        },
+        {
+          "title": "Gaza : deux employés de MSF tués dans une frappe israélienne",
+          "summary": "Deux gardiens d'une clinique de Médecins sans frontières à Gaza-ville ont été tués dans une frappe israélienne vendredi 27 novembre au soir. L'ONG compte 17 employés tués dans le territoire depuis octobre 2023. L'armée israélienne affirme ne pas avoir visé d'établissement de santé.",
+          "why": "La mort de soignants humanitaires relance les questions sur la protection des structures médicales à Gaza.",
+          "en": {
+            "title": "Gaza: two MSF staff killed in an Israeli strike",
+            "summary": "Two watchmen at a Doctors Without Borders (MSF) clinic in Gaza City were killed in an Israeli strike on the evening of Friday, November 27. The charity says 17 of its staff have been killed in the territory since October 2023. The Israeli military says it did not target a health facility.",
+            "why": "The deaths of humanitarian staff renew questions about the protection of medical facilities in Gaza."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Deux employés de Médecins sans frontières tués par une frappe israélienne à Gaza",
+          "sourceDate": "2026-11-28",
+          "url": "https://franceinfo.fr/monde/proche-orient/israel-palestine/deux-employes-de-medecins-sans-frontieres-tues-par-une-frappe-israelienne-a-gaza_8304309.html",
+          "lieu": {
+            "nom": "Gaza-ville, territoires palestiniens",
+            "nom_en": "Gaza City, Palestinian territories",
+            "lat": 31.5,
+            "lon": 34.47
+          }
+        },
+        {
+          "title": "Taïwan : le maire d'opposition de Taipei réélu",
+          "summary": "Le maire sortant de Taipei, Chiang Wan-an, du Kuomintang (opposition), a été réélu lors des élections locales du samedi 28 novembre. Son rival du Parti démocrate progressiste, au pouvoir, Puma Shen, a reconnu sa défaite dans la soirée.",
+          "en": {
+            "title": "Taiwan: Taipei's opposition mayor re-elected",
+            "summary": "Incumbent Taipei mayor Chiang Wan-an of the opposition Kuomintang was re-elected in local elections on Saturday, November 28. His rival from the ruling Democratic Progressive Party, Puma Shen, conceded defeat in the evening."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "Taiwan opposition party wins re-election in Taipei mayoral race",
+          "sourceDate": "2026-11-28",
+          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race",
+          "lieu": {
+            "nom": "Taipei, Taïwan",
+            "nom_en": "Taipei, Taiwan",
+            "lat": 25.03,
+            "lon": 121.57
+          }
+        },
+        {
+          "title": "Albanie : heurts à Tirana lors d'une manifestation antigouvernementale",
+          "summary": "Le jour de la fête de l'indépendance, samedi 28 novembre, des milliers de manifestants répondant à l'appel d'étudiants et de l'opposition se sont rassemblés à Tirana. La police a utilisé gaz lacrymogène et canons à eau face à des jets de pierres et de cocktails Molotov.",
+          "en": {
+            "title": "Albania: clashes in Tirana at an anti-government protest",
+            "summary": "On Independence Day, Saturday, November 28, thousands of protesters answering a call from students and the opposition rallied in Tirana. Police used tear gas and water cannon as protesters threw stones and Molotov cocktails."
+          },
+          "source": "France 24",
+          "sourceTitle": "Albanian police clash with anti-govt protesters in Tirana",
+          "sourceDate": "2026-11-28",
+          "url": "https://www.france24.com/en/live-news/20261128-albanian-police-clash-with-anti-govt-protesters-in-tirana",
+          "lieu": {
+            "nom": "Tirana, Albanie",
+            "nom_en": "Tirana, Albania",
+            "lat": 41.33,
+            "lon": 19.82
+          }
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "Environ 44 500 manifestants contre les violences faites aux femmes",
+          "summary": "Samedi 28 novembre, quelque 44 500 personnes ont défilé en France contre les violences faites aux femmes et contre la vie chère, selon le ministère de l'Intérieur.",
+          "why": "La mobilisation mêle revendications féministes et colère sociale face à la vie chère.",
+          "en": {
+            "title": "Some 44,500 march against violence against women",
+            "summary": "On Saturday, November 28, some 44,500 people marched across France against violence against women and the high cost of living, according to the Interior Ministry.",
+            "why": "The mobilisation combines feminist demands with social anger over the cost of living."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Manifestations : quelque 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
+          "sourceDate": "2026-11-28",
+          "url": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html"
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": [
+        {
+          "title": "Arabie saoudite : le PIB recule de 3,8 %, Riyad trie ses dépenses",
+          "summary": "Le PIB réel saoudien a reculé de 3,8 % au troisième trimestre, l'activité pétrolière chutant de 20,4 %. Le ministre de l'Économie, Faisal Alibrahim, a dit à CNBC que le plan Vision 2030 passe à des dépenses « au juste coût ». Plusieurs grands projets ont été réduits ou abandonnés.",
+          "why": "Le premier exportateur mondial de pétrole freine ses investissements géants, un signal pour les marchés de l'énergie et les entreprises européennes qui y travaillent.",
+          "en": {
+            "title": "Saudi Arabia: GDP falls 3.8% as Riyadh trims spending",
+            "summary": "Saudi real GDP shrank 3.8% in the third quarter, with oil activity down 20.4%. Economy Minister Faisal Alibrahim told CNBC that the Vision 2030 plan is shifting to spending \"at the right cost\". Several flagship projects have been scaled back or cut.",
+            "why": "The world's top oil exporter is slowing its giant investments, a signal for energy markets and for European firms working there."
+          },
+          "source": "CNBC",
+          "sourceTitle": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+          "sourceDate": "2026-11-28",
+          "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+          "lieu": {
+            "nom": "Arabie saoudite",
+            "nom_en": "Saudi Arabia",
+            "lat": 24.0,
+            "lon": 45.0,
+            "echelle": "pays"
+          }
+        },
+        {
+          "title": "Nigeria : la raffinerie Dangote attendue en Bourse le 1er décembre",
+          "summary": "La raffinerie Dangote, la plus grande d'Afrique, devrait faire ses débuts à la Bourse de Lagos le 1er décembre, selon plusieurs médias. L'offre aurait été sursouscrite ; d'après les calculs de Reuters, elle valorise l'entreprise à environ 47 milliards de dollars.",
+          "en": {
+            "title": "Nigeria: Dangote refinery expected to list on December 1",
+            "summary": "The Dangote refinery, Africa's largest, is expected to start trading on the Lagos stock exchange on December 1, according to several media reports. The offer was reportedly oversubscribed; Reuters calculations put the company's implied value at about $47 billion."
+          },
+          "source": "CNBC",
+          "sourceTitle": "Dangote IPO tests investor appetite for Africa’s biggest oil refinery",
+          "sourceDate": "2026-11-28",
+          "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
+          "lieu": {
+            "nom": "Lagos, Nigeria",
+            "nom_en": "Lagos, Nigeria",
+            "lat": 6.52,
+            "lon": 3.38
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": [
+        {
+          "title": "SAP envisagerait au moins 10 000 suppressions de postes pour l'IA",
+          "summary": "Selon Bloomberg, le groupe allemand de logiciels SAP prépare un plan d'au moins 10 000 suppressions de postes pour réorienter son activité vers l'intelligence artificielle. SAP, qui emploie plus de 110 000 personnes, affirme qu'aucune décision n'a été prise.",
+          "why": "Le premier éditeur de logiciels européen illustre la pression de l'IA sur l'emploi qualifié dans la tech.",
+          "en": {
+            "title": "SAP reportedly weighing at least 10,000 job cuts for AI",
+            "summary": "According to Bloomberg, German software group SAP is preparing a plan to cut at least 10,000 jobs as it reshapes its business around artificial intelligence. SAP, which employs more than 110,000 people, says no decision has been made.",
+            "why": "Europe's largest software company shows how AI is putting pressure on skilled tech jobs."
+          },
+          "source": "Euronews",
+          "sourceTitle": "German sofware giant SAP weighs at least 10,000 job cuts amid AI shift, reports say",
+          "sourceDate": "2026-11-27",
+          "url": "https://www.euronews.com/2026/11/27/german-sofware-giant-sap-weighs-at-least-10000-job-cuts-amid-ai-shift-reports-say"
+        },
+        {
+          "title": "Centres de données IA : les ouvriers du bâtiment manquent au Texas",
+          "summary": "À Abilene, au Texas, l'essor des centres de données pour l'IA attire les ouvriers qualifiés au détriment des constructeurs de logements. Selon l'organisation professionnelle ABC, le secteur doit recruter 349 000 travailleurs supplémentaires en 2026 pour suivre la demande.",
+          "en": {
+            "title": "AI data centers: construction workers in short supply in Texas",
+            "summary": "In Abilene, Texas, the AI data center boom is pulling skilled workers away from homebuilders. According to the trade group Associated Builders and Contractors, the industry needs 349,000 net new workers in 2026 to keep pace with demand."
+          },
+          "source": "CNBC",
+          "sourceTitle": "AI data center boom strains construction workers in Texas",
+          "sourceDate": "2026-11-28",
+          "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+          "lieu": {
+            "nom": "Abilene, États-Unis",
+            "nom_en": "Abilene, United States",
+            "lat": 32.45,
+            "lon": -99.73
+          }
+        }
+      ]
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": []
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": [
+        {
+          "title": "Iowa : pas de hausse du plomb dans l'eau après la détonation de l'armée",
+          "summary": "Les premiers résultats de l'Agence américaine de protection de l'environnement (EPA), publiés samedi 28 novembre, ne montrent pas de hausse du plomb dans les eaux qui alimentent la région de Middletown. L'armée y a fait exploser environ cinq tonnes d'azoture de plomb. Des experts jugent trop tôt pour conclure.",
+          "en": {
+            "title": "Iowa: no rise in lead in water after Army detonation",
+            "summary": "Initial results from the US Environmental Protection Agency (EPA), posted on Saturday, November 28, show no rise in lead in the waters supplying the Middletown area. The Army detonated about five tonnes of lead azide there. Experts say it is too early to draw conclusions."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "US environmental agency says no rise in contamination after Iowa detonation",
+          "sourceDate": "2026-11-28",
+          "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation",
+          "lieu": {
+            "nom": "Middletown, Iowa, États-Unis",
+            "nom_en": "Middletown, Iowa, United States",
+            "lat": 40.83,
+            "lon": -91.26
+          }
+        },
+        {
+          "title": "Vin et réchauffement : des panneaux solaires pour préserver le riesling",
+          "summary": "Depuis 2022, des chercheurs de l'université de Geisenheim, en Rhénanie, ont installé 552 panneaux solaires semi-transparents au-dessus de vignes de riesling. À l'ombre, le raisin mûrit plus lentement et garde son acidité, menacée par la hausse des températures.",
+          "en": {
+            "title": "Wine and warming: solar panels to preserve Riesling",
+            "summary": "Since 2022, researchers at Germany's Geisenheim University have installed 552 semi-transparent solar panels above Riesling vines. In the shade, the grapes ripen more slowly and keep their acidity, which rising temperatures threaten."
+          },
+          "source": "Euronews",
+          "sourceTitle": "Europe’s wines are losing their zing. Could solar panels help preserve their flavour?",
+          "sourceDate": "2026-11-29",
+          "url": "https://www.euronews.com/2026/11/29/europes-wines-are-losing-their-zing-could-solar-panels-help-preserve-their-flavour",
+          "lieu": {
+            "nom": "Geisenheim, Allemagne",
+            "nom_en": "Geisenheim, Germany",
+            "lat": 49.98,
+            "lon": 7.97
+          }
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Ligue 1 : cinq buts pour le Lensois Abdallah Sima à Angers",
+          "summary": "Samedi 28 novembre, Abdallah Sima a marqué les cinq buts de Lens, vainqueur 5-2 à Angers lors de la 12e journée. Il est le premier joueur à réussir un quintuplé en Ligue 1 depuis douze ans.",
+          "en": {
+            "title": "Ligue 1: five goals for Lens's Abdallah Sima at Angers",
+            "summary": "On Saturday, November 28, Abdallah Sima scored all five of Lens's goals in a 5-2 win at Angers on matchday 12. He is the first player to score five in a Ligue 1 game in twelve years."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Face à Angers, le Lensois Abdallah Sima devient le premier joueur à inscrire un quintuplé en Ligue 1 depuis douze ans",
+          "sourceDate": "2026-11-28",
+          "url": "https://www.franceinfo.fr/sports/foot/ligue-1/face-a-angers-le-lensois-abdallah-sima-devient-le-premier-joueur-a-inscrire-un-quintuple-en-ligue-1-depuis-douze-ans_8304984.html",
+          "lieu": {
+            "nom": "Angers, Maine-et-Loire",
+            "nom_en": "Angers, France",
+            "lat": 47.47,
+            "lon": -0.55
+          }
+        },
+        {
+          "title": "Ligue 1 : le PSG bat Lorient et conforte sa place de leader",
+          "summary": "Le Paris Saint-Germain a battu Lorient 2-0 samedi 28 novembre au Parc des Princes, grâce à Senny Mayulu et Ousmane Dembélé, et s'installe en tête du championnat.",
+          "en": {
+            "title": "Ligue 1: PSG beat Lorient to strengthen their lead",
+            "summary": "Paris Saint-Germain beat Lorient 2-0 on Saturday, November 28, at the Parc des Princes, with goals from Senny Mayulu and Ousmane Dembélé, and sit top of the league."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Le PSG s'envole en tête de la Ligue 1 grâce à sa victoire appliquée contre Lorient",
+          "sourceDate": "2026-11-28",
+          "url": "https://www.franceinfo.fr/sports/foot/psg/le-psg-s-envole-en-tete-de-la-ligue-1-grace-a-sa-victoire-appliquee-contre-lorient_8305119.html",
+          "lieu": {
+            "nom": "Paris",
+            "nom_en": "Paris, France",
+            "lat": 48.84,
+            "lon": 2.25
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
