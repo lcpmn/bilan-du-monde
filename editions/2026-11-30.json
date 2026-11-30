@@ -1,0 +1,275 @@
+{
+  "date": "2026-11-30",
+  "updatedAt": "2026-11-30T06:07:01+01:00",
+  "une": {
+    "key": "monde",
+    "index": 0
+  },
+  "overview": [
+    "En Espagne, Pedro Sánchez a reconnu dimanche sa défaite aux législatives anticipées : le Parti populaire arrive en tête et dispose d'une majorité absolue avec l'extrême droite de Vox.",
+    "Le procès de l'ancien président philippin Rodrigo Duterte, accusé de crimes contre l'humanité pour sa guerre contre la drogue, s'ouvre ce lundi devant la Cour pénale internationale à La Haye.",
+    "Israël a approuvé l'entrée dans Gaza d'un premier contingent pilote de la Force internationale de stabilisation, chargée de désarmer le Hamas.",
+    "En France, le Sénat a adopté la partie recettes du budget 2027, avant une semaine de négociations décisives pour Sébastien Lecornu.",
+    "L'Opep+ a reporté ses quotas de production pour 2027, tandis que l'activité manufacturière chinoise s'est encore contractée en novembre."
+  ],
+  "overview_en": [
+    "In Spain, Pedro Sánchez conceded defeat on Sunday in the snap general election: the People's Party came first and holds an absolute majority together with the far-right Vox.",
+    "The trial of former Philippine president Rodrigo Duterte, accused of crimes against humanity over his war on drugs, opens on Monday at the International Criminal Court in The Hague.",
+    "Israel approved the entry into Gaza of an initial pilot contingent of the International Stabilization Force, tasked with disarming Hamas.",
+    "In France, the Senate adopted the revenue section of the 2027 budget, ahead of a decisive week of negotiations for Prime Minister Sébastien Lecornu.",
+    "OPEC+ postponed its production quotas for 2027, while Chinese factory activity contracted again in November."
+  ],
+  "chiffres": [
+    {
+      "value": "132",
+      "label": "Sièges obtenus par le Parti populaire aux législatives espagnoles, contre 52 pour Vox",
+      "value_en": "132",
+      "label_en": "Seats won by the People's Party in Spain's general election, against 52 for Vox",
+      "key": "monde"
+    },
+    {
+      "value": "194",
+      "label": "Sénateurs ayant voté pour la partie recettes du budget 2027, contre 119",
+      "value_en": "194",
+      "label_en": "Senators who voted for the revenue section of the 2027 budget, against 119",
+      "key": "france"
+    },
+    {
+      "value": "49,4",
+      "label": "Indice PMI manufacturier officiel de la Chine en novembre, sous le seuil de 50",
+      "value_en": "49.4",
+      "label_en": "China's official manufacturing PMI in November, below the 50 mark",
+      "key": "eco"
+    },
+    {
+      "value": "500 000",
+      "label": "Vaccinations contre la grippe en moins chez les plus de 65 ans par rapport à 2025",
+      "value_en": "500,000",
+      "label_en": "Fewer flu vaccinations among over-65s than in 2025 at the same point",
+      "key": "sciences"
+    }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "Espagne : Sánchez battu, la droite majoritaire avec Vox",
+          "summary": "Aux législatives anticipées du dimanche 29 novembre, le Parti populaire d'Alberto Núñez Feijóo arrive en tête avec 132 sièges, selon les résultats provisoires. Avec les 52 sièges de Vox, il dépasse la majorité absolue de 176 députés. Pedro Sánchez a reconnu la victoire du PP ; aucun accord de gouvernement n'est encore annoncé.",
+          "why": "L'extrême droite pourrait désormais peser sur le gouvernement d'un grand voisin de la France, au cœur de l'Union européenne.",
+          "en": {
+            "title": "Spain: Sánchez defeated, right wins majority with Vox",
+            "summary": "In the snap general election on Sunday, November 29, Alberto Núñez Feijóo's People's Party (PP) came first with 132 seats, according to provisional results. Together with Vox's 52 seats, it clears the 176-seat absolute majority. Pedro Sánchez acknowledged the PP's victory; no government deal has been announced yet.",
+            "why": "The far right could now weigh on the government of one of France's large neighbours, at the heart of the European Union."
+          },
+          "source": "France 24",
+          "sourceTitle": "Élections en Espagne : la droite (PP) obtient la majorité absolue avec l'extrême droite de Vox",
+          "sourceDate": "2026-11-30",
+          "url": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal",
+          "lieu": {
+            "nom": "Madrid, Espagne",
+            "nom_en": "Madrid, Spain",
+            "lat": 40.42,
+            "lon": -3.7
+          }
+        },
+        {
+          "title": "CPI : ouverture du procès de Rodrigo Duterte à La Haye",
+          "summary": "Le procès de l'ancien président philippin s'ouvre ce lundi 30 novembre devant la Cour pénale internationale. Il est jugé pour trois chefs de crimes contre l'humanité, meurtres et tentatives de meurtre, liés à sa campagne antidrogue. Sa défense affirme qu'il n'a commis aucun crime contre l'humanité.",
+          "why": "Juger un ancien chef d'État met à l'épreuve la Cour pénale internationale, dont la France est membre.",
+          "en": {
+            "title": "ICC: Rodrigo Duterte's trial opens in The Hague",
+            "summary": "The trial of the former Philippine president opens on Monday, November 30, at the International Criminal Court. He faces three counts of crimes against humanity, murder and attempted murder, linked to his anti-drug campaign. His defence argues that he committed no crimes against humanity.",
+            "why": "Trying a former head of state is a test for the International Criminal Court, of which France is a member."
+          },
+          "source": "The Philippine Star",
+          "sourceTitle": "Duterte’s ICC trial begins",
+          "sourceDate": "2026-11-30",
+          "url": "https://www.philstar.com/headlines/2026/11/30/2573646/dutertes-icc-trial-begins",
+          "lieu": {
+            "nom": "La Haye, Pays-Bas",
+            "nom_en": "The Hague, Netherlands",
+            "lat": 52.08,
+            "lon": 4.3
+          }
+        },
+        {
+          "title": "Gaza : Israël autorise un premier contingent de la force internationale",
+          "summary": "Le cabinet de sécurité israélien a approuvé dimanche 29 novembre l'entrée dans Gaza d'un premier contingent pilote de la Force internationale de stabilisation. Selon le ministère israélien des Affaires étrangères, sa mission est de désarmer le Hamas. Ni la date d'arrivée, ni la taille, ni les pays participants n'ont été précisés.",
+          "en": {
+            "title": "Gaza: Israel clears first contingent of international force",
+            "summary": "Israel's security cabinet on Sunday, November 29, approved the entry into Gaza of an initial pilot contingent of the International Stabilization Force. According to Israel's foreign ministry, its mission is to disarm Hamas. Neither the arrival date, the size nor the participating countries have been specified."
+          },
+          "source": "CNBC",
+          "sourceTitle": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+          "sourceDate": "2026-11-29",
+          "url": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+          "lieu": {
+            "nom": "Bande de Gaza",
+            "nom_en": "Gaza Strip",
+            "lat": 31.4,
+            "lon": 34.4,
+            "echelle": "region"
+          }
+        },
+        {
+          "title": "Arabie saoudite : les Houthis visent Djeddah, le Pakistan envoie des troupes",
+          "summary": "Les rebelles houthis du Yémen affirment avoir frappé le port de Djeddah ainsi que des sites gaziers et militaires saoudiens, ce que Riyad n'a pas confirmé. La coalition dirigée par l'Arabie saoudite dit avoir intercepté des missiles et un drone. Le Pakistan a annoncé l'envoi d'un nombre non précisé de soldats dans le royaume.",
+          "en": {
+            "title": "Saudi Arabia: Houthis target Jeddah, Pakistan sends troops",
+            "summary": "Yemen's Houthi rebels say they struck the port of Jeddah as well as Saudi gas and military sites, which Riyadh has not confirmed. The Saudi-led coalition says it intercepted missiles and a drone. Pakistan announced it is sending an unspecified number of troops to the kingdom."
+          },
+          "source": "The New Arab",
+          "sourceTitle": "Saudi-Houthi fighting continues, Pakistan to send troops",
+          "url": "https://www.newarab.com/news/saudi-houthi-fighting-continues-pakistan-send-troops"
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "Budget 2027 : le Sénat adopte la partie recettes",
+          "summary": "Dimanche 29 novembre, les sénateurs ont adopté par 194 voix contre 119 la partie recettes du budget de l'État, après l'avoir modifiée. Le texte vise un déficit ramené à 5 % du PIB en 2027. Un vote négatif aurait signé son rejet définitif, les députés l'ayant rejeté début novembre.",
+          "why": "Le gouvernement gagne du temps, mais Sébastien Lecornu doit trouver cette semaine un compromis avec les groupes parlementaires pour faire voter le budget.",
+          "en": {
+            "title": "2027 budget: French Senate adopts the revenue section",
+            "summary": "On Sunday, November 29, senators adopted the revenue section of the state budget by 194 votes to 119, after amending it. The bill aims to bring the deficit down to 5% of GDP in 2027. A no vote would have meant its final rejection, since the National Assembly rejected it in early November.",
+            "why": "The government buys time, but Prime Minister Sébastien Lecornu must find a compromise with parliamentary groups this week to get the budget passed."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Le Sénat approuve la partie \"recettes\" du budget 2027, avant une semaine de négociations politiques pour trouver un compromis",
+          "sourceDate": "2026-11-29",
+          "url": "https://www.franceinfo.fr/economie/budget/le-senat-donne-un-premier-feu-vert-au-budget-a-l-aube-d-une-semaine-de-negociations-politiques-pour-trouver-un-compromis_8306064.html",
+          "lieu": {
+            "nom": "Paris",
+            "nom_en": "Paris, France",
+            "lat": 48.85,
+            "lon": 2.34
+          }
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": [
+        {
+          "title": "Pétrole : l'Opep+ repousse ses quotas de production pour 2027",
+          "summary": "Les principaux membres de l'Opep+ ont terminé leur réunion du dimanche 29 novembre sans annoncer leurs objectifs de production pour 2027. Ils ont mis en garde contre les perturbations persistantes des flux énergétiques mondiaux, notamment sur les routes maritimes.",
+          "why": "Les décisions de l'Opep+ pèsent sur le prix du baril, donc sur les prix de l'essence et du fioul en France.",
+          "en": {
+            "title": "Oil: OPEC+ puts off its 2027 production quotas",
+            "summary": "OPEC+'s main members ended their meeting on Sunday, November 29, without announcing their production targets for 2027. They warned of ongoing disruption to global energy flows, notably on shipping routes.",
+            "why": "OPEC+ decisions weigh on crude prices, and therefore on petrol and heating-oil prices in France."
+          },
+          "source": "US News (AP)",
+          "sourceTitle": "Major OPEC+ Members End Meeting Without Disclosing 2027 Production Targets",
+          "sourceDate": "2026-11-29",
+          "url": "https://www.usnews.com/news/business/articles/2026-11-29/major-opec-members-end-meeting-without-disclosing-2027-production-targets"
+        },
+        {
+          "title": "Chine : l'activité industrielle se contracte encore en novembre",
+          "summary": "L'indice PMI manufacturier officiel chinois est passé de 49,3 en octobre à 49,4 en novembre, toujours sous le seuil de 50 qui sépare contraction et expansion. Les nouvelles commandes à l'export ont reculé pour le deuxième mois consécutif.",
+          "en": {
+            "title": "China: factory activity contracts again in November",
+            "summary": "China's official manufacturing PMI edged up from 49.3 in October to 49.4 in November, still below the 50 mark separating contraction from expansion. New export orders fell for a second straight month."
+          },
+          "source": "Investing.com",
+          "sourceTitle": "China factory activity contracts for second month as composite gauge returns to 50",
+          "url": "https://www.investing.com/news/economic-indicators/china-factory-activity-contracts-for-second-month-as-composite-gauge-returns-to-50-5054809",
+          "lieu": {
+            "nom": "Chine",
+            "nom_en": "China",
+            "lat": 35.0,
+            "lon": 105.0,
+            "echelle": "pays"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": []
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": [
+        {
+          "title": "Grippe : 500 000 vaccinations en moins chez les plus de 65 ans",
+          "summary": "Selon franceinfo, la campagne de vaccination contre la grippe compte 500 000 vaccinations en moins chez les plus de 65 ans qu'en 2025 à la même période. La moitié des régions sont en phase pré-épidémique.",
+          "why": "Les plus de 65 ans sont les plus exposés aux formes graves de grippe, et le retard de vaccination intervient à l'approche de l'épidémie.",
+          "en": {
+            "title": "Flu: 500,000 fewer vaccinations among over-65s",
+            "summary": "According to franceinfo, the flu vaccination campaign has recorded 500,000 fewer vaccinations among people over 65 than in 2025 at the same point. Half of France's regions are in a pre-epidemic phase.",
+            "why": "People over 65 are the most exposed to severe flu, and the vaccination shortfall comes as the epidemic approaches."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "INFO FRANCEINFO. Grippe : 500 000 vaccinations en moins chez les plus de 65 ans par rapport à l'année 2025 à la même période",
+          "sourceDate": "2026-11-30",
+          "url": "https://www.franceinfo.fr/sante/maladie/grippe/info-franceinfo-grippe-500-000-vaccinations-en-moins-chez-les-plus-de-65-ans-par-rapport-a-l-annee-2025-a-la-meme-periode_8305998.html",
+          "lieu": {
+            "nom": "France",
+            "nom_en": "France",
+            "lat": 46.6,
+            "lon": 2.4,
+            "echelle": "pays"
+          }
+        }
+      ]
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": []
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Ligue 1 : l'OM s'impose à Auxerre et monte sur le podium",
+          "summary": "Dimanche 29 novembre, Marseille a battu Auxerre 2-0 lors de la 12e journée. Amine Gouiri a ouvert le score dès la 5e minute, puis Igor Paixão a doublé la mise sur penalty juste avant la pause. L'OM remonte provisoirement à la troisième place avec 21 points.",
+          "en": {
+            "title": "Ligue 1: Marseille win at Auxerre and climb onto the podium",
+            "summary": "On Sunday, November 29, Marseille beat Auxerre 2-0 in the 12th round. Amine Gouiri opened the scoring in the 5th minute, then Igor Paixão doubled the lead from the penalty spot just before half-time. Marseille move up provisionally to third place on 21 points."
+          },
+          "source": "Ouest-France",
+          "sourceTitle": "Ligue 1 - Les notes de AJ Auxerre - OM : les Marseillais renouent avec le succès en championnat et retrouvent provisoirement le podium",
+          "sourceDate": "2026-11-29",
+          "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-aj-auxerre-om-les-marseillais-renouent-avec-le-succes-en-championnat-et-retrouvent-provisoirement-le-podium-547450.html",
+          "lieu": {
+            "nom": "Auxerre, Yonne",
+            "nom_en": "Auxerre, France",
+            "lat": 47.8,
+            "lon": 3.57
+          }
+        },
+        {
+          "title": "Ligue 1 : Monaco renverse Lyon au Groupama Stadium",
+          "summary": "Menée après un but de Keito Nakamura, Monaco s'est imposée 3-1 à Lyon dimanche 29 novembre grâce à Matthis Abline, Vanderson et Folarin Balogun, auteur du troisième but dans le temps additionnel.",
+          "en": {
+            "title": "Ligue 1: Monaco come from behind to beat Lyon",
+            "summary": "After falling behind to a Keito Nakamura goal, Monaco won 3-1 at Lyon on Sunday, November 29, thanks to Matthis Abline, Vanderson and Folarin Balogun, who scored the third goal in stoppage time."
+          },
+          "source": "Lyonfoot",
+          "sourceTitle": "OL-Monaco : Lyon relance un adversaire malade (1-3)",
+          "sourceDate": "2026-11-29",
+          "url": "https://www.lyonfoot.com/article/14981/ol-monaco-lyon-relance-un-adversaire-malade-1-3",
+          "lieu": {
+            "nom": "Décines-Charpieu, Rhône",
+            "nom_en": "Décines-Charpieu, France",
+            "lat": 45.77,
+            "lon": 4.98
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
