@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T10:23:00+01:00",
+  "une": { "key": "france", "index": 0 },
+  "overview": [
+    "Nicolas Sarkozy a été condamné en appel lundi 30 novembre à cinq ans de prison pour association de malfaiteurs dans l'affaire du financement libyen ; il se pourvoit en cassation.",
+    "L'Estonie a commencé lundi à fermer ses points de passage avec la Russie, qu'elle accuse d'une tentative d'incendie contre une usine de drones.",
+    "Le Liban a arrêté un général syrien recherché par la France pour les attaques chimiques de la Ghouta en 2013.",
+    "Neuf pays ont signé au Luxembourg la charte d'une banque internationale dédiée au financement de la défense.",
+    "En République démocratique du Congo, l'épidémie d'Ebola a fait plus de 6 000 morts depuis mai."
+  ],
+  "overview_en": [
+    "Nicolas Sarkozy was sentenced on appeal on Monday, November 30, to five years in prison for criminal conspiracy in the Libyan financing case; he is appealing to France's top court.",
+    "Estonia began closing its border crossings with Russia on Monday, accusing Moscow of an attempted arson attack on a drone factory.",
+    "Lebanon arrested a Syrian general wanted by France over the 2013 chemical attacks in Ghouta.",
+    "Nine countries signed in Luxembourg the charter of an international bank dedicated to financing defence.",
+    "In the Democratic Republic of Congo, the Ebola outbreak has killed more than 6,000 people since May."
+  ],
+  "chiffres": [
+    { "value": "5 ans", "label": "Peine de prison infligée en appel à Nicolas Sarkozy dans l'affaire libyenne", "value_en": "5 years", "label_en": "Prison sentence handed to Nicolas Sarkozy on appeal in the Libyan case", "key": "france" },
+    { "value": "6 025", "label": "Morts d'Ebola en RD Congo depuis mai, pour 12 254 cas", "value_en": "6,025", "label_en": "Ebola deaths in DR Congo since May, out of 12,254 cases", "key": "sciences" },
+    { "value": "47,4 %", "label": "Part des personnes diagnostiquées du VIH en Europe en 2025 qui l'ont été tardivement", "value_en": "47.4%", "label_en": "Share of people diagnosed with HIV in Europe in 2025 who were diagnosed late", "key": "sciences" },
+    { "value": "4 Md€", "label": "Capital réuni d'emblée par la nouvelle banque de défense, loin des 20 milliards visés", "value_en": "€4bn", "label_en": "Capital secured upfront by the new defence bank, far short of the €20bn target", "key": "eco" }
+  ],
+  "categories": [
+    { "key": "monde", "name": "International", "items": [
+      {
+        "title": "L'Estonie ferme sa frontière avec la Russie",
+        "summary": "L'Estonie a fermé lundi 30 novembre le point de passage de Narva vers la Russie, les autres devant suivre mardi, pour au moins six mois. Tallinn accuse l'armée russe d'une tentative d'incendie contre une usine de drones. Le fret ferroviaire continue sous contrôle douanier strict.",
+        "why": "Un pays de l'Union européenne et de l'Otan coupe ses liaisons terrestres avec la Russie, signe d'une montée des tensions sur le flanc est de l'Europe.",
+        "en": {
+          "title": "Estonia closes its border with Russia",
+          "summary": "On Monday, November 30, Estonia closed the Narva crossing into Russia, with the others due to follow on Tuesday, for at least six months. Tallinn accuses the Russian military of an attempted arson attack on a drone factory. Rail freight continues under strict customs controls.",
+          "why": "An EU and NATO member is cutting its land links with Russia, a sign of rising tension on Europe's eastern flank."
+        },
+        "source": "Al Jazeera",
+        "sourceTitle": "Estonia closes border with Russia, alleging sabotage amid Ukraine war",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift",
+        "lieu": { "nom": "Narva, Estonie", "nom_en": "Narva, Estonia", "lat": 59.38, "lon": 28.19 }
+      },
+      {
+        "title": "Gaza : Israël signe l'accord sur la force internationale",
+        "summary": "Israël a approuvé et signé l'accord sur le statut de la Force internationale de stabilisation, selon l'émissaire du Conseil de la paix Nickolay Mladenov, qui a briefé Donald Trump lundi. Des accords de participation ont été conclus avec le Maroc, le Kosovo et l'Albanie. Israël a approuvé un déploiement « pilote », dont la mission est de désarmer le Hamas.",
+        "en": {
+          "title": "Gaza: Israel signs agreement on international force",
+          "summary": "Israel has approved and signed the status agreement for the International Stabilization Force, according to Board of Peace envoy Nickolay Mladenov, who briefed Donald Trump on Monday. Participation agreements have been concluded with Morocco, Kosovo and Albania. Israel approved a \"pilot\" deployment whose mission is to disarm Hamas."
+        },
+        "source": "Al Jazeera",
+        "sourceTitle": "Board of Peace officials brief Trump on Gaza stabilisation force",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force",
+        "lieu": { "nom": "Gaza", "nom_en": "Gaza", "lat": 31.5, "lon": 34.47, "echelle": "region" }
+      },
+      {
+        "title": "Le Liban arrête un général syrien recherché par la France",
+        "summary": "Le Liban a arrêté Bassam al-Hassan, général syrien à la retraite et ancien conseiller de Bachar al-Assad, à la suite d'une demande d'Interpol liée à un mandat d'arrêt français. Les juges français l'accusent de complicité de crimes contre l'humanité pour les attaques chimiques d'août 2013 dans la Ghouta. Un haut responsable libanais a indiqué qu'il serait extradé vers la France.",
+        "why": "Une extradition permettrait à la justice française de juger un haut responsable du régime Assad pour l'une des pires attaques chimiques du conflit syrien.",
+        "en": {
+          "title": "Lebanon arrests Syrian general wanted by France",
+          "summary": "Lebanon arrested Bassam al-Hassan, a retired Syrian general and former adviser to Bashar al-Assad, following an Interpol request linked to a French arrest warrant. French judges accuse him of complicity in crimes against humanity over the August 2013 chemical attacks in Ghouta. A senior Lebanese official said he would be extradited to France.",
+          "why": "An extradition would allow French courts to try a senior Assad regime official over one of the worst chemical attacks of the Syrian conflict."
+        },
+        "source": "Al Jazeera",
+        "sourceTitle": "Lebanon arrests Syrian general wanted by France over 2013 chemical attacks",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks",
+        "lieu": { "nom": "Beyrouth, Liban", "nom_en": "Beirut, Lebanon", "lat": 33.89, "lon": 35.5 }
+      },
+      {
+        "title": "Pologne : le président bloque l'assouplissement de l'IVG",
+        "summary": "Le président polonais Karol Nawrocki a mis son veto à deux lois : l'une autorisait l'avortement en cas de malformation du fœtus, l'autre supprimait les sanctions pour l'aide à l'avortement. La coalition de Donald Tusk n'a pas la majorité des trois cinquièmes nécessaire pour passer outre.",
+        "en": {
+          "title": "Poland: president blocks easing of abortion rules",
+          "summary": "Polish President Karol Nawrocki vetoed two bills: one would have allowed abortion in cases of foetal abnormalities, the other removed penalties for helping someone obtain an abortion. Donald Tusk's coalition lacks the three-fifths majority needed to override the veto."
+        },
+        "source": "Al Jazeera",
+        "sourceTitle": "Poland's president blocks bid to ease restrictions on abortion",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion",
+        "lieu": { "nom": "Varsovie, Pologne", "nom_en": "Warsaw, Poland", "lat": 52.23, "lon": 21.01 }
+      }
+    ] },
+    { "key": "france", "name": "France", "items": [
+      {
+        "title": "Sarkozy condamné en appel à cinq ans de prison",
+        "summary": "La cour d'appel de Paris a condamné lundi 30 novembre Nicolas Sarkozy à cinq ans de prison pour association de malfaiteurs dans l'affaire du financement libyen de sa campagne de 2007, avec 100 000 euros d'amende et cinq ans de privation du droit de vote. Il se pourvoit en cassation, un recours suspensif qui lui évite pour l'instant la prison. Claude Guéant écope de cinq ans et Brice Hortefeux de deux ans.",
+        "why": "La justice confirme en appel une peine de prison contre un ancien président de la République, qui conteste encore sa condamnation devant la Cour de cassation.",
+        "en": {
+          "title": "Sarkozy sentenced on appeal to five years in prison",
+          "summary": "On Monday, November 30, the Paris appeals court sentenced Nicolas Sarkozy to five years in prison for criminal conspiracy in the case over Libyan financing of his 2007 campaign, along with a €100,000 fine and five years' loss of voting rights. He is appealing to the Court of Cassation, France's top court, which suspends the sentence for now and keeps him out of prison. Claude Guéant received five years and Brice Hortefeux two years.",
+          "why": "The courts have confirmed on appeal a prison sentence for a former French president, who is still challenging his conviction before the Court of Cassation."
+        },
+        "source": "Public Sénat",
+        "sourceTitle": "Affaire du financement libyen : condamné à cinq ans de prison en appel, Nicolas Sarkozy se pourvoit en cassation",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel",
+        "lieu": { "nom": "Paris", "nom_en": "Paris, France", "lat": 48.86, "lon": 2.35 }
+      },
+      {
+        "title": "L'eurodéputée Rima Hassan condamnée pour apologie du terrorisme",
+        "summary": "Le tribunal de Paris a condamné lundi l'eurodéputée Rima Hassan à six mois de prison avec sursis pour apologie du terrorisme, en raison d'un message publié sur X en mars citant l'auteur d'un attentat de 1972. Le parquet avait requis dix mois avec sursis et deux ans d'inéligibilité. Son avocat estime que la décision peut être contestée.",
+        "en": {
+          "title": "MEP Rima Hassan convicted of glorifying terrorism",
+          "summary": "On Monday a Paris court gave MEP Rima Hassan a six-month suspended prison sentence for glorifying terrorism, over a post on X in March quoting the perpetrator of a 1972 attack. Prosecutors had sought a ten-month suspended sentence and two years' ineligibility. Her lawyer says the ruling can be challenged."
+        },
+        "source": "Al Jazeera",
+        "sourceTitle": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism",
+        "lieu": { "nom": "Paris", "nom_en": "Paris, France", "lat": 48.86, "lon": 2.35 }
+      }
+    ] },
+    { "key": "eco", "name": "Économie & marchés", "items": [
+      {
+        "title": "Neuf pays créent une banque internationale de la défense",
+        "summary": "Le Canada, l'Albanie, la Belgique, la Grèce, la Lettonie, le Luxembourg, la Roumanie, la Turquie et l'Ukraine ont signé lundi au Luxembourg la charte de la Banque pour la défense, la sécurité et la résilience. Elle a réuni environ 4 milliards d'euros d'emblée, loin des 20 milliards de capital visés. Le Royaume-Uni s'est exclu ; la France n'en fait pas partie.",
+        "why": "L'Europe cherche à financer son réarmement, mais l'absence des grandes puissances militaires du continent limite la portée de cette nouvelle banque.",
+        "en": {
+          "title": "Nine countries set up an international defence bank",
+          "summary": "Canada, Albania, Belgium, Greece, Latvia, Luxembourg, Romania, Turkey and Ukraine signed the charter of the Defence, Security and Resilience Bank in Luxembourg on Monday. It has secured about €4 billion upfront, far short of its €20 billion capital target. The United Kingdom has ruled itself out; France is not among the members.",
+          "why": "Europe is looking for ways to finance its rearmament, but the absence of the continent's main military powers limits the new bank's reach."
+        },
+        "source": "Al Jazeera",
+        "sourceTitle": "Nine nations sign charter for world’s first global defence bank",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank",
+        "lieu": { "nom": "Luxembourg", "nom_en": "Luxembourg", "lat": 49.61, "lon": 6.13 }
+      },
+      {
+        "title": "Le CAC 40 termine novembre quasi stable",
+        "summary": "La Bourse de Paris a fini lundi 30 novembre en léger repli : le CAC 40 a cédé 0,07 % à 8 150,11 points. Les places européennes ont terminé sans direction claire.",
+        "en": {
+          "title": "CAC 40 ends November almost flat",
+          "summary": "The Paris stock exchange closed slightly lower on Monday, November 30: the CAC 40 lost 0.07% to 8,150.11 points. European markets ended without a clear direction."
+        },
+        "source": "Boursorama (Reuters)",
+        "sourceTitle": "L'Europe finit dans le désordre à la veille de l'audition de Nvidia",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-desordre-a-la-veille-de-l-audition-de-nvidia-fcd5bc3e2d0a3c21baa596904bc21d40",
+        "lieu": { "nom": "Paris", "nom_en": "Paris, France", "lat": 48.86, "lon": 2.35 }
+      }
+    ] },
+    { "key": "tech", "name": "Tech & IA", "items": [
+      {
+        "title": "En Europe, les centres de données se heurtent aux riverains",
+        "summary": "L'essor des centres de données suscite une opposition croissante en Europe. En Irlande, ils représentaient l'an dernier 23 % de la consommation d'électricité mesurée, contre 5 % en 2015 ; en Finlande, environ 3 000 personnes ont manifesté. En France, le maire et quatre conseillers municipaux d'une commune ont démissionné en septembre face à un projet de Google.",
+        "why": "L'Union européenne veut tripler ses capacités en sept ans, mais la consommation d'électricité et d'eau devient un enjeu local, y compris en France.",
+        "en": {
+          "title": "Across Europe, data centres meet local resistance",
+          "summary": "The boom in data centres is facing growing opposition in Europe. In Ireland they accounted last year for 23% of metered electricity consumption, up from 5% in 2015; in Finland, about 3,000 people demonstrated. In France, the mayor and four municipal councillors of one town resigned in September over Google's plans.",
+          "why": "The EU wants to triple its capacity within seven years, but electricity and water use is becoming a local issue, including in France."
+        },
+        "source": "Euronews",
+        "sourceTitle": "Europe’s data centre boom faces growing backlash from local communities",
+        "sourceDate": "2026-11-30",
+        "url": "https://euronews.com/2026/11/30/europes-data-centre-boom-faces-growing-backlash-from-local-communities"
+      }
+    ] },
+    { "key": "sciences", "name": "Sciences & santé", "items": [
+      {
+        "title": "Ebola : plus de 6 000 morts en RD Congo",
+        "summary": "Depuis mai, l'épidémie d'Ebola en République démocratique du Congo a fait 12 254 cas et 6 025 morts, selon les autorités congolaises, soit une létalité d'environ 50 %. Les violences armées dans l'est du pays freinent la riposte ; des essais de deux vaccins expérimentaux devaient y commencer lundi.",
+        "why": "Avec une létalité d'environ 50 %, l'épidémie progresse dans une région où les conflits entravent la riposte sanitaire.",
+        "en": {
+          "title": "Ebola: more than 6,000 dead in DR Congo",
+          "summary": "Since May, the Ebola outbreak in the Democratic Republic of Congo has caused 12,254 cases and 6,025 deaths, according to Congolese authorities, a fatality rate of around 50%. Armed violence in the east of the country is hampering the response; trials of two experimental vaccines were due to begin there on Monday.",
+          "why": "With a fatality rate of around 50%, the outbreak is spreading in a region where conflict is obstructing the health response."
+        },
+        "source": "Euronews",
+        "sourceTitle": "Ebola outbreak kills more than 6,000 in DR Congo as violence slows response",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.euronews.com/2026/11/30/ebola-outbreak-kills-more-than-6000-in-dr-congo-as-violence-slows-response"
+      },
+      {
+        "title": "VIH : près d'un diagnostic sur deux trop tardif en Europe",
+        "summary": "En 2025, 47,4 % des personnes diagnostiquées du VIH en Europe l'ont été tardivement, selon un rapport de l'OMS et de l'ECDC publié avant la Journée mondiale du sida du 1er décembre. Environ 23 600 diagnostics ont été recensés dans l'UE, en Islande, au Liechtenstein et en Norvège.",
+        "en": {
+          "title": "HIV: nearly one in two diagnoses comes too late in Europe",
+          "summary": "In 2025, 47.4% of people diagnosed with HIV in Europe were diagnosed late, according to a WHO and ECDC report published ahead of World AIDS Day on December 1. About 23,600 diagnoses were recorded in the EU, Iceland, Liechtenstein and Norway."
+        },
+        "source": "Euronews",
+        "sourceTitle": "Nearly half of people with HIV in Europe are diagnosed late, report warns",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.euronews.com/2026/11/30/nearly-half-of-people-with-hiv-in-europe-are-diagnosed-late-report-warns"
+      }
+    ] },
+    { "key": "climat", "name": "Climat & environnement", "items": [
+      {
+        "title": "Un « super El Niño » pourrait apporter un hiver glacial en Allemagne",
+        "summary": "Des experts n'excluent pas des températures jusqu'à −30 °C en Allemagne cet hiver, sous l'effet combiné d'un « super El Niño » et d'un vortex polaire perturbé. Le phénomène doit culminer vers le tournant de l'année ; l'agence américaine NOAA estime à environ 60 % la probabilité de l'épisode le plus fort depuis 1950.",
+        "en": {
+          "title": "A 'super El Niño' could bring a freezing winter to Germany",
+          "summary": "Experts do not rule out temperatures as low as −30°C in Germany this winter, from the combined effect of a \"super El Niño\" and a disrupted polar vortex. The phenomenon is expected to peak around the turn of the year; the US agency NOAA puts the odds of the strongest event since 1950 at about 60%."
+        },
+        "source": "Euronews",
+        "sourceTitle": "Germany braces for potential -30°C winter as 'Super El Niño' threatens to disrupt polar vortex",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.euronews.com/2026/11/30/germany-braces-for-potential-30c-winter-as-super-el-nino-threatens-to-disrupt-polar-vortex",
+        "lieu": { "nom": "Allemagne", "nom_en": "Germany", "lat": 51.2, "lon": 10.4, "echelle": "pays" }
+      },
+      {
+        "title": "Espagne : la droite veut revenir sur la sortie du nucléaire",
+        "summary": "Vainqueur des législatives avec 132 sièges, le Parti populaire promet d'engager dans ses 100 premiers jours le démantèlement du calendrier de fermeture des centrales nucléaires, prévue d'ici 2035. Il propose aussi de supprimer la taxe de 7 % sur la production d'électricité.",
+        "why": "Le virage espagnol pourrait renforcer le camp pronucléaire en Europe, aux côtés de la France, dans les débats sur l'énergie et le climat.",
+        "en": {
+          "title": "Spain: the right wants to reverse the nuclear phase-out",
+          "summary": "Having won the general election with 132 seats, the People's Party promises to begin dismantling, within its first 100 days, the timetable for closing nuclear plants, planned by 2035. It also proposes scrapping the 7% tax on electricity generation.",
+          "why": "Spain's shift could strengthen the pro-nuclear camp in Europe, alongside France, in energy and climate debates."
+        },
+        "source": "Euronews",
+        "sourceTitle": "Spain's shift to the right opens new front in EU climate battle",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.euronews.com/2026/11/30/spains-shift-to-the-right-opens-new-front-in-eu-climate-battle",
+        "lieu": { "nom": "Madrid, Espagne", "nom_en": "Madrid, Spain", "lat": 40.42, "lon": -3.7 }
+      },
+      {
+        "title": "Kenya : le directeur d'une réserve arrêté pour détention d'ivoire",
+        "summary": "Justin Heath, directeur de la réserve d'Ol Pejeta, a été arrêté pour détention illégale de trophées d'animaux sauvages et de munitions. Les enquêteurs ont trouvé deux défenses de 31 et 28 kg, une peau de lion et des armes non déclarées. Il quitte ses fonctions le 1er décembre.",
+        "en": {
+          "title": "Kenya: reserve chief arrested for possessing ivory",
+          "summary": "Justin Heath, head of the Ol Pejeta Conservancy, was arrested for illegal possession of wildlife trophies and ammunition. Investigators found two tusks weighing 31 and 28 kg, a lion skin and undeclared weapons. He steps down on December 1."
+        },
+        "source": "Al Jazeera",
+        "sourceTitle": "Kenyan conservationist arrested after search reveals guns, tusks and skins",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins",
+        "lieu": { "nom": "Ol Pejeta, Kenya", "nom_en": "Ol Pejeta, Kenya", "lat": 0.0, "lon": 36.9, "echelle": "region" }
+      }
+    ] },
+    { "key": "sport", "name": "Sport", "items": [
+      {
+        "title": "Tennis : l'Italie remporte une quatrième Coupe Davis d'affilée",
+        "summary": "À Bologne, l'Italie a battu l'Espagne de Carlos Alcaraz en finale de la Coupe Davis, grâce notamment à Lorenzo Musetti, victorieux en simple puis en double avec Andrea Vavassori. C'est le premier pays à gagner quatre éditions de suite depuis les États-Unis (1968-1972).",
+        "en": {
+          "title": "Tennis: Italy win a fourth straight Davis Cup",
+          "summary": "In Bologna, Italy beat Carlos Alcaraz's Spain in the Davis Cup final, led by Lorenzo Musetti, who won his singles and then the doubles with Andrea Vavassori. Italy are the first nation to win four in a row since the United States (1968-1972)."
+        },
+        "source": "Al Jazeera",
+        "sourceTitle": "Musetti guides Italy past Alcaraz's Spain to fourth straight Davis Cup win",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win",
+        "lieu": { "nom": "Bologne, Italie", "nom_en": "Bologna, Italy", "lat": 44.49, "lon": 11.34 }
+      },
+      {
+        "title": "Premier League : Arsenal et Manchester City dos à dos (2-2)",
+        "summary": "Arsenal et Manchester City ont fait match nul 2-2 dimanche 29 novembre à l'Emirates. City conteste un penalty refusé en fin de match pour une main de Viktor Gyökeres. Arsenal reste en tête avec 29 points en 12 matches, six de plus que City.",
+        "en": {
+          "title": "Premier League: Arsenal and Manchester City draw 2-2",
+          "summary": "Arsenal and Manchester City drew 2-2 at the Emirates on Sunday, November 29. City dispute a late penalty decision after a handball by Viktor Gyökeres. Arsenal stay top with 29 points from 12 games, six ahead of City."
+        },
+        "source": "Al Jazeera",
+        "sourceTitle": "What was the Arsenal vs Man City handball controversy in the Premier League?",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league",
+        "lieu": { "nom": "Londres, Royaume-Uni", "nom_en": "London, United Kingdom", "lat": 51.55, "lon": -0.11 }
+      },
+      {
+        "title": "Athlétisme : dos Santos et Russell athlètes de l'année",
+        "summary": "Le Brésilien Alison dos Santos (400 m haies) et l'Américaine Masai Russell (100 m haies), tous deux invaincus dans leur discipline et recordmen du monde cette saison, ont été désignés athlètes de l'année par World Athletics.",
+        "en": {
+          "title": "Athletics: dos Santos and Russell named athletes of the year",
+          "summary": "Brazil's Alison dos Santos (400m hurdles) and America's Masai Russell (100m hurdles), both unbeaten in their events and world record holders this season, were named athletes of the year by World Athletics."
+        },
+        "source": "Al Jazeera",
+        "sourceTitle": "Record-breaking dos Santos, Russell named World Athletes of the Year",
+        "sourceDate": "2026-11-30",
+        "url": "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year"
+      }
+    ] }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
