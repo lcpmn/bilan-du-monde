@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-02",
+  "updatedAt": "2026-12-02T07:01:08+01:00",
+  "une": {
+    "key": "monde",
+    "index": 0
+  },
+  "overview": [
+    "Des frappes russes de missiles en pleine journée ont tué au moins cinq personnes à Kyiv mardi 1er décembre.",
+    "Le Haut-Commissariat de l'ONU aux droits de l'homme estime qu'Israël a probablement commis des crimes de guerre au Liban, ce qu'Israël rejette.",
+    "En France, la mobilisation syndicale du 1er décembre a reculé, tandis que le Smic passe à environ 1 502 euros net par mois.",
+    "L'inflation de la zone euro ralentit plus que prévu, à 3,7 % sur un an en novembre, et les Bourses européennes terminent dans le vert.",
+    "Léon Marchand a remporté l'or du 200 m 4 nages aux Mondiaux en petit bassin de Pékin, avec un nouveau record du monde."
+  ],
+  "overview_en": [
+    "Daytime Russian missile strikes killed at least five people in Kyiv on Tuesday, December 1.",
+    "The UN human rights office says Israel likely committed war crimes in Lebanon, a finding Israel rejects.",
+    "In France, the December 1 union protests drew smaller crowds, while the minimum wage (Smic) rose to about €1,502 net a month.",
+    "Euro-area inflation slowed more than expected to 3.7% year on year in November, and European stock markets closed higher.",
+    "Léon Marchand won gold in the 200m individual medley at the short-course world championships in Beijing, setting a new world record."
+  ],
+  "chiffres": [
+    {
+      "value": "3,7 %",
+      "label": "L'inflation annuelle de la zone euro en novembre, contre 4 % en octobre",
+      "value_en": "3.7%",
+      "label_en": "Euro-area annual inflation in November, down from 4% in October",
+      "key": "eco"
+    },
+    {
+      "value": "1 502 €",
+      "label": "Le Smic net mensuel, environ, depuis le 1er décembre",
+      "value_en": "€1,502",
+      "label_en": "The approximate monthly net minimum wage (Smic) since December 1",
+      "key": "france"
+    },
+    {
+      "value": "21 638",
+      "label": "Foyers d'incendie relevés en novembre en Amazonie brésilienne, un record depuis 2004",
+      "value_en": "21,638",
+      "label_en": "Fire hotspots recorded in the Brazilian Amazon in November, the most since 2004",
+      "key": "climat"
+    },
+    {
+      "value": "1'46''98",
+      "label": "Le nouveau record du monde de Léon Marchand sur 200 m 4 nages en petit bassin",
+      "value_en": "1:46.98",
+      "label_en": "Léon Marchand's new short-course world record in the 200m individual medley",
+      "key": "sport"
+    }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "Kyiv : des frappes russes en pleine journée font au moins cinq morts",
+          "summary": "Des missiles russes ont frappé Kyiv mardi 1er décembre en pleine journée, tuant au moins cinq personnes. Selon Volodymyr Zelensky, la Russie a tiré quatre missiles balistiques, 36 missiles de croisière et près de 100 drones sur la capitale et d'autres cibles. Le maire Vitali Klitschko fait état d'au moins 35 blessés.",
+          "why": "La Russie multiplie les frappes diurnes sur Kyiv, alors que les Européens discutent de garanties de sécurité pour l'Ukraine.",
+          "en": {
+            "title": "Kyiv: daytime Russian strikes kill at least five",
+            "summary": "Russian missiles struck Kyiv in broad daylight on Tuesday, December 1, killing at least five people. According to Volodymyr Zelensky, Russia fired four ballistic missiles, 36 cruise missiles and nearly 100 drones at the capital and other targets. Mayor Vitali Klitschko reported at least 35 people injured.",
+            "why": "Russia is stepping up daytime strikes on Kyiv as Europeans discuss security guarantees for Ukraine."
+          },
+          "source": "France 24 (AFP)",
+          "sourceTitle": "Russian day-time missile strikes on Kyiv kill at least five",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.france24.com/en/live-news/20261201-russian-day-time-missile-strikes-on-kyiv-kill-at-least-five",
+          "lieu": {
+            "nom": "Kyiv, Ukraine",
+            "nom_en": "Kyiv, Ukraine",
+            "lat": 50.45,
+            "lon": 30.52,
+            "echelle": "ville"
+          }
+        },
+        {
+          "title": "Liban : l'ONU accuse Israël de probables crimes de guerre",
+          "summary": "Dans un rapport publié mardi 1er décembre, le Haut-Commissariat de l'ONU aux droits de l'homme estime qu'Israël a probablement commis des crimes de guerre au Liban, et peut-être des crimes contre l'humanité, notamment par le déplacement forcé de civils dans le Sud. Le rapport juge aussi que des attaques du Hezbollah contre des zones peuplées d'Israël constituent des crimes de guerre. Israël rejette un rapport qu'il qualifie de partial.",
+          "why": "Ce rapport, non contraignant, pourrait servir de base à de futures poursuites internationales.",
+          "en": {
+            "title": "Lebanon: UN accuses Israel of likely war crimes",
+            "summary": "In a report published on Tuesday, December 1, the UN human rights office says Israel likely committed war crimes in Lebanon, and possibly crimes against humanity, notably through the forcible transfer of civilians in the south. The report also finds that Hezbollah attacks on populated areas of Israel amounted to war crimes. Israel rejects the report as biased.",
+            "why": "The report is not binding but could serve as a basis for future international prosecutions."
+          },
+          "source": "France 24",
+          "sourceTitle": "UN report slams likely Israeli 'crimes against humanity' in Lebanon",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.france24.com/en/middle-east/20261201-un-report-slams-likely-israeli-crimes-against-humanity-lebanon-hezbollah",
+          "lieu": {
+            "nom": "Liban",
+            "nom_en": "Lebanon",
+            "lat": 33.9,
+            "lon": 35.9,
+            "echelle": "pays"
+          }
+        },
+        {
+          "title": "Kim Jong-un reçu par Xi Jinping pour sa première visite d'État en Chine",
+          "summary": "Le dirigeant nord-coréen Kim Jong-un est arrivé à Pékin mardi 1er décembre pour sa première visite d'État en Chine, où Xi Jinping l'a accueilli pour des entretiens. C'est la première visite d'État d'un dirigeant nord-coréen en Chine depuis celle de son grand-père Kim Il-sung en 1982.",
+          "en": {
+            "title": "Kim Jong Un hosted by Xi Jinping on first state visit to China",
+            "summary": "North Korean leader Kim Jong Un arrived in Beijing on Tuesday, December 1, for his first state visit to China, where Xi Jinping welcomed him for talks. It is the first state visit to China by a North Korean leader since his grandfather Kim Il Sung's in 1982."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "China’s Xi hosts North Korea’s Kim for talks in first state visit",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit",
+          "lieu": {
+            "nom": "Pékin, Chine",
+            "nom_en": "Beijing, China",
+            "lat": 39.9,
+            "lon": 116.4,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "Grève du 1er décembre : une mobilisation en baisse",
+          "summary": "La journée de grève et de manifestations de mardi 1er décembre a réuni 48 000 personnes selon le ministère de l'Intérieur, et 100 000 selon la CGT. Les chiffres sont en baisse par rapport aux précédentes journées de mobilisation.",
+          "why": "L'essoufflement du mouvement social pèse sur le rapport de force entre syndicats et gouvernement, en plein débat budgétaire.",
+          "en": {
+            "title": "December 1 strike: turnout falls",
+            "summary": "The day of strikes and protests on Tuesday, December 1, drew 48,000 people according to the Interior Ministry, and 100,000 according to the CGT union. Turnout was down on previous days of action.",
+            "why": "The movement's loss of momentum weakens the unions' hand against the government in the middle of the budget debate."
+          },
+          "source": "Ouest-France",
+          "sourceTitle": "Grève du 1er décembre : 100 000 personnes mobilisées selon la CGT, 48 000 d’après le ministère de l’Intérieur, des chiffres en baisse",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.ouest-france.fr/economie/greve/direct-greve-du-1er-decembre-la-mobilisation-orientee-a-la-baisse-a-la-mi-journee-le-cortege-parisien-vient-de-selancer-dans-le-calme-3f613496-d23a-45e2-9e4f-443b6324d348"
+        },
+        {
+          "title": "Le Smic passe à environ 1 502 euros net",
+          "summary": "Depuis mardi 1er décembre, le salaire minimum atteint environ 1 502 euros net par mois, un seuil jamais atteint jusqu'ici.",
+          "en": {
+            "title": "Minimum wage rises to about €1,502 net",
+            "summary": "Since Tuesday, December 1, the minimum wage (Smic) stands at about €1,502 net a month, a level never reached before."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Le Smic passe à 1 502 euros ce 1er décembre : une bonne nouvelle pour les salariés et les entreprises ?",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/le-smic-passe-a-1-502-euros-ce-1er-decembre-une-bonne-nouvelle-pour-les-salaries-et-les-entreprises_8309646.html"
+        },
+        {
+          "title": "Budget : le Sénat porte à trois jours le délai de carence des fonctionnaires",
+          "summary": "Le Sénat a adopté mardi 1er décembre, contre l'avis du gouvernement, un amendement au budget 2027 qui allonge à trois jours le délai de carence en cas d'arrêt maladie dans la fonction publique, contre un jour aujourd'hui. Porté par le sénateur LR Albéric de Montgolfier, il vise 112 millions d'euros d'économies. La gauche dénonce une mesure d'affichage.",
+          "why": "La mesure alignerait le public sur le privé, mais elle doit encore survivre à la suite de la navette budgétaire.",
+          "en": {
+            "title": "Budget: Senate extends civil servants' unpaid sick days to three",
+            "summary": "On Tuesday, December 1, the Senate adopted, against the government's advice, an amendment to the 2027 budget extending the waiting period before sick pay in the civil service to three days, from one today. Tabled by LR (Republicans) senator Albéric de Montgolfier, it aims to save €112 million. The left calls it a gesture for show.",
+            "why": "The measure would align the public sector with the private sector, but it still has to survive the rest of the budget process."
+          },
+          "source": "Public Sénat",
+          "sourceTitle": "« Mesquineries sur les fonctionnaires malades ! » : le Sénat allonge à trois jours le délai de carence dans la fonction publique, la gauche s’insurge",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.publicsenat.fr/actualites/politique/mesquineries-sur-les-fonctionnaires-malades-le-senat-allonge-a-trois-jours-le-delai-de-carence-dans-la-fonction-publique-la-gauche-sinsurge",
+          "lieu": {
+            "nom": "Paris",
+            "nom_en": "Paris, France",
+            "lat": 48.85,
+            "lon": 2.34,
+            "echelle": "ville"
+          }
+        },
+        {
+          "title": "Robert Ménard condamné à un an d'inéligibilité",
+          "summary": "Le maire de Béziers, Robert Ménard, a été condamné mardi 1er décembre à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de célébrer le mariage d'un étranger visé par une obligation de quitter le territoire (OQTF).",
+          "en": {
+            "title": "Robert Ménard barred from office for one year",
+            "summary": "The mayor of Béziers, Robert Ménard, was sentenced on Tuesday, December 1, to a €10,000 fine and a one-year ban from standing for office for refusing to marry a foreign national subject to a deportation order (OQTF)."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Le maire de Béziers, Robert Ménard, condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de célébrer le mariage d'un étranger sous OQTF",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.franceinfo.fr/faits-divers/justice-proces/le-maire-de-beziers-robert-menard-condamne-a-10-000-euros-d-amende-et-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-le-mariage-d-un-etranger-sous-obligation-de-quitter-le-territoire_8309523.html",
+          "lieu": {
+            "nom": "Béziers, Hérault",
+            "nom_en": "Béziers, France",
+            "lat": 43.34,
+            "lon": 3.22,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": [
+        {
+          "title": "Zone euro : l'inflation ralentit plus que prévu, à 3,7 %",
+          "summary": "L'inflation de la zone euro est tombée à 3,7 % sur un an en novembre, contre 4 % en octobre, selon l'estimation rapide d'Eurostat publiée mardi 1er décembre. Les économistes attendaient 3,9 %. Elle reste proche du double de l'objectif de 2 % de la BCE, qui pourrait relever ses taux le 17 décembre.",
+          "why": "Une nouvelle hausse des taux de la BCE renchérirait le crédit pour les ménages et les entreprises français.",
+          "en": {
+            "title": "Euro area: inflation slows more than expected, to 3.7%",
+            "summary": "Euro-area inflation fell to 3.7% year on year in November, from 4% in October, according to Eurostat's flash estimate published on Tuesday, December 1. Economists had expected 3.9%. It remains close to double the ECB's 2% target, and the bank could raise rates on December 17.",
+            "why": "A further ECB rate hike would make borrowing more expensive for French households and businesses."
+          },
+          "source": "Zonebourse (Reuters)",
+          "sourceTitle": "Zone euro: L'inflation décélère plus que prévu à 3,7% sur un an en novembre",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.zonebourse.com/actualite-bourse/zone-euro-l-inflation-decelere-plus-que-prevu-a-3-7-sur-un-an-en-novembre-ce7851dfda8ff024"
+        },
+        {
+          "title": "Le CAC 40 commence décembre en hausse de 0,83 %",
+          "summary": "La Bourse de Paris a gagné 0,83 % mardi 1er décembre, le CAC 40 terminant à 8 217,69 points. STMicroelectronics (+3,1 %) a mené l'indice. Francfort a pris 0,80 % et Londres 0,84 %, malgré la tension sur les rendements obligataires.",
+          "en": {
+            "title": "CAC 40 starts December up 0.83%",
+            "summary": "The Paris stock exchange gained 0.83% on Tuesday, December 1, with the CAC 40 closing at 8,217.69 points. STMicroelectronics (+3.1%) led the index. Frankfurt rose 0.80% and London 0.84%, despite rising bond yields."
+          },
+          "source": "Boursorama (Reuters)",
+          "sourceTitle": "L'Europe clôt dans le vert, les rendements obligataires se tendent",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.boursorama.com/bourse/actualites/l-europe-clot-dans-le-vert-les-rendements-obligataires-se-tendent-1ece9e86782f44886d873af1f07a33a0",
+          "lieu": {
+            "nom": "Paris",
+            "nom_en": "Paris, France",
+            "lat": 48.87,
+            "lon": 2.34,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": [
+        {
+          "title": "Anthropic reporte l'entraînement de son prochain modèle d'IA",
+          "summary": "Son patron Dario Amodei a annoncé lundi 30 novembre que le préentraînement du prochain modèle d'Anthropic était repoussé d'au moins six semaines, de novembre à janvier. L'objectif : renforcer la protection des poids du modèle et la qualité de son alignement.",
+          "why": "Il est rare qu'un grand laboratoire d'IA ralentisse volontairement pour des raisons de sécurité, en pleine course avec ses concurrents.",
+          "en": {
+            "title": "Anthropic delays training of its next AI model",
+            "summary": "Chief executive Dario Amodei announced on Monday, November 30, that pretraining of Anthropic's next model has been pushed back by at least six weeks, from November to January. The aim is to strengthen protection of the model's weights and the quality of its alignment.",
+            "why": "It is rare for a major AI lab to slow down voluntarily for safety reasons, in the middle of a race with its rivals."
+          },
+          "source": "CNBC",
+          "sourceTitle": "Anthropic delays pretraining of next AI model until January: Amodei",
+          "sourceDate": "2026-11-30",
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+        },
+        {
+          "title": "Nvidia : Jensen Huang se défend devant le Congrès",
+          "summary": "Auditionné à huis clos mardi 1er décembre à Washington, le patron de Nvidia, Jensen Huang, a assuré n'avoir jamais transmis d'informations sensibles ou confidentielles à Alice Huang, soupçonnée d'espionnage au profit de Pékin. Une audition publique devant la commission bancaire du Sénat est prévue jeudi 3 décembre.",
+          "en": {
+            "title": "Nvidia: Jensen Huang defends himself before Congress",
+            "summary": "Questioned behind closed doors in Washington on Tuesday, December 1, Nvidia chief Jensen Huang said he never passed sensitive or confidential information to Alice Huang, who is suspected of spying for Beijing. A public hearing before the Senate Banking Committee is scheduled for Thursday, December 3."
+          },
+          "source": "Boursorama (AFP)",
+          "sourceTitle": "Pas de fuites, pas d'infractions, le patron de Nvidia Jensen Huang cherche à rassurer au Congrès",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.boursorama.com/bourse/actualites/pas-de-fuites-pas-d-infractions-le-patron-de-nvidia-jensen-huang-cherche-a-rassurer-au-congres-afe65a8a3be7915c0a085aec23cd36e6",
+          "lieu": {
+            "nom": "Washington, États-Unis",
+            "nom_en": "Washington, United States",
+            "lat": 38.9,
+            "lon": -77.04,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": [
+        {
+          "title": "VIH : la baisse des financements fragilise la prévention",
+          "summary": "À l'occasion de la Journée mondiale de lutte contre le sida, mardi 1er décembre, les chiffres de l'Onusida montrent que l'aide internationale contre le VIH a chuté de 18 % en 2025. Le nombre de personnes sous PrEP, le traitement préventif, a reculé d'environ 15 % dans 96 pays, une première baisse mondiale.",
+          "why": "Le recul de la prévention fait craindre une reprise des contaminations dans plusieurs pays.",
+          "en": {
+            "title": "HIV: falling funding weakens prevention",
+            "summary": "On World AIDS Day, Tuesday, December 1, UNAIDS figures show that international HIV assistance fell by 18% in 2025. The number of people on PrEP, the preventive treatment, fell by about 15% across 96 countries, the first global decline.",
+            "why": "The decline in prevention raises fears of a rebound in infections in several countries."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "HIV infections rise in several countries as prevention funding falls",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls"
+        }
+      ]
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": [
+        {
+          "title": "Amazonie brésilienne : record d'incendies pour un mois de novembre",
+          "summary": "L'Amazonie brésilienne a compté 21 638 foyers d'incendie en novembre, le plus haut niveau pour ce mois depuis 2004, selon l'Institut national de recherches spatiales (INPE). Une sécheresse liée à El Niño favorise leur propagation, et les autorités attribuent la plupart des feux à l'activité humaine. L'État du Pará est le plus touché.",
+          "why": "Ces feux menacent un puits de carbone essentiel pour le climat mondial.",
+          "en": {
+            "title": "Brazilian Amazon: record fires for a November",
+            "summary": "The Brazilian Amazon recorded 21,638 fire hotspots in November, the highest for the month since 2004, according to the National Institute for Space Research (INPE). An El Niño-linked drought is helping fires spread, and authorities blame most of them on human activity. Pará state is the hardest hit.",
+            "why": "The fires threaten a carbon sink that is vital to the global climate."
+          },
+          "source": "France 24 (AFP)",
+          "sourceTitle": "Brazilian Amazon sees highest November fire count in 20 years",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.france24.com/en/live-news/20261201-brazilian-amazon-sees-highest-november-fire-count-in-20-years",
+          "lieu": {
+            "nom": "Pará, Brésil",
+            "nom_en": "Pará, Brazil",
+            "lat": -3.8,
+            "lon": -52.5,
+            "echelle": "region"
+          }
+        },
+        {
+          "title": "États-Unis : le Congrès adopte une réforme des permis énergétiques",
+          "summary": "La Chambre des représentants a adopté par 249 voix contre 176 un texte bipartisan qui facilite l'obtention de permis fédéraux pour les projets énergétiques. Ses partisans y voient un moyen d'accélérer le raccordement des renouvelables ; des associations environnementales et de nombreux démocrates dénoncent un recul des protections. Donald Trump devrait le promulguer.",
+          "en": {
+            "title": "United States: Congress passes energy permitting overhaul",
+            "summary": "The House of Representatives passed, by 249 votes to 176, a bipartisan bill making it easier for energy projects to obtain federal permits. Supporters say it will speed up grid connections for renewables; environmental groups and many Democrats say it weakens protections. Donald Trump is expected to sign it."
+          },
+          "source": "Inside Climate News",
+          "sourceTitle": "Permitting Bill Clears Congress Amid Deep Divisions",
+          "sourceDate": "2026-12-01",
+          "url": "https://insideclimatenews.org/news/01122026/bipartisan-permitting-bill-moves-through-congress/",
+          "lieu": {
+            "nom": "Washington, États-Unis",
+            "nom_en": "Washington, United States",
+            "lat": 38.89,
+            "lon": -77.01,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Natation : Léon Marchand en or et recordman du monde à Pékin",
+          "summary": "Léon Marchand a remporté mardi 1er décembre le 200 m 4 nages des championnats du monde en petit bassin à Pékin, en 1'46''98. Il améliore de près de deux secondes son propre record du monde (1'48''88). Le Hongrois Hubert Kos et l'Italien Alberto Razzetti complètent le podium.",
+          "en": {
+            "title": "Swimming: Léon Marchand wins gold with world record in Beijing",
+            "summary": "Léon Marchand won the 200m individual medley at the short-course world championships in Beijing on Tuesday, December 1, in 1:46.98. He took nearly two seconds off his own world record (1:48.88). Hungary's Hubert Kos and Italy's Alberto Razzetti completed the podium."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Léon Marchand s'offre le titre sur le 200 m quatre nages et pulvérise le record du monde pour ses débuts aux Mondiaux de natation en petit bassin",
+          "sourceDate": "2026-12-01",
+          "url": "https://www.franceinfo.fr/sports/natation/leon-marchand/leon-marchand-s-offre-le-titre-sur-le-200-m-quatre-nages-et-pulverise-le-record-du-monde-pour-ses-debuts-aux-mondiaux-de-natation-en-petit-bassin_8309385.html",
+          "lieu": {
+            "nom": "Pékin, Chine",
+            "nom_en": "Beijing, China",
+            "lat": 39.9,
+            "lon": 116.4,
+            "echelle": "ville"
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
