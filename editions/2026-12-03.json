@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-03T08:57:44+01:00",
+  "une": { "key": "monde", "index": 0 },
+  "overview": [
+    "Des frappes russes de drones et de missiles ont tué au moins 24 personnes en Ukraine mercredi 2 décembre, dont 10 à Kyiv, où l'ambassade d'Allemagne a été endommagée.",
+    "À l'Otan, Marco Rubio a mis en garde contre le risque d'extension de la guerre à d'autres pays.",
+    "Au large de la Mauritanie, le naufrage d'une pirogue partie du Sénégal a fait au moins 100 morts, selon l'OIM.",
+    "À Paris, le CAC 40 a bondi de 1,72 %, porté par Airbus, tandis qu'à Washington des élus affirment que Jensen Huang a reconnu des détournements de puces Nvidia vers la Chine.",
+    "Le chirurgien Alain Carpentier, pionnier du cœur artificiel, est mort à 93 ans."
+  ],
+  "overview_en": [
+    "Russian drone and missile strikes killed at least 24 people in Ukraine on Wednesday, December 2, including 10 in Kyiv, where the German embassy was damaged.",
+    "At NATO, Marco Rubio warned that the war risked spreading to other countries.",
+    "Off Mauritania, the sinking of a boat that set out from Senegal killed at least 100 people, according to the IOM.",
+    "In Paris, the CAC 40 jumped 1.72%, lifted by Airbus, while in Washington lawmakers said Jensen Huang had acknowledged that Nvidia chips were diverted to China.",
+    "Surgeon Alain Carpentier, a pioneer of the artificial heart, has died aged 93."
+  ],
+  "chiffres": [
+    { "value": "24", "label": "morts au moins dans les frappes russes sur l'Ukraine mercredi, dont 10 à Kyiv", "value_en": "24", "label_en": "people killed at least in Russian strikes on Ukraine on Wednesday, including 10 in Kyiv", "key": "monde" },
+    { "value": "+1,72 %", "label": "la hausse du CAC 40 mercredi, à 8 359,09 points", "value_en": "+1.72%", "label_en": "the CAC 40's gain on Wednesday, to 8,359.09 points", "key": "eco" },
+    { "value": "240", "label": "cas autochtones environ de virus du Nil occidental en France hexagonale en 2026, un record", "value_en": "240", "label_en": "locally acquired West Nile virus cases, roughly, in mainland France in 2026, a record", "key": "sciences" },
+    { "value": "47,89 s", "label": "le nouveau record du monde du 100 m dos en petit bassin de Pieter Coetze à Pékin", "value_en": "47.89s", "label_en": "Pieter Coetze's new short-course 100m backstroke world record in Beijing", "key": "sport" }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "Ukraine : au moins 24 morts dans des frappes russes, dont 10 à Kyiv",
+          "summary": "Des attaques russes de drones et de missiles ont tué au moins 24 personnes en Ukraine mercredi 2 décembre, dont 10 dans la capitale. L'ambassade d'Allemagne à Kyiv a été endommagée. De son côté, Moscou affirme avoir abattu 852 drones ukrainiens pendant la nuit.",
+          "why": "Les frappes touchent désormais des bâtiments diplomatiques européens, au moment où l'Otan débat de la réponse à apporter.",
+          "en": {
+            "title": "Ukraine: Russian strikes kill at least 24, including 10 in Kyiv",
+            "summary": "Russian drone and missile attacks killed at least 24 people in Ukraine on Wednesday, December 2, including 10 in the capital. The German embassy in Kyiv was damaged. Moscow, for its part, said it shot down 852 Ukrainian drones overnight.",
+            "why": "The strikes are now hitting European diplomatic buildings, just as NATO debates how to respond."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "Russian attacks across Ukraine kill at least 24",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+          "lieu": { "nom": "Kyiv, Ukraine", "nom_en": "Kyiv, Ukraine", "lat": 50.45, "lon": 30.52 }
+        },
+        {
+          "title": "Otan : Rubio met en garde contre une extension de la guerre",
+          "summary": "Réunis à Bruxelles mercredi, les ministres des Affaires étrangères de l'Otan ont entendu Marco Rubio alerter sur le risque de voir la guerre en Ukraine s'étendre à d'autres pays. Le secrétaire général Mark Rutte a indiqué qu'il n'y avait pas de consensus pour abattre des missiles russes au-dessus de l'Ukraine.",
+          "why": "La France, comme ses alliés, doit décider jusqu'où aller pour protéger le territoire de l'Alliance.",
+          "en": {
+            "title": "NATO: Rubio warns the war could spread",
+            "summary": "Meeting in Brussels on Wednesday, NATO foreign ministers heard Marco Rubio warn of the risk that the war in Ukraine could spread to other countries. Secretary General Mark Rutte said there was no consensus on shooting down Russian missiles over Ukraine.",
+            "why": "France, like its allies, must decide how far to go to protect the Alliance's territory."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "Rubio warns of growing Russia-Ukraine war spillover threats",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.aljazeera.com/news/2026/12/2/rubio-warns-of-growing-russia-ukraine-war-spillover-threats",
+          "lieu": { "nom": "Bruxelles, Belgique", "nom_en": "Brussels, Belgium", "lat": 50.85, "lon": 4.35 }
+        },
+        {
+          "title": "Naufrage au large de la Mauritanie : au moins 100 morts",
+          "summary": "Une pirogue partie du Sénégal vers l'Europe a fait naufrage au large de la Mauritanie, faisant au moins 100 morts selon l'Organisation internationale pour les migrations. Un responsable sénégalais affirme que 395 personnes étaient à bord au départ, il y a deux semaines, et craint un bilan plus lourd.",
+          "why": "La route atlantique vers les Canaries reste l'une des plus meurtrières vers l'Europe.",
+          "en": {
+            "title": "Shipwreck off Mauritania: at least 100 dead",
+            "summary": "A boat that set out from Senegal for Europe sank off Mauritania, killing at least 100 people, according to the International Organization for Migration. A Senegalese official said 395 people were on board when it left two weeks ago and fears a higher toll.",
+            "why": "The Atlantic route to the Canary Islands remains one of the deadliest routes to Europe."
+          },
+          "source": "France 24",
+          "sourceTitle": "At least 100 dead as migrant boat attempts crossing to Europe from Senegal",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal",
+          "lieu": { "nom": "Mauritanie", "nom_en": "Mauritania", "lat": 20.3, "lon": -10.3, "echelle": "pays" }
+        },
+        {
+          "title": "États-Unis : le Sénat adopte une nouvelle loi sur les dossiers Epstein",
+          "summary": "Le Sénat américain a adopté à l'unanimité mercredi une loi visant à forcer la publication de nouveaux documents liés à Jeffrey Epstein, un jour après la Chambre des représentants. Le texte attend la signature de Donald Trump, qui n'a pas dit s'il la donnerait.",
+          "en": {
+            "title": "US: Senate passes a new Epstein files bill",
+            "summary": "The US Senate unanimously passed a bill on Wednesday to force the release of more documents linked to Jeffrey Epstein, a day after the House of Representatives. The bill awaits Donald Trump's signature; he has not said whether he will sign it."
+          },
+          "source": "France 24",
+          "sourceTitle": "Bill to release more Epstein files awaits Trump signature after unanimously passing Senate",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.france24.com/en/americas/20261202-us-senate-unanimously-passes-bill-to-release-more-epstein-files-sends-to-trump",
+          "lieu": { "nom": "Washington, États-Unis", "nom_en": "Washington, United States", "lat": 38.9, "lon": -77.04 }
+        },
+        {
+          "title": "Venezuela : Delcy Rodríguez annonce des grâces pour des manifestants",
+          "summary": "La présidente par intérim du Venezuela, Delcy Rodríguez, a annoncé qu'elle gracierait des personnes emprisonnées pour avoir participé à des manifestations de l'opposition. Elle n'a précisé ni le calendrier ni le nombre de personnes concernées.",
+          "en": {
+            "title": "Venezuela: Delcy Rodríguez announces pardons for protesters",
+            "summary": "Venezuela's interim president, Delcy Rodríguez, announced she would pardon people jailed for taking part in opposition protests. She gave neither a timeline nor the number of people concerned."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "Venezuela’s interim president announces pardons for jailed protesters",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters",
+          "lieu": { "nom": "Caracas, Venezuela", "nom_en": "Caracas, Venezuela", "lat": 10.49, "lon": -66.88 }
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "Budget 2027 : le Sénat vote 4,1 milliards d'euros pour les collectivités",
+          "summary": "Le Sénat, qui examine la partie dépenses du budget 2027, a adopté mercredi 2 décembre les crédits de la mission « Relations avec les collectivités territoriales », soit 4,1 milliards d'euros, en hausse de 333 millions. Le rapporteur LR Stéphane Sautarel estime que cette hausse compense surtout les coupes de 2026.",
+          "why": "Ces crédits financent une partie des investissements des communes et des départements.",
+          "en": {
+            "title": "2027 budget: Senate votes €4.1 billion for local authorities",
+            "summary": "The Senate, which is examining the spending part of the 2027 budget, on Wednesday, December 2, adopted the funds for the \"relations with local authorities\" programme: €4.1 billion, up €333 million. The rapporteur, Stéphane Sautarel of the right-wing LR party, said the increase mainly offsets the 2026 cuts.",
+            "why": "These funds pay for part of the investment by municipalities and departments."
+          },
+          "source": "Public Sénat",
+          "sourceTitle": "Budget 2027 : le Sénat adopte des crédits en hausse de 333 millions d’euros pour les collectivités territoriales, « une dynamique trompeuse », alerte le rapporteur",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-le-senat-adopte-des-credits-en-hausse-de-333-millions-deuros-pour-les-collectivites-territoriales-une-dynamique-trompeuse-alerte-le-rapporteur",
+          "lieu": { "nom": "Paris", "nom_en": "Paris, France", "lat": 48.85, "lon": 2.34 }
+        },
+        {
+          "title": "Présidentielle : Gabriel Attal présente sa « vision pour la France »",
+          "summary": "En baisse dans les sondages, Gabriel Attal a présenté mercredi son projet et assure vouloir aller au bout. Il promet 150 milliards d'euros d'économies sur le quinquennat et la suppression de la CSG, et plaide pour une primaire de la droite et du centre.",
+          "en": {
+            "title": "Presidential race: Gabriel Attal sets out his \"vision for France\"",
+            "summary": "Slipping in the polls, Gabriel Attal presented his platform on Wednesday and said he intends to stay in the race. He promises €150 billion in savings over the five-year term and the abolition of the CSG social levy, and is pushing for a primary of the right and centre."
+          },
+          "source": "France 24",
+          "sourceTitle": "En baisse dans les sondages, Gabriel Attal présente sa \"vision pour la France\"",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.france24.com/fr/france/20261202-en-baisse-dans-les-sondages-gabriel-attal-pr%C3%A9sente-vision-france-campagne-pr%C3%A9sidentielle"
+        },
+        {
+          "title": "Fin de la grève à l'AFP après plus de deux jours",
+          "summary": "La grève pour de meilleurs salaires à l'Agence France-Presse a pris fin mercredi après-midi, après plus de deux jours de perturbations. La direction a fait des concessions sur la rémunération des pigistes.",
+          "en": {
+            "title": "Strike at AFP ends after more than two days",
+            "summary": "The strike for better pay at Agence France-Presse ended on Wednesday afternoon after more than two days of disruption. Management made concessions on pay for freelance journalists."
+          },
+          "source": "France 24",
+          "sourceTitle": "Fin de la grève pour de meilleurs salaires à l'AFP après plus de deux jours de perturbation",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.france24.com/fr/info-en-continu/20261202-fin-de-la-gr%C3%A8ve-pour-de-meilleurs-salaires-%C3%A0-l-afp-apr%C3%A8s-plus-de-deux-jours-de-perturbation",
+          "lieu": { "nom": "Paris", "nom_en": "Paris, France", "lat": 48.85, "lon": 2.34 }
+        },
+        {
+          "title": "Teddy Riner : une campagne présidentielle en difficulté",
+          "summary": "La campagne présidentielle du judoka Teddy Riner accumule les revers. Mardi 1er décembre, un maire a annulé une visite prévue et retiré son soutien.",
+          "en": {
+            "title": "Teddy Riner: a presidential campaign in trouble",
+            "summary": "Judoka Teddy Riner's presidential campaign keeps suffering setbacks. On Tuesday, December 1, a mayor cancelled a planned visit and withdrew his support."
+          },
+          "source": "France 24",
+          "sourceTitle": "Teddy Riner, une campagne présidentielle qui n'en finit plus de prendre l'eau",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.france24.com/fr/france/20261202-france-presidentielle-2027-teddy-riner-campagne-qui-en-finit-plus-prendre-eau"
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": [
+        {
+          "title": "Le CAC 40 bondit de 1,72 %, porté par Airbus",
+          "summary": "La Bourse de Paris a terminé mercredi 2 décembre en hausse de 1,72 %, à 8 359,09 points, retrouvant ses niveaux de la mi-novembre. Airbus a gagné 6,40 %, le marché reprenant espoir dans son objectif de livraisons pour 2026.",
+          "why": "Airbus pèse lourd dans l'indice parisien et dans l'industrie française.",
+          "en": {
+            "title": "CAC 40 jumps 1.72%, lifted by Airbus",
+            "summary": "The Paris stock exchange closed Wednesday, December 2, up 1.72% at 8,359.09 points, back to its mid-November levels. Airbus gained 6.40% as the market regained hope in its 2026 delivery target.",
+            "why": "Airbus carries heavy weight in the Paris index and in French industry."
+          },
+          "source": "BFM Bourse",
+          "sourceTitle": "Cac 40 : Catapulté par Airbus, le CAC 40 se réconcilie avec les 8.300 points",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"
+        },
+        {
+          "title": "Wall Street divisée : le Dow monte, le Nasdaq recule",
+          "summary": "Mercredi, le Dow Jones a gagné 0,63 %, à 51 257 points, tandis que le Nasdaq a cédé 0,45 %, à 24 689 points, pénalisé par les valeurs des semi-conducteurs. Le rendement des emprunts d'État américains à 10 ans est monté à 5,06 %.",
+          "en": {
+            "title": "Wall Street split: Dow rises, Nasdaq falls",
+            "summary": "On Wednesday the Dow Jones gained 0.63% to 51,257 points, while the Nasdaq lost 0.45% to 24,689 points, weighed down by semiconductor stocks. The yield on 10-year US Treasuries rose to 5.06%."
+          },
+          "source": "The Motley Fool",
+          "sourceTitle": "Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/",
+          "lieu": { "nom": "New York, États-Unis", "nom_en": "New York, United States", "lat": 40.71, "lon": -74.01 }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": [
+        {
+          "title": "Nvidia : Jensen Huang aurait reconnu des détournements de puces vers la Chine",
+          "summary": "Selon des élus de la Chambre des représentants, Jensen Huang a reconnu sous serment, lors d'une audition à huis clos, que certaines puces Nvidia avaient été détournées vers la Chine. Dans un témoignage écrit, il affirme ne pas avoir cru que son client Megaspeed détournait des puces. Il doit être entendu publiquement par le Sénat jeudi 3 décembre.",
+          "why": "L'affaire pourrait durcir les contrôles américains sur les exportations de puces d'IA.",
+          "en": {
+            "title": "Nvidia: Jensen Huang reportedly admitted chips were diverted to China",
+            "summary": "According to members of the House of Representatives, Jensen Huang acknowledged under oath, at a closed-door hearing, that some Nvidia chips had been diverted to China. In written testimony, he says he did not believe his customer Megaspeed was diverting chips. He is due to testify publicly before the Senate on Thursday, December 3.",
+            "why": "The case could tighten US controls on AI chip exports."
+          },
+          "source": "CNBC",
+          "sourceTitle": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+          "lieu": { "nom": "Washington, États-Unis", "nom_en": "Washington, United States", "lat": 38.9, "lon": -77.04 }
+        },
+        {
+          "title": "Chiffrement : la NSA presse les entreprises de se protéger face à l'IA",
+          "summary": "L'agence américaine NSA a appelé mercredi les entreprises à passer sans attendre à la cryptographie post-quantique. Cet appel suit l'annonce par Anthropic, lundi, qu'un modèle Claude interne avait trouvé une piste sur des problèmes mathématiques liés à ce chiffrement. La NSA estime qu'il n'y a pas de menace immédiate ou généralisée.",
+          "en": {
+            "title": "Encryption: NSA urges companies to protect themselves against AI",
+            "summary": "The US National Security Agency on Wednesday urged companies to move to post-quantum cryptography without delay. The call follows Anthropic's announcement on Monday that an internal Claude model had found a way into mathematical problems tied to this encryption. The NSA says there is no immediate or widespread threat."
+          },
+          "source": "CNBC",
+          "sourceTitle": "NSA urges post-quantum cryptography shift after AI discovery",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+        }
+      ]
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": [
+        {
+          "title": "Mort d'Alain Carpentier, pionnier du cœur artificiel",
+          "summary": "Le chirurgien cardiaque Alain Carpentier est mort à 93 ans, a annoncé sa famille mercredi. Père de la réparation moderne de la valve mitrale, il avait conçu le cœur artificiel Carmat et présidé l'Académie des sciences.",
+          "why": "Ses travaux ont fait de la France une référence mondiale de la chirurgie cardiaque.",
+          "en": {
+            "title": "Alain Carpentier, artificial heart pioneer, dies",
+            "summary": "Cardiac surgeon Alain Carpentier has died aged 93, his family announced on Wednesday. The father of modern mitral valve repair, he designed the Carmat artificial heart and was president of the French Academy of Sciences.",
+            "why": "His work made France a world reference in cardiac surgery."
+          },
+          "source": "France 24",
+          "sourceTitle": "Le chirurgien Alain Carpentier, pionnier du cœur artificiel, est mort à l'âge de 93 ans",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.france24.com/fr/france/20261202-le-chirurgien-alain-carpentier-pionnier-du-c%C5%93ur-artificiel-est-mort-%C3%A0-l-%C3%A2ge-de-93-ans"
+        },
+        {
+          "title": "Virus du Nil occidental : un record de près de 240 cas en France",
+          "summary": "Près de 240 cas autochtones d'infection par le virus du Nil occidental ont été recensés en France hexagonale en 2026, un record. Ce virus est transmis par les moustiques.",
+          "en": {
+            "title": "West Nile virus: a record of nearly 240 cases in France",
+            "summary": "Nearly 240 locally acquired West Nile virus infections have been recorded in mainland France in 2026, a record. The virus is transmitted by mosquitoes."
+          },
+          "source": "France 24",
+          "sourceTitle": "Virus du Nil occidental : près de 240 cas autochtones en France hexagonale, nouveau record 2026",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.france24.com/fr/info-en-continu/20261202-virus-du-nil-occidental-pr%C3%A8s-de-240-cas-autochtones-en-france-hexagonale-nouveau-record-2026"
+        }
+      ]
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": [
+        {
+          "title": "New York : des élus veulent durcir le moratoire sur les data centers",
+          "summary": "Des élus de l'État de New York jugent insuffisante la pause actuelle sur les centres de données. Une proposition de loi imposerait un moratoire d'un an sur tous les permis pour les centres de plus de 20 mégawatts ; la gouverneure Kathy Hochul a jusqu'à la fin de l'année pour la signer.",
+          "en": {
+            "title": "New York: lawmakers want a tougher data centre moratorium",
+            "summary": "New York State lawmakers say the current pause on data centres does not go far enough. A bill would impose a one-year moratorium on all permits for data centres above 20 megawatts; Governor Kathy Hochul has until the end of the year to sign it."
+          },
+          "source": "Inside Climate News",
+          "sourceTitle": "New York Lawmakers Say the State’s Data Center Moratorium Doesn’t Go Far Enough",
+          "sourceDate": "2026-12-02",
+          "url": "https://insideclimatenews.org/news/02122026/new-york-data-center-moratorium-legislation/",
+          "lieu": { "nom": "État de New York, États-Unis", "nom_en": "New York State, United States", "lat": 42.9, "lon": -75.5, "echelle": "region" }
+        },
+        {
+          "title": "West Point : un professeur dit avoir été renvoyé pour avoir enseigné le climat",
+          "summary": "Adam Kalkstein affirme que l'académie militaire de West Point l'a licencié après qu'il a contesté l'ordre de ne plus évoquer le rôle humain dans le changement climatique. Sa plainte invoque la liberté d'expression.",
+          "en": {
+            "title": "West Point: professor says he was fired for teaching about climate",
+            "summary": "Adam Kalkstein says the West Point military academy fired him after he objected to an order to stop mentioning the human role in climate change. His lawsuit invokes free speech."
+          },
+          "source": "Inside Climate News",
+          "sourceTitle": "West Point Professor Says Academy Fired Him for Wanting to Teach the Truth About Climate Change",
+          "sourceDate": "2026-12-02",
+          "url": "https://insideclimatenews.org/news/02122026/west-point-military-academy-professor-lawsuit/",
+          "lieu": { "nom": "West Point, États-Unis", "nom_en": "West Point, United States", "lat": 41.39, "lon": -73.96, "echelle": "ville" }
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Football : Achraf Hakimi de nouveau joueur africain de l'année",
+          "summary": "Le défenseur marocain Achraf Hakimi a été élu joueur africain de l'année pour la deuxième année de suite, lors de la cérémonie de la CAF à Lagos. Il est le premier à réussir ce doublé depuis Mohamed Salah en 2017 et 2018.",
+          "en": {
+            "title": "Football: Achraf Hakimi named African Player of the Year again",
+            "summary": "Moroccan defender Achraf Hakimi was named African Player of the Year for the second year running at the CAF ceremony in Lagos. He is the first to win it in back-to-back years since Mohamed Salah in 2017 and 2018."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "Achraf Hakimi, Temwa Chawinga win 2026 African Player of the Year awards",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.aljazeera.com/sports/2026/12/2/achraf-hakimi-temwa-chawinga-win-2026-african-player-of-the-year-awards",
+          "lieu": { "nom": "Lagos, Nigeria", "nom_en": "Lagos, Nigeria", "lat": 6.52, "lon": 3.38 }
+        },
+        {
+          "title": "Natation : Pieter Coetze passe sous les 48 secondes au 100 m dos",
+          "summary": "Aux Mondiaux en petit bassin de Pékin, le Sud-Africain Pieter Coetze a remporté le 100 m dos mercredi en 47 s 89, nouveau record du monde. Il est le premier nageur à descendre sous les 48 secondes sur la distance.",
+          "en": {
+            "title": "Swimming: Pieter Coetze breaks 48 seconds in the 100m backstroke",
+            "summary": "At the short-course World Championships in Beijing, South Africa's Pieter Coetze won the 100m backstroke on Wednesday in 47.89 seconds, a new world record. He is the first swimmer to go under 48 seconds over the distance."
+          },
+          "source": "SwimSwam",
+          "sourceTitle": "Pieter Coetze Blasts 47.89 100 Back to Smash the World Record in Beijing",
+          "sourceDate": "2026-12-02",
+          "url": "https://swimswam.com/pieter-coetze-blasts-47-89-100-back-to-smash-the-world-record-in-beijing/",
+          "lieu": { "nom": "Pékin, Chine", "nom_en": "Beijing, China", "lat": 39.9, "lon": 116.4 }
+        },
+        {
+          "title": "Chili : 14 coureurs français libérés après des dégâts sur un site archéologique",
+          "summary": "Un juge chilien a ordonné mercredi la libération de 14 coureurs français accusés d'avoir endommagé le site du Géant de Tarapacá, dans le désert d'Atacama. Ils devront présenter des excuses, payer une amende de 50 millions de pesos et quitter le pays.",
+          "en": {
+            "title": "Chile: 14 French runners freed after damage to archaeological site",
+            "summary": "A Chilean judge on Wednesday ordered the release of 14 French runners accused of damaging the Giant of Tarapacá site in the Atacama Desert. They must apologise, pay a 50-million-peso fine and leave the country."
+          },
+          "source": "France 24",
+          "sourceTitle": "Chile court frees French athletes accused of damaging ancient site",
+          "sourceDate": "2026-12-02",
+          "url": "https://www.france24.com/en/live-news/20261202-chile-court-frees-french-athletes-accused-of-damaging-ancient-site",
+          "lieu": { "nom": "Pozo Almonte, Chili", "nom_en": "Pozo Almonte, Chile", "lat": -20.26, "lon": -69.79, "echelle": "proche" }
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
