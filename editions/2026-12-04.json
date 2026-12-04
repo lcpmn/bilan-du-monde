@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-04",
+  "updatedAt": "2026-12-04T11:00:34+01:00",
+  "une": {
+    "key": "monde",
+    "index": 0
+  },
+  "overview": [
+    "La force internationale de stabilisation à Gaza, commandée par les États-Unis, prévoit de déployer environ 500 soldats dans l'enclave d'ici deux mois.",
+    "À Kyiv, une frappe russe sur un centre commercial a tué au moins quatre personnes jeudi 3 décembre.",
+    "En France, le Sénat a voté une baisse des crédits de l'aide médicale d'État, et députés et sénateurs se sont accordés sur l'imprescriptibilité des crimes sexuels sur mineurs.",
+    "Aux États-Unis, le patron de Nvidia, Jensen Huang, a été interrogé par des sénateurs des deux camps sur le détournement présumé de puces d'IA vers la Chine.",
+    "L'ONU estime que l'épisode El Niño en cours est le plus fort jamais enregistré, avec un pic attendu en décembre et janvier."
+  ],
+  "overview_en": [
+    "The US-commanded International Stabilization Force for Gaza plans to deploy around 500 troops in the enclave within two months.",
+    "In Kyiv, a Russian strike on a shopping centre killed at least four people on Thursday, December 3.",
+    "In France, the Senate voted to cut funding for state medical aid (AME), and MPs and senators agreed to remove the statute of limitations on sexual crimes against minors.",
+    "In the United States, Nvidia chief executive Jensen Huang was questioned by senators from both parties over the alleged diversion of AI chips to China.",
+    "The UN says the current El Niño is the strongest on record, with a peak expected in December and January."
+  ],
+  "chiffres": [
+    {
+      "value": "500",
+      "label": "soldats de la force internationale attendus à Gaza d'ici deux mois",
+      "value_en": "500",
+      "label_en": "troops of the international force expected in Gaza within two months",
+      "key": "monde"
+    },
+    {
+      "value": "3 915",
+      "label": "disparus des inondations d'août déclarés morts par le Népal",
+      "value_en": "3,915",
+      "label_en": "people missing since the August floods declared dead by Nepal",
+      "key": "climat"
+    },
+    {
+      "value": "467 801",
+      "label": "participants suivis dans l'étude du CIRC sur téléphone portable et tumeurs cérébrales",
+      "value_en": "467,801",
+      "label_en": "participants followed in the IARC study on mobile phones and brain tumours",
+      "key": "sciences"
+    },
+    {
+      "value": "+4,9 %",
+      "label": "la hausse de Thales jeudi, en tête d'une séance portée par la défense à Paris",
+      "value_en": "+4.9%",
+      "label_en": "Thales's rise on Thursday, leading a defence-driven session in Paris",
+      "key": "eco"
+    }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "Gaza : 500 soldats internationaux attendus d'ici deux mois",
+          "summary": "La force internationale de stabilisation commandée par les États-Unis prévoit de déployer jusqu'à 500 militaires à Gaza d'ici deux mois, a annoncé jeudi 3 décembre le général américain qui la dirige. Des soldats du Maroc, du Kosovo et d'Albanie en feront partie, dans une zone contrôlée par l'armée israélienne.",
+          "why": "Ce déploiement est une étape concrète de la force internationale prévue pour stabiliser Gaza.",
+          "en": {
+            "title": "Gaza: 500 international troops expected within two months",
+            "summary": "The US-commanded International Stabilization Force plans to deploy up to 500 personnel in Gaza within two months, the US general leading it announced on Thursday, December 3. Troops from Morocco, Kosovo and Albania will be part of it, in an area controlled by the Israeli military.",
+            "why": "The deployment is a concrete step for the international force meant to stabilise Gaza."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "Five hundred international troops to deploy to Gaza ‘within two months’",
+          "sourceDate": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
+          "lieu": {
+            "nom": "Gaza, Territoires palestiniens",
+            "nom_en": "Gaza, Palestinian territories",
+            "lat": 31.5,
+            "lon": 34.47,
+            "echelle": "region"
+          }
+        },
+        {
+          "title": "Kyiv : au moins quatre morts dans la frappe d'un centre commercial",
+          "summary": "Une attaque russe a touché un centre commercial de Kyiv jeudi 3 décembre, tuant au moins quatre personnes. La capitale ukrainienne subit des frappes meurtrières depuis plusieurs jours.",
+          "why": "Ces frappes répétées sur la capitale ukrainienne touchent directement des lieux fréquentés par des civils.",
+          "en": {
+            "title": "Kyiv: at least four killed as strike hits shopping centre",
+            "summary": "A Russian attack hit a shopping centre in Kyiv on Thursday, December 3, killing at least four people. The Ukrainian capital has been under deadly strikes for several days.",
+            "why": "These repeated strikes on the Ukrainian capital directly hit places used by civilians."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "Four killed in Russian attack on Kyiv shopping centre",
+          "sourceDate": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre",
+          "lieu": {
+            "nom": "Kyiv, Ukraine",
+            "nom_en": "Kyiv, Ukraine",
+            "lat": 50.45,
+            "lon": 30.52,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "Budget 2027 : le Sénat réduit à nouveau les crédits de l'AME",
+          "summary": "Les sénateurs ont adopté jeudi 3 décembre, par 196 voix contre 130, des amendements qui réduisent le budget de l'aide médicale d'État destinée aux sans-papiers. Le gouvernement s'y oppose et rien ne garantit que la mesure figurera dans la version finale du budget.",
+          "why": "L'AME est devenue un marqueur politique du débat budgétaire, et son sort dépendra de la suite de l'examen du budget.",
+          "en": {
+            "title": "2027 budget: Senate again cuts funding for state medical aid",
+            "summary": "On Thursday, December 3, senators adopted by 196 votes to 130 amendments cutting the budget of state medical aid (AME), which covers undocumented migrants. The government opposes the move and there is no guarantee it will survive in the final version of the budget.",
+            "why": "AME has become a political marker in the budget debate, and its fate will depend on the rest of the budget process."
+          },
+          "source": "Ouest-France",
+          "sourceTitle": "Aide médicale d’état : les sénateurs réduisent à nouveau le budget de l’AME pour les sans-papiers",
+          "sourceDate": "2026-12-03",
+          "url": "https://www.ouest-france.fr/societe/immigration/sans-papiers/les-senateurs-reduisent-a-nouveau-le-budget-de-laide-medicale-detat-pour-les-sans-papiers-295ed0a4-ef75-11f1-abac-4b71c6510ef6",
+          "lieu": {
+            "nom": "Paris",
+            "nom_en": "Paris, France",
+            "lat": 48.85,
+            "lon": 2.34,
+            "echelle": "ville"
+          }
+        },
+        {
+          "title": "Accord au Parlement sur l'imprescriptibilité des crimes sexuels sur mineurs",
+          "summary": "Députés et sénateurs réunis en commission mixte paritaire se sont accordés jeudi 3 décembre pour rendre imprescriptibles les viols, viols aggravés et viols incestueux commis sur des mineurs. Le texte doit encore être définitivement adopté par les deux chambres.",
+          "why": "Aujourd'hui, seuls les crimes contre l'humanité sont imprescriptibles en droit français : la réforme ouvrirait une exception majeure.",
+          "en": {
+            "title": "Parliament agrees to end statute of limitations on child sex crimes",
+            "summary": "A joint committee of MPs and senators agreed on Thursday, December 3 to remove the statute of limitations on rape, aggravated rape and incestuous rape committed against minors. Both chambers must still give the text final approval.",
+            "why": "Currently only crimes against humanity are exempt from the statute of limitations under French law: the reform would create a major exception."
+          },
+          "source": "Ouest-France",
+          "sourceTitle": "Projet de loi : le Parlement trouve un accord sur l’imprescriptibilité des crimes sexuels commis sur les mineurs",
+          "sourceDate": "2026-12-03",
+          "url": "https://www.ouest-france.fr/faits-divers/violence-sexuelle/projet-de-loi-le-parlement-trouve-un-accord-sur-limprescriptibilite-des-crimes-sexuels-commis-sur-les-mineurs-69485400-ef44-11f1-a017-cdc15e202018"
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": [
+        {
+          "title": "Le CAC 40 grappille 0,08 %, porté par la défense",
+          "summary": "La Bourse de Paris a terminé en légère hausse jeudi 3 décembre, le CAC 40 gagnant 0,08 % à 8 365,59 points. Les valeurs de défense ont mené la séance, avec Thales en hausse de 4,9 % et Dassault Aviation de 4,05 %.",
+          "en": {
+            "title": "CAC 40 edges up 0.08%, lifted by defence stocks",
+            "summary": "The Paris stock exchange closed slightly higher on Thursday, December 3, with the CAC 40 up 0.08% at 8,365.59 points. Defence stocks led the session, with Thales up 4.9% and Dassault Aviation up 4.05%."
+          },
+          "source": "BFM Bourse",
+          "sourceTitle": "Cac 40 : Alors que la défense a grimpé à la Bourse de Paris, le CAC 40 gagne encore un peu de terrain",
+          "sourceDate": "2026-12-03",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-alors-que-la-defense-a-grimpe-a-la-bourse-de-paris-le-cac-40-gagne-encore-un-peu-de-terrain-1174946.html"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": [
+        {
+          "title": "Nvidia : Jensen Huang interrogé au Sénat sur les puces passées en Chine",
+          "summary": "Le patron de Nvidia, Jensen Huang, a témoigné publiquement jeudi 3 décembre devant la commission bancaire du Sénat américain. Des sénateurs démocrates et républicains l'ont vivement interrogé sur le détournement présumé de puces d'intelligence artificielle vers la Chine.",
+          "why": "L'affaire pourrait conduire Washington à durcir le contrôle des exportations de puces, au cœur de la rivalité technologique avec Pékin.",
+          "en": {
+            "title": "Nvidia: Jensen Huang grilled in Senate over chips reaching China",
+            "summary": "Nvidia chief executive Jensen Huang testified publicly on Thursday, December 3 before the US Senate Banking Committee. Democratic and Republican senators sharply questioned him over the alleged diversion of artificial intelligence chips to China.",
+            "why": "The affair could lead Washington to tighten chip export controls, a core issue in the technology rivalry with Beijing."
+          },
+          "source": "The Washington Post",
+          "sourceTitle": "Nvidia CEO shifts his tone on chip smuggling in tough Senate hearing",
+          "sourceDate": "2026-12-03",
+          "url": "https://www.washingtonpost.com/technology/2026/12/03/jensen-huang-hearing-live-updates-nvidia-ceo-testify-before-senate-committee/",
+          "lieu": {
+            "nom": "Washington, États-Unis",
+            "nom_en": "Washington, United States",
+            "lat": 38.9,
+            "lon": -77.04,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": [
+        {
+          "title": "Téléphone portable : pas de lien avec les tumeurs cérébrales, selon le CIRC",
+          "summary": "Une étude du Centre international de recherche sur le cancer, publiée le 3 décembre dans Environmental Research, a suivi 467 801 participants de la cohorte britannique UK Biobank pendant 13 ans en médiane. Sur 1 607 cas de tumeurs cérébrales, aucune association n'a été observée avec l'usage du téléphone portable.",
+          "en": {
+            "title": "Mobile phones: no link with brain tumours, says IARC",
+            "summary": "A study by the International Agency for Research on Cancer, published on December 3 in Environmental Research, followed 467,801 participants in the UK Biobank cohort for a median of 13 years. Among 1,607 brain tumour cases, no association was observed with mobile phone use."
+          },
+          "source": "Centre international de recherche sur le cancer (CIRC/OMS)",
+          "sourceTitle": "Mobile phone use and brain tumour risk: evidence from the UK Biobank Cohort",
+          "sourceDate": "2026-12-03",
+          "url": "https://www.iarc.who.int/news-events/mobile-phone-use-and-brain-tumour-risk-evidence-from-the-uk-biobank-cohort"
+        }
+      ]
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": [
+        {
+          "title": "El Niño : l'épisode le plus fort jamais enregistré, selon l'ONU",
+          "summary": "L'agence météorologique de l'ONU a indiqué jeudi 3 décembre que l'épisode El Niño en cours est le plus puissant jamais mesuré. Son pic est attendu en décembre et janvier.",
+          "why": "Un El Niño record accroît les risques de chaleurs, de sécheresses et d'inondations dans le monde, avec des effets attendus jusqu'en 2027.",
+          "en": {
+            "title": "El Niño: strongest episode on record, says the UN",
+            "summary": "The UN weather agency said on Thursday, December 3 that the current El Niño is the strongest ever measured. Its peak is expected in December and January.",
+            "why": "A record El Niño raises the risk of heat, drought and flooding worldwide, with effects expected into 2027."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "‘Strongest El Nino on record’ to peak in December-January, UN warns",
+          "sourceDate": "2026-12-03",
+          "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns"
+        },
+        {
+          "title": "Népal : 3 915 disparus des inondations d'août déclarés morts",
+          "summary": "Le Népal a officiellement déclaré morts 3 915 disparus des inondations meurtrières qui ont frappé le pays en août.",
+          "en": {
+            "title": "Nepal: 3,915 missing since August floods declared dead",
+            "summary": "Nepal has officially declared dead 3,915 people missing since the deadly floods that struck the country in August."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "Nepal declares dead thousands of people missing after August floods",
+          "sourceDate": "2026-12-03",
+          "url": "https://aljazeera.com/news/2026/12/3/nepal-declares-dead-thousands-of-people-missing-after-august-floods",
+          "lieu": {
+            "nom": "Népal",
+            "nom_en": "Nepal",
+            "lat": 28.4,
+            "lon": 84.1,
+            "echelle": "pays"
+          }
+        },
+        {
+          "title": "Canada : la loi pour accélérer les grands projets passe aux Communes",
+          "summary": "Le projet de loi C-39, qui permet d'accélérer les grands projets jugés d'intérêt national, a été adopté par la Chambre des communes canadienne. Des groupes de défense de l'environnement le critiquent.",
+          "en": {
+            "title": "Canada: bill to fast-track major projects clears the Commons",
+            "summary": "Bill C-39, which allows major projects deemed in the national interest to be fast-tracked, has been passed by Canada's House of Commons. Environmental groups have criticised it."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "Canada’s controversial bill to fast-track projects clears House of Commons",
+          "sourceDate": "2026-12-04",
+          "url": "https://www.aljazeera.com/news/2026/12/4/canadas-controversial-bill-to-fast-track-projects-clears-house-of-commons",
+          "lieu": {
+            "nom": "Ottawa, Canada",
+            "nom_en": "Ottawa, Canada",
+            "lat": 45.42,
+            "lon": -75.7,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Ligue 3 : Caen battu 3-0 à domicile par Cannes",
+          "summary": "Le SM Caen s'est incliné 3-0 face à l'AS Cannes jeudi 3 décembre, lors de la 14e journée de Ligue 3. Les Normands enchaînent une troisième défaite consécutive.",
+          "en": {
+            "title": "Ligue 3: Caen beaten 3-0 at home by Cannes",
+            "summary": "SM Caen lost 3-0 to AS Cannes on Thursday, December 3, on matchday 14 of Ligue 3 (France's third tier). The Normandy club has now lost three games in a row."
+          },
+          "source": "Ouest-France",
+          "sourceTitle": "Ligue 3. Le SM Caen coule à domicile face à l’AS Cannes",
+          "sourceDate": "2026-12-03",
+          "url": "https://footamateur.ouest-france.fr/ligue-3-le-sm-caen-coule-a-domicile-face-a-las-cannes/",
+          "lieu": {
+            "nom": "Caen, Calvados",
+            "nom_en": "Caen, France",
+            "lat": 49.18,
+            "lon": -0.37,
+            "echelle": "ville"
+          }
+        },
+        {
+          "title": "Handball : Cesson-Rennes encore battu, cette fois par Saran",
+          "summary": "Cesson-Rennes a de nouveau perdu, face à Saran. Le club breton n'a plus gagné depuis septembre.",
+          "en": {
+            "title": "Handball: Cesson-Rennes beaten again, this time by Saran",
+            "summary": "Cesson-Rennes lost again, this time to Saran. The Brittany club has not won since September."
+          },
+          "source": "Ouest-France",
+          "sourceTitle": "Handball. « On n’a pas gagné depuis septembre, imaginez… » : à Cesson Rennes, encore battu par Saran, la sensation du jour sans fin",
+          "url": "https://www.ouest-france.fr/sport/handball/cesson-rennes-metropole/handball-on-na-pas-gagne-depuis-septembre-imaginez-a-cesson-rennes-encore-battu-par-saran-la-sensation-du-jour-sans-fin-a1c47d02-ef4b-11f1-a017-cdc15e202018",
+          "lieu": {
+            "nom": "Cesson-Sévigné, Ille-et-Vilaine",
+            "nom_en": "Cesson-Sévigné, France",
+            "lat": 48.12,
+            "lon": -1.6,
+            "echelle": "ville"
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
