@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T07:07:07+01:00",
+  "une": { "key": "france", "index": 0 },
+  "overview": [
+    "Un hommage national a été rendu vendredi aux Invalides aux victimes de l'attentat raciste de Trappes et La Verrière, sous la présidence du Premier ministre Sébastien Lecornu.",
+    "Météo-France a confirmé que 2026 est l'année la plus chaude jamais enregistrée en France, avec une température moyenne de 15 °C.",
+    "Aux États-Unis, l'économie a perdu 6 000 emplois en novembre, à quelques jours d'une décision de la Fed attendue le 9 décembre.",
+    "À Paris, le CAC 40 a reculé de 0,22 % vendredi, mais gagne 2,35 % sur la semaine.",
+    "Au Venezuela, l'opposant Edmundo González est rentré à Caracas après plus de deux ans d'exil en Espagne."
+  ],
+  "overview_en": [
+    "A national tribute was held on Friday at Les Invalides for the victims of the racist attack in Trappes and La Verrière, led by Prime Minister Sébastien Lecornu.",
+    "Météo-France confirmed that 2026 is the hottest year on record in France, with an average temperature of 15°C.",
+    "In the United States, the economy lost 6,000 jobs in November, days before a Federal Reserve decision due on December 9.",
+    "In Paris, the CAC 40 fell 0.22% on Friday but gained 2.35% over the week.",
+    "In Venezuela, opposition figure Edmundo González returned to Caracas after more than two years in exile in Spain."
+  ],
+  "chiffres": [
+    { "value": "15 °C", "label": "température moyenne en France en 2026, année la plus chaude jamais enregistrée", "value_en": "15°C", "label_en": "average temperature in France in 2026, the hottest year on record", "key": "climat" },
+    { "value": "−6 000", "label": "emplois perdus aux États-Unis en novembre", "value_en": "−6,000", "label_en": "jobs lost in the United States in November", "key": "eco" },
+    { "value": "4 %", "label": "taux de chômage américain en novembre, contre 4,1 % le mois précédent", "value_en": "4%", "label_en": "US unemployment rate in November, down from 4.1% the previous month", "key": "eco" },
+    { "value": "+2,35 %", "label": "hausse du CAC 40 sur la semaine, malgré un repli vendredi", "value_en": "+2.35%", "label_en": "weekly gain for the CAC 40, despite a dip on Friday", "key": "eco" }
+  ],
+  "categories": [
+    { "key": "monde", "name": "International", "items": [
+      {
+        "title": "Venezuela : Edmundo González rentre après deux ans d'exil",
+        "summary": "L'ancien candidat de l'opposition Edmundo González est rentré au Venezuela jeudi 3 décembre, après plus de deux ans d'exil en Espagne. Il a été accueilli à l'aéroport par María Corina Machado, puis a rejoint Caracas avec un cortège de partisans.",
+        "en": {
+          "title": "Venezuela: Edmundo González returns after two years in exile",
+          "summary": "Former opposition candidate Edmundo González returned to Venezuela on Thursday, December 3, after more than two years in exile in Spain. He was met at the airport by María Corina Machado, then travelled to Caracas with a convoy of supporters."
+        },
+        "source": "France 24",
+        "sourceTitle": "Excandidato opositor Edmundo González regresa a Venezuela tras dos años de exilio",
+        "sourceDate": "2026-12-04",
+        "url": "https://www.france24.com/es/minuto-a-minuto/20261204-excandidato-opositor-edmundo-gonz%C3%A1lez-regresa-a-venezuela-tras-dos-a%C3%B1os-de-exilio",
+        "lieu": { "nom": "Caracas, Venezuela", "nom_en": "Caracas, Venezuela", "lat": 10.5, "lon": -66.9 }
+      }
+    ] },
+    { "key": "france", "name": "France", "items": [
+      {
+        "title": "Hommage national aux victimes de l'attentat raciste de Trappes",
+        "summary": "Un hommage national a été rendu vendredi 4 décembre aux Invalides aux victimes de l'attentat raciste de Trappes et La Verrière (Yvelines), dont Pengo Bossio Wangi, tué lors de l'attaque. Le Premier ministre Sébastien Lecornu a appelé à « regarder en face le racisme qui tue en France ».",
+        "why": "C'est la reconnaissance officielle, au plus haut niveau de l'État, du caractère raciste et terroriste de cette attaque.",
+        "en": {
+          "title": "National tribute to the victims of the racist attack in Trappes",
+          "summary": "A national tribute was held on Friday, December 4, at Les Invalides in Paris for the victims of the racist attack in Trappes and La Verrière (Yvelines), including Pengo Bossio Wangi, who was killed in the attack. Prime Minister Sébastien Lecornu called on the country to \"face up to the racism that kills in France\".",
+          "why": "It is official recognition, at the highest level of the state, of the racist and terrorist nature of the attack."
+        },
+        "source": "Public Sénat",
+        "sourceTitle": "Hommage national aux victimes de l’attentat raciste de Trappes et La Verrière : Sébastien Lecornu appelle à « regarder en face le racisme qui tue en France »",
+        "sourceDate": "2026-12-04",
+        "url": "https://www.publicsenat.fr/actualites/politique/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-sebastien-lecornu-appelle-a-regarder-en-face-le-racisme-qui-tue-en-france",
+        "lieu": { "nom": "Paris", "nom_en": "Paris, France", "lat": 48.86, "lon": 2.31, "echelle": "ville" }
+      }
+    ] },
+    { "key": "eco", "name": "Économie & marchés", "items": [
+      {
+        "title": "États-Unis : 6 000 emplois perdus en novembre, contre toute attente",
+        "summary": "L'économie américaine a perdu 6 000 emplois en novembre, selon le rapport publié vendredi 4 décembre, alors que les économistes attendaient des créations. Le taux de chômage est descendu à 4 %, contre 4,1 %, et les chiffres de septembre et octobre ont été révisés de 78 000 postes à la baisse.",
+        "why": "Ce recul complique la décision de la Réserve fédérale, attendue le 9 décembre, dont les choix pèsent sur les marchés et sur l'euro.",
+        "en": {
+          "title": "US unexpectedly loses 6,000 jobs in November",
+          "summary": "The US economy lost 6,000 jobs in November, according to the report released on Friday, December 4, whereas economists had expected gains. The unemployment rate fell to 4% from 4.1%, and the September and October figures were revised down by 78,000 jobs.",
+          "why": "The decline complicates the Federal Reserve's decision due on December 9, whose choices weigh on markets and on the euro."
+        },
+        "source": "CNBC",
+        "sourceTitle": "Jobs report November 2026: Payrolls drop 6,000, unemployment 4%",
+        "sourceDate": "2026-12-04",
+        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      },
+      {
+        "title": "Le CAC 40 recule vendredi mais gagne 2,35 % sur la semaine",
+        "summary": "La Bourse de Paris a cédé 0,22 % vendredi 4 décembre, à 8 347,40 points, mettant fin à une série de trois hausses. Les doutes sur la rentabilité de l'intelligence artificielle ont pesé, mais l'indice termine la semaine en hausse de 2,35 %.",
+        "en": {
+          "title": "CAC 40 slips on Friday but gains 2.35% over the week",
+          "summary": "The Paris stock market fell 0.22% on Friday, December 4, to 8,347.40 points, ending a run of three gains. Doubts about the profitability of artificial intelligence weighed on stocks, but the index ended the week up 2.35%."
+        },
+        "source": "Option Finance",
+        "sourceTitle": "Le CAC 40 stoppe sa série, l'IA questionne encore",
+        "sourceDate": "2026-12-04",
+        "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-04-le-cac-40-stoppe-sa-serie-lia-questionne-encore.html",
+        "lieu": { "nom": "Paris", "nom_en": "Paris, France", "lat": 48.87, "lon": 2.34, "echelle": "ville" }
+      }
+    ] },
+    { "key": "tech", "name": "Tech & IA", "items": [] },
+    { "key": "sciences", "name": "Sciences & santé", "items": [] },
+    { "key": "climat", "name": "Climat & environnement", "items": [
+      {
+        "title": "2026, année la plus chaude jamais enregistrée en France",
+        "summary": "Météo-France a présenté jeudi 3 décembre son bilan provisoire : 2026 est l'année la plus chaude jamais enregistrée en France, avec une température moyenne de 15 °C.",
+        "why": "Ce record confirme l'accélération du réchauffement en France et pèse sur les plans d'adaptation aux canicules et aux feux de forêt.",
+        "en": {
+          "title": "2026 is France's hottest year on record",
+          "summary": "Météo-France presented its provisional assessment on Thursday, December 3: 2026 is the hottest year ever recorded in France, with an average temperature of 15°C.",
+          "why": "The record confirms that warming is accelerating in France and puts pressure on plans to adapt to heatwaves and wildfires."
+        },
+        "source": "France 24",
+        "sourceTitle": "France records 2026 as hottest year ever, with temperatures averaging 15°C",
+        "sourceDate": "2026-12-03",
+        "url": "https://www.france24.com/en/france/20261203-france-records-2026-as-hottest-year-ever-with-temperatures-averaging-15%C2%B0c",
+        "lieu": { "nom": "France", "nom_en": "France", "lat": 46.6, "lon": 2.4, "echelle": "pays" }
+      }
+    ] },
+    { "key": "sport", "name": "Sport", "items": [
+      {
+        "title": "Ligue 1 : le PSG s'impose 2-0 à Toulouse malgré une expulsion",
+        "summary": "Le Paris Saint-Germain a battu Toulouse 2-0 vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1. Un but contre son camp de Mark McKenzie (15e) et un but de Ferran Torres (30e) ont fait la différence, malgré l'expulsion de Senny Mayulu en seconde période.",
+        "en": {
+          "title": "Ligue 1: PSG win 2-0 in Toulouse despite a red card",
+          "summary": "Paris Saint-Germain beat Toulouse 2-0 on Friday, December 4, opening Ligue 1's 13th round. An own goal by Mark McKenzie (15th minute) and a goal by Ferran Torres (30th) made the difference, despite Senny Mayulu being sent off in the second half."
+        },
+        "source": "ESPN",
+        "sourceTitle": "Toulouse 0-2 PSG (Dec 4, 2026) Game Analysis - ESPN",
+        "sourceDate": "2026-12-04",
+        "url": "https://www.espn.com/soccer/report/_/gameId/401876378",
+        "lieu": { "nom": "Toulouse", "nom_en": "Toulouse, France", "lat": 43.6, "lon": 1.44, "echelle": "ville" }
+      }
+    ] }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
