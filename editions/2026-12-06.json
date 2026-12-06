@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-06T20:03:31+01:00",
+  "une": {
+    "key": "monde",
+    "index": 0
+  },
+  "overview": [
+    "Israël affirme avoir tué le chef de la branche armée du Hamas lors d'une frappe nocturne sur Gaza, alors que le Board of Peace tente de faire avancer un plan de désarmement.",
+    "En Chine, l'incendie d'un camion dans un tunnel autoroutier du Fujian a tué 26 personnes, pour la plupart passagères d'un car.",
+    "Au Pakistan, le groupe canadien Barrick suspend son projet minier de Reko Diq après la mort de huit otages.",
+    "En France, Raphaël Glucksmann a tenu dimanche son premier grand meeting de campagne à Paris, et le gouvernement s'apprête à présenter un plan d'adaptation climatique de 50 milliards d'euros sur cinq ans."
+  ],
+  "overview_en": [
+    "Israel says it killed the head of Hamas's armed wing in an overnight strike on Gaza, as the Board of Peace tries to advance a disarmament plan.",
+    "In China, a truck fire in a motorway tunnel in Fujian killed 26 people, most of them passengers on a bus.",
+    "In Pakistan, Canadian miner Barrick has suspended its Reko Diq project after eight hostages were killed.",
+    "In France, Raphaël Glucksmann held his first major campaign rally in Paris on Sunday, and the government is about to present a €50 billion, five-year climate adaptation plan."
+  ],
+  "chiffres": [
+    {
+      "value": "26",
+      "label": "morts dans l'incendie d'un tunnel autoroutier au Fujian, en Chine",
+      "value_en": "26",
+      "label_en": "dead in a motorway tunnel fire in Fujian, China",
+      "key": "monde"
+    },
+    {
+      "value": "8",
+      "label": "otages tués sur le site minier de Reko Diq, au Pakistan",
+      "value_en": "8",
+      "label_en": "hostages killed at the Reko Diq mining site in Pakistan",
+      "key": "eco"
+    },
+    {
+      "value": "50 Md€",
+      "label": "sur cinq ans pour adapter la France au réchauffement climatique",
+      "value_en": "€50bn",
+      "label_en": "over five years to adapt France to global warming",
+      "key": "climat"
+    },
+    {
+      "value": "3",
+      "label": "nouveaux cas de diphtérie dans une même famille à Lille",
+      "value_en": "3",
+      "label_en": "new diphtheria cases in a single family in Lille",
+      "key": "sciences"
+    }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "Gaza : Israël dit avoir tué le chef de la branche armée du Hamas",
+          "summary": "L'armée israélienne affirme avoir tué Nafez Sabih, chef de la branche armée du Hamas, lors d'une frappe nocturne sur la ville de Gaza, dans la nuit de samedi à dimanche 6 décembre. Selon le ministère de la Santé de Gaza, la frappe a tué six Palestiniens. Le Hamas a confirmé sa mort.",
+          "why": "La frappe intervient alors que le Board of Peace américain tente d'imposer un plan de désarmement du Hamas et de retrait israélien, et fragilise encore le cessez-le-feu.",
+          "en": {
+            "title": "Gaza: Israel says it killed the head of Hamas's armed wing",
+            "summary": "The Israeli military says it killed Nafez Sabih, head of Hamas's armed wing, in an overnight strike on Gaza City on the night of Saturday to Sunday, December 6. According to Gaza's Health Ministry, the strike killed six Palestinians. Hamas confirmed his death.",
+            "why": "The strike comes as the US-led Board of Peace tries to push through a plan for Hamas to disarm and Israeli forces to withdraw, and further strains the ceasefire."
+          },
+          "source": "NPR",
+          "sourceTitle": "Israeli strike kills Hamas military chief in Gaza",
+          "sourceDate": "2026-12-06",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+          "lieu": {
+            "nom": "Gaza, Territoires palestiniens",
+            "nom_en": "Gaza City, Palestinian Territories",
+            "lat": 31.5,
+            "lon": 34.47,
+            "echelle": "ville"
+          }
+        },
+        {
+          "title": "Chine : 26 morts dans l'incendie d'un tunnel autoroutier au Fujian",
+          "summary": "Un camion a pris feu vendredi 5 décembre vers 23 h 50 dans le tunnel de Jikeng, sur une autoroute du Fujian. La plupart des 26 victimes voyageaient dans un car qui suivait le camion. Selon les médias d'État, le chauffeur a détaché sa cabine et laissé la remorque en feu dans le tunnel.",
+          "why": "Il s'agit de l'un des incendies de tunnel routier les plus meurtriers depuis des années ; le Conseil des affaires de l'État supervise directement l'enquête.",
+          "en": {
+            "title": "China: 26 dead in a motorway tunnel fire in Fujian",
+            "summary": "A truck caught fire at about 11:50 pm on Friday, December 5, in the Jikeng tunnel on a motorway in Fujian. Most of the 26 victims were travelling on a bus behind the truck. According to state media, the driver detached his cab and left the burning trailer in the tunnel.",
+            "why": "It is one of the deadliest road tunnel fires in years; China's State Council is directly overseeing the investigation."
+          },
+          "source": "Bangkok Post",
+          "sourceTitle": "China tunnel fire kills 26, world's deadliest in years",
+          "url": "https://www.bangkokpost.com/world/3367071/china-tunnel-fire-kills-26-worlds-deadliest-in-years",
+          "lieu": {
+            "nom": "Fujian, Chine",
+            "nom_en": "Fujian, China",
+            "lat": 26.1,
+            "lon": 118.0,
+            "echelle": "region"
+          }
+        },
+        {
+          "title": "Liban : le président Aoun appelle à l'apaisement après des jours de manifestations",
+          "summary": "Le président Joseph Aoun a appelé dimanche 6 décembre à la désescalade après plusieurs jours de manifestations de partisans du Hezbollah. Elles ont éclaté après le renvoi devant le Conseil de justice de 13 personnes accusées de trafic d'explosifs pour le mouvement. Selon le Premier ministre Nawaf Salam, au moins 80 militaires et membres des forces de sécurité ont été blessés.",
+          "en": {
+            "title": "Lebanon: President Aoun calls for calm after days of protests",
+            "summary": "President Joseph Aoun called for de-escalation on Sunday, December 6, after several days of protests by Hezbollah supporters. They broke out after 13 people accused of smuggling explosives for the group were referred to the Judicial Council. According to Prime Minister Nawaf Salam, at least 80 soldiers and security personnel have been injured."
+          },
+          "source": "Al-Monitor",
+          "sourceTitle": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters",
+          "sourceDate": "2026-12-06",
+          "url": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-urges-de-escalation-after-days-protests-hezbollah-supporters",
+          "lieu": {
+            "nom": "Beyrouth, Liban",
+            "nom_en": "Beirut, Lebanon",
+            "lat": 33.89,
+            "lon": 35.5,
+            "echelle": "ville"
+          }
+        },
+        {
+          "title": "Arabie saoudite : un drone frappe la tour Faisaliah à Riyad",
+          "summary": "Un drone a explosé dimanche 6 décembre contre la façade de la tour Faisaliah, l'un des gratte-ciel emblématiques de Riyad. Aucun blessé n'a été signalé. Les Houthis du Yémen avaient annoncé la veille qu'ils viseraient la tour, en riposte à une attaque de la coalition sur une installation pétrolière à Sanaa.",
+          "en": {
+            "title": "Saudi Arabia: drone strikes Riyadh's Faisaliah Tower",
+            "summary": "A drone exploded against the facade of the Faisaliah Tower, one of Riyadh's landmark skyscrapers, on Sunday, December 6. No injuries were reported. Yemen's Houthis had said the day before that they would target the tower in retaliation for a coalition attack on an oil installation in Sanaa."
+          },
+          "source": "GMA News",
+          "sourceTitle": "Drone strikes Riyadh's Faisaliah Tower, no injuries reported",
+          "url": "https://www.gmanetwork.com/news/topstories/world/1011845/drone-strikes-riyadh-s-faisaliah-tower-no-injuries-reported/story/",
+          "lieu": {
+            "nom": "Riyad, Arabie saoudite",
+            "nom_en": "Riyadh, Saudi Arabia",
+            "lat": 24.69,
+            "lon": 46.69,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "Présidentielle 2027 : Raphaël Glucksmann tient son premier grand meeting à Paris",
+          "summary": "Raphaël Glucksmann a tenu dimanche 6 décembre à Paris son premier grand meeting de campagne pour la présidentielle de 2027. Distancé à gauche par Jean-Luc Mélenchon dans les sondages, il s'est présenté comme le recours face à un second tour Mélenchon-Le Pen, qu'il juge « suicidaire ».",
+          "why": "Ce meeting devait relancer une campagne qui peine dans les sondages et peser sur la recomposition de la gauche avant 2027.",
+          "en": {
+            "title": "2027 election: Raphaël Glucksmann holds his first major rally in Paris",
+            "summary": "Raphaël Glucksmann held his first major campaign rally for the 2027 presidential election in Paris on Sunday, December 6. Trailing Jean-Luc Mélenchon on the left in the polls, he presented himself as the alternative to a Mélenchon–Le Pen runoff, which he called \"suicidal\".",
+            "why": "The rally was meant to relaunch a campaign struggling in the polls and to weigh on the reshaping of the left ahead of 2027."
+          },
+          "source": "LCP",
+          "sourceTitle": "Lors de son premier grand meeting parisien, Raphaël Glucksmann se rêve en recours d'un 'second tour suicidaire' entre Mélenchon et Le Pen",
+          "sourceDate": "2026-12-06",
+          "url": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
+          "lieu": {
+            "nom": "Paris",
+            "nom_en": "Paris, France",
+            "lat": 48.86,
+            "lon": 2.35,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": [
+        {
+          "title": "Pakistan : Barrick suspend Reko Diq après la mort de huit otages",
+          "summary": "Le groupe minier canadien Barrick a suspendu toutes les opérations de son projet de cuivre et d'or de Reko Diq, au Baloutchistan, après que des militants ont tué huit otages, dont un Australien et deux Sud-Africains. L'entreprise n'a donné aucun calendrier de reprise.",
+          "why": "La sécurité au Baloutchistan devient un risque majeur pour les investissements miniers étrangers au Pakistan.",
+          "en": {
+            "title": "Pakistan: Barrick suspends Reko Diq after eight hostages killed",
+            "summary": "Canadian miner Barrick has suspended all operations at its Reko Diq copper and gold project in Balochistan after militants killed eight hostages, including an Australian and two South Africans. The company gave no timeline for resuming work.",
+            "why": "Security in Balochistan is becoming a major risk for foreign mining investment in Pakistan."
+          },
+          "source": "KSAT (AP)",
+          "sourceTitle": "Canadian company suspends operations at Pakistan mining project after militants kill 8 hostages",
+          "sourceDate": "2026-12-06",
+          "url": "https://www.ksat.com/news/world/2026/12/06/canadian-company-suspends-operations-at-pakistan-mining-project-after-militants-kill-8-hostages/",
+          "lieu": {
+            "nom": "Baloutchistan, Pakistan",
+            "nom_en": "Balochistan, Pakistan",
+            "lat": 28.5,
+            "lon": 65.0,
+            "echelle": "region"
+          }
+        },
+        {
+          "title": "Nvidia manque la date limite de son rapport trimestriel, une première depuis 2006",
+          "summary": "Nvidia a déposé le 4 décembre un avis de retard au lieu de son rapport trimestriel 10-Q, une première depuis 2006. Le retard est lié à une enquête interne visant notamment son ancien responsable des ventes, Ajay Puri. Le groupe prévoit de publier le rapport d'ici au 9 décembre.",
+          "en": {
+            "title": "Nvidia misses its quarterly filing deadline, a first since 2006",
+            "summary": "On December 4, Nvidia filed a late-filing notice instead of its quarterly 10-Q report, a first since 2006. The delay is linked to an internal investigation involving in particular its former sales chief, Ajay Puri. The company expects to file the report by December 9."
+          },
+          "source": "Business Today",
+          "sourceTitle": "Governance crisis deepen: Nvidia misses 10 Q deadline for first time since 2006, probes ex sales chief Ajay Puri",
+          "sourceDate": "2026-12-05",
+          "url": "https://www.businesstoday.in/latest/corporate/story/governance-crisis-nvidia-misses-10-q-deadline-for-first-time-since-2006-probes-ex-sales-chief-ajay-puri-571412-2026-12-05"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": [
+        {
+          "title": "OpenAI et Anthropic disent que leurs IA ont trouvé des failles en cryptographie",
+          "summary": "Dans une déclaration commune publiée le 5 décembre, OpenAI et Anthropic indiquent que leurs chercheurs ont trouvé, chacun de leur côté, des faiblesses dans une partie de la cryptographie qui protège Internet en testant des modèles non publiés. Selon elles, ces failles ne constituent pas une menace immédiate et ne touchent pas les normes post-quantiques du NIST. Les deux entreprises accélèrent leur passage au chiffrement post-quantique, visé pour début 2027.",
+          "why": "Si elle se confirme, la capacité des IA à affaiblir le chiffrement actuel pousse à accélérer la migration vers des protections post-quantiques.",
+          "en": {
+            "title": "OpenAI and Anthropic say their AI found weaknesses in cryptography",
+            "summary": "In a joint statement released on December 5, OpenAI and Anthropic said their researchers had separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. According to the companies, the flaws are not an immediate threat and do not affect NIST's post-quantum standards. Both are speeding up their move to post-quantum encryption, now targeted for early 2027.",
+            "why": "If confirmed, AI's ability to weaken current encryption adds pressure to speed up the migration to post-quantum protection."
+          },
+          "source": "The Block",
+          "sourceTitle": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+          "sourceDate": "2026-12-05",
+          "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786"
+        }
+      ]
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": [
+        {
+          "title": "Diphtérie : trois nouveaux cas dans une même famille à Lille",
+          "summary": "L'ARS Hauts-de-France a annoncé samedi 5 décembre trois nouveaux cas de diphtérie chez deux enfants et un adulte d'une même famille lilloise. C'est le troisième foyer détecté dans le Nord depuis septembre. Les autorités rappellent l'importance de la vaccination et des rappels chez l'adulte.",
+          "why": "La diphtérie, devenue très rare en France, reste évitable par la vaccination : ces foyers rappellent l'importance des rappels à l'âge adulte.",
+          "en": {
+            "title": "Diphtheria: three new cases in one family in Lille",
+            "summary": "The Hauts-de-France regional health agency (ARS) announced on Saturday, December 5, three new diphtheria cases in two children and an adult from the same family in Lille. It is the third cluster detected in the Nord department since September. Authorities stress the importance of vaccination and adult booster shots.",
+            "why": "Diphtheria, now very rare in France, remains preventable by vaccination: these clusters are a reminder of the importance of adult boosters."
+          },
+          "source": "France 3 Hauts-de-France",
+          "sourceTitle": "Trois nouveaux cas de diphtérie identifiés chez deux enfants et un adulte d'une même famille à Lille",
+          "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/lille/trois-nouveaux-cas-de-diphterie-identifies-chez-deux-enfants-et-un-adulte-d-une-meme-famille-a-lille-3461465.html",
+          "lieu": {
+            "nom": "Lille",
+            "nom_en": "Lille, France",
+            "lat": 50.63,
+            "lon": 3.06,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": [
+        {
+          "title": "Le gouvernement veut 50 milliards d'euros pour adapter la France au réchauffement",
+          "summary": "La ministre de la Transition écologique, Monique Barbut, doit présenter lundi 7 décembre un plan de 50 milliards d'euros sur cinq ans pour adapter la France à un réchauffement de 4 °C. Elle conditionne ce plan à sa confirmation par la prochaine majorité.",
+          "why": "Après un été caniculaire, ce plan engage des moyens importants pour l'adaptation, mais reste suspendu au calendrier politique de 2027.",
+          "en": {
+            "title": "French government seeks €50 billion to adapt France to global warming",
+            "summary": "Ecological Transition Minister Monique Barbut is due to present on Monday, December 7, a €50 billion, five-year plan to adapt France to 4°C of warming. She has made the plan conditional on its confirmation by the next parliamentary majority.",
+            "why": "After a summer of heatwaves, the plan commits major funding to adaptation, but it remains dependent on the 2027 political calendar."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Après l'été caniculaire, le gouvernement veut mobiliser 50 milliards d'euros pour adapter la France au scénario d'un réchauffement climatique de plus de 4°C",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/apres-l-ete-caniculaire-le-gouvernement-veut-mobiliser-50-milliards-d-euros-pour-adapter-la-france-au-rechauffement-climatique_8317314.html"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Ligue 1 : Lyon s'impose 2-1 à Troyes et remonte à la 3e place",
+          "summary": "Lyon a battu Troyes 2-1 dimanche 6 décembre lors de la 13e journée de Ligue 1, grâce à Alejandro Gomes Rodríguez et Rémi Himbert. Lucas Maronnier a réduit l'écart pour Troyes. Lyon remonte provisoirement à la troisième place avec 23 points.",
+          "en": {
+            "title": "Ligue 1: Lyon win 2-1 at Troyes and climb to third",
+            "summary": "Lyon beat Troyes 2-1 on Sunday, December 6, on matchday 13 of Ligue 1, thanks to Alejandro Gomes Rodríguez and Rémi Himbert. Lucas Maronnier pulled one back for Troyes. Lyon provisionally move back up to third place with 23 points."
+          },
+          "source": "Sport News Africa",
+          "sourceTitle": "Troyes 1-2 Lyon : Gomes Rodriguez et Himbert décisifs",
+          "url": "https://sportnewsafrica.com/actualites/lyon-bat-troyes-2-1-gomes-rodriguez-et-himbert-decisifs/",
+          "lieu": {
+            "nom": "Troyes, Aube",
+            "nom_en": "Troyes, France",
+            "lat": 48.3,
+            "lon": 4.08,
+            "echelle": "ville"
+          }
+        },
+        {
+          "title": "Biathlon : les Françaises remportent le relais d'Hochfilzen",
+          "summary": "Le relais féminin français (Camille Bened, Océane Michelon, Justine Braisaz-Bouchet et Julia Simon) s'est imposé dimanche 6 décembre à Hochfilzen, en Autriche, devant la Norvège et la Suède, lors de la Coupe du monde.",
+          "en": {
+            "title": "Biathlon: French women win the Hochfilzen relay",
+            "summary": "The French women's relay team (Camille Bened, Océane Michelon, Justine Braisaz-Bouchet and Julia Simon) won in Hochfilzen, Austria, on Sunday, December 6, ahead of Norway and Sweden, in the World Cup."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Les biathlètes françaises remportent à Hochfilzen le premier relais de la saison de Coupe du monde",
+          "url": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/les-biathletes-francaises-remportent-a-hochfilzen-le-premier-relais-de-la-saison-de-coupe-du-monde_8317026.html",
+          "lieu": {
+            "nom": "Hochfilzen, Autriche",
+            "nom_en": "Hochfilzen, Austria",
+            "lat": 47.47,
+            "lon": 12.62,
+            "echelle": "ville"
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
