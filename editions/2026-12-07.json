@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07T06:10:17+01:00",
+  "une": { "key": "monde", "index": 0 },
+  "overview": [
+    "Au moins 12 personnes ont été tuées en Ukraine dans des attaques russes visant Kiev et la centrale hydroélectrique de Kaniv, sur le Dniepr.",
+    "Le Pakistan accuse les services indiens d'avoir orchestré l'attaque du projet minier de Reko Diq, où huit otages ont été tués ; l'Inde dément.",
+    "À Rome, Marine Le Pen a plaidé pour une alliance France-Italie-Espagne afin de réformer l'Union européenne.",
+    "La Banque du Japon prévoit de relever son taux directeur à 1,5 % lors de sa réunion des 17 et 18 décembre, selon l'agence Kyodo.",
+    "En Ligue 1, l'OM a battu Nice 1-0 sur un but de Pierre-Emile Højbjerg à la 90+4e et remonte à la deuxième place."
+  ],
+  "overview_en": [
+    "At least 12 people were killed in Ukraine in Russian attacks targeting Kyiv and the Kaniv hydroelectric plant on the Dnipro river.",
+    "Pakistan accuses Indian intelligence of orchestrating the attack on the Reko Diq mining project, where eight hostages were killed; India denies it.",
+    "In Rome, Marine Le Pen called for a France-Italy-Spain alliance to reform the European Union.",
+    "The Bank of Japan plans to raise its policy rate to 1.5% at its December 17-18 meeting, according to the Kyodo news agency.",
+    "In Ligue 1, Marseille beat Nice 1-0 with a 94th-minute goal from Pierre-Emile Højbjerg and climb back to second place."
+  ],
+  "chiffres": [
+    { "value": "12", "label": "morts au moins dans les attaques russes de vendredi soir et samedi en Ukraine", "value_en": "12", "label_en": "people killed at least in Russian attacks on Ukraine on Friday night and Saturday", "key": "monde" },
+    { "value": "8", "label": "otages tués lors de l'attaque du projet minier de Reko Diq, au Pakistan", "value_en": "8", "label_en": "hostages killed in the attack on the Reko Diq mining project in Pakistan", "key": "monde" },
+    { "value": "1,5 %", "label": "le taux directeur visé par la Banque du Japon, contre 1,25 % aujourd'hui", "value_en": "1.5%", "label_en": "the policy rate targeted by the Bank of Japan, up from 1.25% today", "key": "eco" },
+    { "value": "90+4e", "label": "la minute du but de Højbjerg qui offre la victoire à l'OM contre Nice", "value_en": "90+4'", "label_en": "the minute of Højbjerg's goal that gave Marseille victory over Nice", "key": "sport" }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "Ukraine : au moins 12 morts dans des frappes russes visant Kiev et un barrage",
+          "summary": "Au moins 12 personnes ont été tuées par des attaques russes dans la nuit de vendredi à samedi 5 décembre et dans la journée, selon les autorités ukrainiennes. Des missiles ont visé Kiev et la centrale hydroélectrique de Kaniv, sur le Dniepr.",
+          "why": "Viser un barrage sur le Dniepr fait peser un risque sur l'approvisionnement électrique et les populations en aval, à l'entrée de l'hiver.",
+          "en": {
+            "title": "Ukraine: at least 12 dead in Russian strikes targeting Kyiv and a dam",
+            "summary": "At least 12 people were killed by Russian attacks overnight into Saturday, December 5, and during the day, according to Ukrainian officials. Missiles targeted Kyiv and the Kaniv hydroelectric plant on the Dnipro river.",
+            "why": "Targeting a dam on the Dnipro threatens the power supply and the people living downstream as winter sets in."
+          },
+          "source": "U.S. News & World Report (Reuters)",
+          "sourceTitle": "Twelve Killed by Russian Attacks on Ukraine, Key Dam Targeted",
+          "sourceDate": "2026-12-05",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-05/four-killed-by-russian-attacks-on-ukraine-zelenskiy-says",
+          "lieu": { "nom": "Kaniv, Ukraine", "nom_en": "Kaniv, Ukraine", "lat": 49.75, "lon": 31.46, "echelle": "pays" }
+        },
+        {
+          "title": "Pakistan : Islamabad accuse l'Inde après l'attaque meurtrière de Reko Diq",
+          "summary": "Le Pakistan accuse le service de renseignement indien d'avoir orchestré l'attaque du projet minier de Reko Diq, au Baloutchistan, où des militants ont tué huit otages. L'Inde juge ces accusations « sans fondement ». Le groupe canadien Barrick a suspendu ses opérations sur le site.",
+          "en": {
+            "title": "Pakistan blames India after deadly Reko Diq attack",
+            "summary": "Pakistan accuses India's intelligence agency of orchestrating the attack on the Reko Diq mining project in Balochistan, where militants killed eight hostages. India calls the accusations \"baseless\". Canadian group Barrick has suspended operations at the site."
+          },
+          "source": "NPR",
+          "sourceTitle": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+          "sourceDate": "2026-12-06",
+          "url": "https://npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+          "lieu": { "nom": "Reko Diq, Pakistan", "nom_en": "Reko Diq, Pakistan", "lat": 29.1, "lon": 62.1, "echelle": "region" }
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "À Rome, Marine Le Pen plaide pour une alliance France-Italie-Espagne",
+          "summary": "Invitée dimanche 6 décembre du festival du parti de Giorgia Meloni à Rome, Marine Le Pen a appelé à une alliance entre la France, l'Italie et l'Espagne pour une « grande réforme politique » de l'Union européenne, qu'elle juge « technocratique ». Elle a aussi rencontré la présidente du Conseil italien.",
+          "why": "À quelques mois de la présidentielle de 2027, la candidate du RN dessine les alliances européennes qu'elle chercherait en cas de victoire.",
+          "en": {
+            "title": "In Rome, Marine Le Pen calls for a France-Italy-Spain alliance",
+            "summary": "Speaking on Sunday, December 6, at the festival of Giorgia Meloni's party in Rome, Marine Le Pen called for an alliance between France, Italy and Spain to carry out a \"major political reform\" of the European Union, which she describes as \"technocratic\". She also met the Italian prime minister.",
+            "why": "A few months before the 2027 presidential election, the far-right National Rally (RN) candidate is sketching the European alliances she would seek if she won."
+          },
+          "source": "Euronews",
+          "sourceTitle": "Invitée de Giorgia Meloni, Marine Le Pen étrille l'UE \"technocratique\" et défend une \"Renaissance\" de l'Europe",
+          "sourceDate": "2026-12-06",
+          "url": "https://fr.euronews.com/2026/12/06/invitee-de-giorgia-meloni-marine-le-pen-etrille-lue-technocratique-et-defend-une-renaissan",
+          "lieu": { "nom": "Rome, Italie", "nom_en": "Rome, Italy", "lat": 41.9, "lon": 12.5, "echelle": "ville" }
+        },
+        {
+          "title": "Affaire Quentin Deranque : le gouvernement demande la démission de Raphaël Arnault",
+          "summary": "Le porte-parole du gouvernement, Mathieu Lefèvre, a estimé dimanche 6 décembre que le député LFI Raphaël Arnault devait démissionner. Le Figaro a révélé ses échanges avec des militants mis en cause dans la mort de Quentin Deranque, militant identitaire agressé à Lyon.",
+          "en": {
+            "title": "Quentin Deranque case: government calls for Raphaël Arnault to resign",
+            "summary": "Government spokesman Mathieu Lefèvre said on Sunday, December 6, that Raphaël Arnault, an MP for the radical-left LFI party, should resign. Le Figaro revealed his exchanges with activists implicated in the death of Quentin Deranque, a far-right activist assaulted in Lyon."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Mort de Quentin Deranque : le député LFI Raphaël Arnault doit démissionner, estime le porte-parole du gouvernement",
+          "sourceDate": "2026-12-06",
+          "url": "https://www.franceinfo.fr/faits-divers/mort-de-quentin-militant-identitaire-agresse-a-lyon/mort-de-quentin-deranque-le-depute-raphael-arnault-doit-demissionner-assure-le-porte-parole-du-gouvernement_8317083.html"
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": [
+        {
+          "title": "La Banque du Japon s'apprête à relever son taux à 1,5 %",
+          "summary": "La Banque du Japon a informé le gouvernement qu'elle prévoit de relever son taux directeur de 1,25 % à 1,5 % lors de sa réunion des 17 et 18 décembre, selon l'agence Kyodo. Ce serait le niveau le plus élevé depuis 1995 et la troisième hausse de l'année.",
+          "why": "La fin de l'argent quasi gratuit au Japon peut rapatrier des capitaux japonais placés à l'étranger et peser sur les marchés obligataires, y compris en Europe.",
+          "en": {
+            "title": "Bank of Japan set to raise its rate to 1.5%",
+            "summary": "The Bank of Japan has told the government it plans to raise its policy rate from 1.25% to 1.5% at its December 17-18 meeting, according to the Kyodo news agency. It would be the highest level since 1995 and the third hike this year.",
+            "why": "The end of near-free money in Japan could draw Japanese capital invested abroad back home and weigh on bond markets, including in Europe."
+          },
+          "source": "Seoul Economic Daily",
+          "sourceTitle": "Kyodo: BOJ Tells Government It Plans Rate Hike to 1.5%",
+          "sourceDate": "2026-12-07",
+          "url": "https://en.sedaily.com/world/2026/12/07/kyodo-boj-tells-government-it-plans-rate-hike-to-15-percent",
+          "lieu": { "nom": "Tokyo, Japon", "nom_en": "Tokyo, Japan", "lat": 35.68, "lon": 139.77, "echelle": "pays" }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": []
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": [
+        {
+          "title": "Ebola en RDC : deux convoyeurs de matériel tués dans une attaque",
+          "summary": "Deux hommes qui transportaient du matériel pour la riposte contre Ebola ont été tués dans une attaque armée dans l'est de la République démocratique du Congo, a annoncé le directeur général de l'OMS, Tedros Adhanom Ghebreyesus. Selon l'OMS, les violences au Nord-Kivu et en Ituri freinent la lutte contre l'épidémie de souche Bundibugyo.",
+          "why": "Sans vaccin contre cette souche, l'accès des soignants aux malades reste le principal levier pour contenir une épidémie déclarée urgence sanitaire internationale.",
+          "en": {
+            "title": "Ebola in DR Congo: two supply workers killed in an attack",
+            "summary": "Two men carrying supplies for the Ebola response were killed in an armed attack in eastern Democratic Republic of Congo, WHO Director-General Tedros Adhanom Ghebreyesus announced. According to the WHO, violence in North Kivu and Ituri is hampering the fight against the Bundibugyo-strain outbreak.",
+            "why": "With no vaccine against this strain, health workers' access to patients remains the main way to contain an outbreak declared an international health emergency."
+          },
+          "source": "STAT (AP)",
+          "sourceTitle": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+          "sourceDate": "2026-12-06",
+          "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/",
+          "lieu": { "nom": "Est de la RDC", "nom_en": "Eastern DR Congo", "lat": 0.5, "lon": 29.2, "echelle": "region" }
+        }
+      ]
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": []
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Ligue 1 : l'OM bat Nice 1-0 au bout du temps additionnel et passe 2e",
+          "summary": "L'Olympique de Marseille a battu Nice 1-0 dimanche 6 décembre au Vélodrome, lors de la 13e journée, grâce à une frappe de Pierre-Emile Højbjerg à la 90+4e minute, validée par la VAR. L'OM remonte à la deuxième place avec 24 points, à huit longueurs du PSG.",
+          "en": {
+            "title": "Ligue 1: Marseille beat Nice 1-0 deep in stoppage time to go second",
+            "summary": "Olympique de Marseille beat Nice 1-0 on Sunday, December 6, at the Vélodrome on matchday 13, thanks to a Pierre-Emile Højbjerg strike in the 94th minute, confirmed by VAR. Marseille climb back to second place on 24 points, eight behind PSG."
+          },
+          "source": "Sport News Africa",
+          "sourceTitle": "Marseille 1-0 Nice : Højbjerg décisif à la 90+4e",
+          "sourceDate": "2026-12-06",
+          "url": "https://sportnewsafrica.com/actualites/ligue-1-hjbjerg-donne-la-victoire-a-marseille-contre-nice-a-la-904e",
+          "lieu": { "nom": "Marseille", "nom_en": "Marseille, France", "lat": 43.27, "lon": 5.4, "echelle": "ville" }
+        },
+        {
+          "title": "Euro 2028 : le groupe des Bleus dépendra de leur duel contre l'Espagne",
+          "summary": "Le tirage au sort des qualifications de l'Euro 2028 a eu lieu dimanche 6 décembre à Belfast. Le groupe de la France dépendra de son quart de finale de Ligue des nations contre l'Espagne : le vainqueur ira dans le groupe A (Tchéquie, Pologne, îles Féroé), le perdant dans le groupe B (Irlande, Macédoine du Nord, Arménie).",
+          "en": {
+            "title": "Euro 2028: France's group depends on their tie against Spain",
+            "summary": "The Euro 2028 qualifying draw took place on Sunday, December 6, in Belfast. France's group will depend on their Nations League quarter-final against Spain: the winner goes into Group A (Czechia, Poland, Faroe Islands), the loser into Group B (Republic of Ireland, North Macedonia, Armenia)."
+          },
+          "source": "UEFA",
+          "sourceTitle": "UEFA EURO 2028 qualifying draw made",
+          "sourceDate": "2026-12-06",
+          "url": "https://www.uefa.com/euro2028/news/02ac-223e575c25a1-f2bcf1856137-1000--uefa-euro-2028-qualifying-draw-made/",
+          "lieu": { "nom": "Belfast, Royaume-Uni", "nom_en": "Belfast, United Kingdom", "lat": 54.6, "lon": -5.93, "echelle": "ville" }
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
