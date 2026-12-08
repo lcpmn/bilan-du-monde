@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-08",
+  "updatedAt": "2026-12-08T07:28:13+01:00",
+  "une": { "key": "france", "index": 0 },
+  "overview": [
+    "Sébastien Lecornu a présenté lundi 7 décembre une série de mesures pour répondre à la mobilisation dans les lycées et les universités, dont l'élargissement des bourses à 100 000 étudiants supplémentaires.",
+    "Le gouvernement a dévoilé le même jour un plan de 50 milliards d'euros sur cinq ans pour adapter la France à un climat à +4 °C.",
+    "Le directeur de la CIA juge peu probable que Vladimir Poutine envisage un accord de paix en Ukraine avant le printemps.",
+    "Les exportations chinoises ont bondi de 30,2 % sur un an en novembre, et l'excédent commercial de la Chine atteint un record pour onze mois."
+  ],
+  "overview_en": [
+    "On Monday, December 7, Sébastien Lecornu presented a series of measures in response to protests in high schools and universities, including extending student grants to 100,000 more students.",
+    "The government unveiled on the same day a €50 billion, five-year plan to adapt France to a climate 4°C warmer.",
+    "The CIA director considers it unlikely that Vladimir Putin will consider a peace deal in Ukraine before spring.",
+    "Chinese exports jumped 30.2% year on year in November, and China's trade surplus reached a record for an eleven-month period."
+  ],
+  "chiffres": [
+    { "value": "100 000", "label": "étudiants supplémentaires éligibles aux bourses, selon les annonces du Premier ministre", "value_en": "100,000", "label_en": "additional students eligible for grants, under the Prime Minister's announcements", "key": "france" },
+    { "value": "50 Md€", "label": "le montant du plan d'adaptation au changement climatique sur cinq ans", "value_en": "€50bn", "label_en": "the size of the climate adaptation plan over five years", "key": "climat" },
+    { "value": "+30,2 %", "label": "la hausse sur un an des exportations chinoises en novembre", "value_en": "+30.2%", "label_en": "the year-on-year rise in Chinese exports in November", "key": "eco" },
+    { "value": "10", "label": "membres dans l'équipe nationale d'intervention envoyée au Telangana après un cas de Nipah", "value_en": "10", "label_en": "members in the national response team sent to Telangana after a Nipah case", "key": "sciences" }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "Ukraine : pour la CIA, Poutine ne cherchera pas la paix avant le printemps",
+          "summary": "Le directeur de la CIA, John Ratcliffe, estime peu probable que Vladimir Poutine envisage un accord de paix avant le printemps. Selon lui, le président russe parie sur la pression de l'hiver pour briser la résistance ukrainienne. Volodymyr Zelensky appelle Washington à revoir son approche.",
+          "why": "Ce diagnostic du renseignement américain éloigne la perspective d'un cessez-le-feu cet hiver, alors que les Européens préparent leur place dans d'éventuelles négociations.",
+          "en": {
+            "title": "Ukraine: CIA says Putin will not seek peace before spring",
+            "summary": "CIA Director John Ratcliffe considers it unlikely that Vladimir Putin will consider a peace deal before spring. In his view, the Russian president is betting on winter pressure to break Ukraine's resilience. Volodymyr Zelensky is urging Washington to rethink its approach.",
+            "why": "This US intelligence assessment pushes back the prospect of a ceasefire this winter, as Europeans prepare their role in any negotiations."
+          },
+          "source": "CNBC",
+          "sourceTitle": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+          "sourceDate": "2026-12-07",
+          "url": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html"
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "Lycées et universités : Lecornu annonce une série de mesures",
+          "summary": "Après des semaines de mobilisation et de blocages, Sébastien Lecornu a présenté lundi 7 décembre des mesures pour les lycéens et les étudiants. Les bourses seraient élargies à 100 000 étudiants supplémentaires et les classes de seconde limitées à 28 élèves. Ces mesures doivent être intégrées au projet de loi de finances 2027.",
+          "why": "Le gouvernement tente de désamorcer une contestation lycéenne et étudiante durable, avec des engagements qui dépendent du vote du budget 2027.",
+          "en": {
+            "title": "High schools and universities: Lecornu announces a series of measures",
+            "summary": "After weeks of protests and blockades, Prime Minister Sébastien Lecornu presented measures for high school and university students on Monday, December 7. Grants would be extended to 100,000 more students and first-year high school (seconde) classes capped at 28 pupils. The measures are to be included in the 2027 finance bill.",
+            "why": "The government is trying to defuse lasting protests by high school and university students, with commitments that depend on the 2027 budget being passed."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Sébastien Lecornu annonce une série de mesures pour répondre à la mobilisation dans les lycées et les universités",
+          "sourceDate": "2026-12-07",
+          "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/sebastien-lecornu-annonce-une-serie-de-mesures-pour-repondre-a-la-mobilisation-dans-les-lycees-et-les-universites_8318916.html"
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": [
+        {
+          "title": "Chine : les exportations bondissent de 30,2 % en novembre",
+          "summary": "Les exportations chinoises ont progressé de 30,2 % sur un an en novembre, selon les douanes. L'excédent commercial cumulé de janvier à novembre atteint 1 160 milliards de dollars, un record pour onze mois, qui rapproche la Chine du record annuel de 2025.",
+          "why": "Cet excédent massif risque d'accentuer les tensions commerciales avec l'Europe et les États-Unis.",
+          "en": {
+            "title": "China: exports jump 30.2% in November",
+            "summary": "Chinese exports rose 30.2% year on year in November, according to customs data. The cumulative trade surplus from January to November reached $1.16 trillion, a record for eleven months, bringing China closer to its 2025 annual record.",
+            "why": "This massive surplus risks heightening trade tensions with Europe and the United States."
+          },
+          "source": "WTOP (AP)",
+          "sourceTitle": "China’s trade surplus is on track for a record year as November exports soar",
+          "sourceDate": "2026-12-08",
+          "url": "https://wtop.com/world/2026/12/chinas-trade-surplus-edges-closer-to-last-years-record-as-november-exports-soar-30-2-from-a-year-earlier"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": [
+        {
+          "title": "La NSA envisage d'encadrer la recherche en cryptographie menée par l'IA",
+          "summary": "L'agence américaine NSA étudie des restrictions sur les travaux de cryptographie utilisant l'intelligence artificielle, selon Reuters. Parmi les options : des habilitations de sécurité pour les chercheurs concernés. Google, OpenAI et Anthropic ont suspendu ce type de recherche à la demande de l'agence.",
+          "en": {
+            "title": "NSA considers restrictions on AI-powered cryptography research",
+            "summary": "The US National Security Agency (NSA) is studying restrictions on cryptography work that uses artificial intelligence, according to Reuters. Options include security clearances for the researchers involved. Google, OpenAI and Anthropic have paused this kind of research at the agency's request."
+          },
+          "source": "The Japan Times (Reuters)",
+          "sourceTitle": "NSA weighing restrictions on AI-powered cryptography work",
+          "sourceDate": "2026-12-07",
+          "url": "https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/"
+        }
+      ]
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": [
+        {
+          "title": "Inde : alerte au virus Nipah dans l'État du Telangana",
+          "summary": "Plusieurs districts du Telangana ont été placés en alerte après un cas de virus Nipah. Le gouvernement indien a déployé une équipe nationale d'intervention de 10 membres pour appuyer l'enquête et l'endiguement.",
+          "en": {
+            "title": "India: Nipah virus alert in Telangana state",
+            "summary": "Several districts in Telangana have been placed on alert after a Nipah virus case. The Indian government has deployed a 10-member national response team to support the investigation and containment."
+          },
+          "source": "Telangana Today",
+          "sourceDate": "2026-12-06",
+          "url": "https://telanganatoday.com/telangana-on-high-alert-after-nipah-case-centre-deploys-outbreak-response-team",
+          "lieu": { "nom": "Jagtial, Inde", "nom_en": "Jagtial, India", "lat": 18.8, "lon": 78.9, "echelle": "region" }
+        }
+      ]
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": [
+        {
+          "title": "Un plan de 50 milliards pour adapter la France à un climat à +4 °C",
+          "summary": "La ministre de la Transition écologique, Monique Barbut, a présenté lundi 7 décembre un plan d'adaptation au changement climatique de 50 milliards d'euros sur cinq ans. Il prévoit notamment une aide à la pose de volets et des travaux dans les établissements scolaires, sous réserve du vote du budget.",
+          "why": "Après des étés marqués par les canicules, l'État change d'échelle sur l'adaptation, mais le financement reste suspendu au budget 2027.",
+          "en": {
+            "title": "A €50 billion plan to adapt France to a climate 4°C warmer",
+            "summary": "Ecological Transition Minister Monique Barbut presented a €50 billion, five-year climate adaptation plan on Monday, December 7. It includes support for installing shutters and works in schools, subject to the budget being passed.",
+            "why": "After summers marked by heatwaves, the state is scaling up adaptation, but funding still hinges on the 2027 budget."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Pose de volets, travaux dans les établissements scolaires… Ce qu'il faut retenir du plan à 50 milliards du gouvernement pour accélérer l'adaptation de la France à un climat à +4°C",
+          "sourceDate": "2026-12-07",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/pose-de-volets-travaux-dans-les-etablissements-scolaires-financement-ce-qu-il-faut-retenir-du-plan-du-gouvernement-pour-accelerer-l-adaptation-de-la-france-un-climat-a-4-c_8318109.html"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Ligue 1 : Lyon s'impose 2-1 à Troyes",
+          "summary": "L'Olympique lyonnais a battu Troyes 2-1 dimanche 6 décembre au stade de l'Aube, lors de la 13e journée de Ligue 1. Lyon remonte provisoirement à la troisième place, Troyes reste en position de barragiste.",
+          "en": {
+            "title": "Ligue 1: Lyon win 2-1 at Troyes",
+            "summary": "Olympique Lyonnais beat Troyes 2-1 on Sunday, December 6, at the Stade de l'Aube in Ligue 1's 13th round. Lyon move up to third for now, while Troyes stay in the relegation play-off spot."
+          },
+          "source": "Flashscore",
+          "sourceDate": "2026-12-06",
+          "url": "https://www.flashscore.com/news/ligue-1-troyes-lyon-match-report-december-06-2026/QqBIzN8r/",
+          "lieu": { "nom": "Troyes, Aube", "nom_en": "Troyes, France", "lat": 48.3, "lon": 4.08, "echelle": "ville" }
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
