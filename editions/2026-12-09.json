@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T12:17:00+01:00",
+  "une": { "key": "france", "index": 0 },
+  "overview": [
+    "Sébastien Lecornu a engagé mardi 8 décembre la responsabilité du gouvernement sur le budget de la Sécurité sociale, premier recours au 49.3 de la session budgétaire.",
+    "En Allemagne, Ulrich Siegmund est devenu mardi le premier ministre-président issu de l'AfD, élu par le parlement de Saxe-Anhalt.",
+    "Donald Trump menace de retirer des troupes américaines d'Europe, d'Ukraine et d'ailleurs si les démocrates provoquent un « shutdown ».",
+    "À Paris, la Bourse a reculé pour la troisième séance d'affilée à la veille de la décision de la Fed, plombée par Stellantis."
+  ],
+  "overview_en": [
+    "On Tuesday, December 8, Sébastien Lecornu staked his government's survival on the social security budget, the first use of Article 49.3 of the budget session.",
+    "In Germany, Ulrich Siegmund on Tuesday became the first state premier from the AfD, elected by the Saxony-Anhalt parliament.",
+    "Donald Trump threatens to pull US troops out of Europe, Ukraine and elsewhere if Democrats cause a government shutdown.",
+    "In Paris, stocks fell for a third straight session on the eve of the Fed decision, dragged down by Stellantis."
+  ],
+  "chiffres": [
+    { "value": "−5,9 %", "label": "Recul de l'action Stellantis mardi, plus forte baisse du CAC 40", "value_en": "−5.9%", "label_en": "Fall in Stellantis shares on Tuesday, the CAC 40's biggest loser", "key": "eco" },
+    { "value": "38-18", "label": "Victoire des Bleues contre les Îles Féroé à l'Euro de handball", "value_en": "38-18", "label_en": "France's win over the Faroe Islands at the women's handball Euro", "key": "sport" },
+    { "value": "7", "label": "Premières images du télescope spatial Roman dévoilées par la NASA", "value_en": "7", "label_en": "First images from the Roman Space Telescope unveiled by NASA", "key": "sciences" },
+    { "value": "4", "label": "Entreprises (OpenAI, Microsoft, Nvidia, Notion) engagées sur des standards communs pour les agents d'IA", "value_en": "4", "label_en": "Companies (OpenAI, Microsoft, Nvidia, Notion) committed to shared standards for AI agents", "key": "tech" }
+  ],
+  "categories": [
+    { "key": "monde", "name": "International", "items": [
+      {
+        "title": "L'AfD prend la tête d'un Land allemand pour la première fois",
+        "summary": "Ulrich Siegmund (AfD) a été élu mardi 8 décembre ministre-président de Saxe-Anhalt par le parlement régional, à Magdebourg. C'est la première fois que le parti d'extrême droite dirige un gouvernement régional en Allemagne.",
+        "why": "Le principal voisin de la France voit tomber, au niveau régional, le cordon sanitaire contre l'extrême droite.",
+        "en": {
+          "title": "The AfD takes charge of a German state for the first time",
+          "summary": "Ulrich Siegmund (AfD) was elected premier of Saxony-Anhalt by the state parliament in Magdeburg on Tuesday, December 8. It is the first time the far-right party has led a state government in Germany.",
+          "why": "France's main neighbour sees the firewall against the far right fall at the regional level."
+        },
+        "source": "Salzburger Nachrichten",
+        "sourceTitle": "AfD-Siegmund in Magdeburg zum Ministerpräsidenten gewählt",
+        "sourceDate": "2026-12-08",
+        "url": "https://www.sn.at/politik/weltpolitik/afd-siegmund-in-magdeburg-zum-ministerpraesidenten-gewaehlt-art-688156",
+        "lieu": { "nom": "Magdebourg, Allemagne", "nom_en": "Magdeburg, Germany", "lat": 52.13, "lon": 11.62 }
+      },
+      {
+        "title": "Trump menace de retirer des troupes en cas de « shutdown »",
+        "summary": "Donald Trump a écrit sur Truth Social que si les démocrates provoquent une paralysie budgétaire, les États-Unis devront retirer leurs troupes d'Asie, d'Europe (Ukraine et OTAN compris) et d'Afrique. Le financement de l'État fédéral arrive à échéance vendredi.",
+        "why": "La menace lie la sécurité européenne et le soutien à l'Ukraine à une bataille budgétaire américaine.",
+        "en": {
+          "title": "Trump threatens to pull troops if there is a shutdown",
+          "summary": "Donald Trump wrote on Truth Social that if Democrats force a government shutdown, the United States will have to move its troops out of Asia, Europe (including Ukraine and NATO) and Africa. Federal government funding runs out on Friday.",
+          "why": "The threat ties European security and support for Ukraine to a US budget fight."
+        },
+        "source": "CP24 (AP)",
+        "sourceTitle": "Trump threatens to cut off Ukraine, pull troops from around world if government shuts down",
+        "sourceDate": "2026-12-07",
+        "url": "https://www.cp24.com/news/world/2026/12/07/trump-threatens-to-cut-off-ukraine-pull-troops-from-around-world-if-government-shuts-down/",
+        "lieu": { "nom": "Washington, États-Unis", "nom_en": "Washington, United States", "lat": 38.9, "lon": -77.04 }
+      }
+    ] },
+    { "key": "france", "name": "France", "items": [
+      {
+        "title": "Budget de la Sécu : Lecornu dégaine un premier 49.3",
+        "summary": "Sébastien Lecornu a engagé mardi 8 décembre la responsabilité de son gouvernement sur le budget de la Sécurité sociale, en nouvelle lecture à l'Assemblée nationale. C'est le premier 49.3 d'une série attendue pour faire adopter les textes budgétaires.",
+        "why": "Le sort du gouvernement dépend désormais des motions de censure, et donc de l'attitude des oppositions.",
+        "en": {
+          "title": "Social security budget: Lecornu uses Article 49.3 for the first time",
+          "summary": "On Tuesday, December 8, Sébastien Lecornu staked his government's survival on the social security budget, at its new reading in the National Assembly, using Article 49.3 of the Constitution to pass it without a vote. It is the first in an expected series of 49.3s to get the budget bills adopted.",
+          "why": "The government's fate now hangs on no-confidence motions, and so on the opposition parties' stance."
+        },
+        "source": "Boursorama (AFP)",
+        "sourceTitle": "Budget de la Sécu : Lecornu engage la responsabilité du gouvernement, premier 49.3 d'une longue série",
+        "sourceDate": "2026-12-08",
+        "url": "https://www.boursorama.com/actualite-economique/actualites/budget-de-la-secu-lecornu-engage-la-responsabilite-du-gouvernement-premier-49-3-d-une-longue-serie-93a85518dd577095e72a3e66c3208450",
+        "lieu": { "nom": "Paris", "nom_en": "Paris, France", "lat": 48.86, "lon": 2.32 }
+      },
+      {
+        "title": "Vincent Bolloré giflé à l'ouverture de son procès pour corruption",
+        "summary": "Le milliardaire Vincent Bolloré a été giflé lundi 7 décembre en arrivant au tribunal de Paris, où s'ouvrait son procès pour corruption d'agent public étranger, lié au Togo. L'agresseur a été interpellé.",
+        "en": {
+          "title": "Vincent Bolloré slapped as his corruption trial opens",
+          "summary": "Billionaire Vincent Bolloré was slapped on Monday, December 7, as he arrived at the Paris courthouse for the opening of his trial for bribing a foreign public official, linked to Togo. The attacker was detained."
+        },
+        "source": "La DH (AFP)",
+        "sourceTitle": "Vincent Bolloré giflé en arrivant à son procès pour corruption",
+        "sourceDate": "2026-12-07",
+        "url": "https://www.dhnet.be/dernieres-depeches/2026/12/07/vincent-bollore-gifle-en-arrivant-a-son-proces-pour-corruption-ULNGNXI3RVAI7HJSF7S2TXMKQI/",
+        "lieu": { "nom": "Paris", "nom_en": "Paris, France", "lat": 48.9, "lon": 2.31 }
+      }
+    ] },
+    { "key": "eco", "name": "Économie & marchés", "items": [
+      {
+        "title": "Le CAC 40 recule pour la troisième séance avant la Fed",
+        "summary": "La Bourse de Paris a de nouveau baissé mardi 8 décembre, troisième séance de recul d'affilée, par prudence avant la décision de la Réserve fédérale américaine mercredi. Stellantis a signé la plus forte baisse de l'indice (−5,9 %).",
+        "en": {
+          "title": "The CAC 40 falls for a third session ahead of the Fed",
+          "summary": "The Paris stock market fell again on Tuesday, December 8, its third straight losing session, as investors held back before the US Federal Reserve's decision on Wednesday. Stellantis was the index's biggest loser (−5.9%)."
+        },
+        "source": "Boursorama",
+        "sourceTitle": "Le CAC 40 poursuit sa glissade à la veille de la Fed",
+        "sourceDate": "2026-12-08",
+        "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-poursuit-sa-glissade-a-la-veille-de-la-fed-66d1ec0253d91695753354c50fc248ba"
+      }
+    ] },
+    { "key": "tech", "name": "Tech & IA", "items": [
+      {
+        "title": "OpenAI, Microsoft, Nvidia et Notion veulent des agents d'IA compatibles",
+        "summary": "Les quatre entreprises ont publié lundi 7 décembre une lettre commune les engageant à des standards permettant de transférer bases de connaissances, compétences et documents d'un agent d'IA à l'autre. Elles s'appuient sur des standards existants comme MCP et invitent d'autres acteurs à rejoindre un groupe de travail.",
+        "why": "Pouvoir changer d'outil sans perdre ses données limiterait l'enfermement des utilisateurs chez un seul fournisseur.",
+        "en": {
+          "title": "OpenAI, Microsoft, Nvidia and Notion want compatible AI agents",
+          "summary": "The four companies published a joint letter on Monday, December 7, committing to standards that let users move knowledge bases, skills and documents from one AI agent to another. They build on existing standards such as MCP and invite others to join a working group.",
+          "why": "Being able to switch tools without losing one's data would reduce users' lock-in with a single provider."
+        },
+        "source": "The Next Web",
+        "sourceTitle": "OpenAI, Microsoft and Nvidia’s letter lets AI memories stay private",
+        "url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private"
+      }
+    ] },
+    { "key": "sciences", "name": "Sciences & santé", "items": [
+      {
+        "title": "Le télescope spatial Roman livre ses premières images",
+        "summary": "La NASA a dévoilé lundi 7 décembre les sept premières images du télescope spatial Nancy Grace Roman, dont la nébuleuse de la Carène et le cœur du Grand Nuage de Magellan. Les grands relevés scientifiques doivent commencer en 2027.",
+        "en": {
+          "title": "The Roman Space Telescope delivers its first images",
+          "summary": "On Monday, December 7, NASA unveiled the first seven images from the Nancy Grace Roman Space Telescope, including the Carina Nebula and the heart of the Large Magellanic Cloud. Its main science surveys are due to begin in 2027."
+        },
+        "source": "NASA",
+        "sourceDate": "2026-12-07",
+        "url": "https://nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope"
+      }
+    ] },
+    { "key": "climat", "name": "Climat & environnement", "items": [] },
+    { "key": "sport", "name": "Sport", "items": [
+      {
+        "title": "Ligue des champions : le PSG arrache le nul à Aston Villa",
+        "summary": "Le PSG a fait match nul 1-1 mardi 8 décembre sur la pelouse d'Aston Villa, grâce à une égalisation en fin de match, lors de la 6e journée. Le même soir, le FC Barcelone a battu Manchester City 2-1.",
+        "en": {
+          "title": "Champions League: PSG snatch a draw at Aston Villa",
+          "summary": "PSG drew 1-1 away at Aston Villa on Tuesday, December 8, thanks to a late equaliser, on matchday 6. The same evening, FC Barcelona beat Manchester City 2-1."
+        },
+        "source": "France 24",
+        "sourceTitle": "Ligue des champions : le PSG en petite forme à Aston Villa, le Barça gagne le choc contre City",
+        "sourceDate": "2026-12-08",
+        "url": "https://www.france24.com/fr/sports/20261208-ligue-des-champions-le-psg-en-petite-forme-%C3%A0-aston-villa-le-bar%C3%A7a-gagne-le-choc-contre-city",
+        "lieu": { "nom": "Birmingham, Royaume-Uni", "nom_en": "Birmingham, United Kingdom", "lat": 52.51, "lon": -1.88 }
+      },
+      {
+        "title": "Euro de handball : les Bleues écrasent les Îles Féroé",
+        "summary": "L'équipe de France féminine a battu les Îles Féroé 38-18 lundi 7 décembre à Katowice et s'est qualifiée pour le tour principal de l'Euro.",
+        "en": {
+          "title": "Handball Euro: France crush the Faroe Islands",
+          "summary": "The French women's team beat the Faroe Islands 38-18 in Katowice on Monday, December 7, and qualified for the Euro's main round."
+        },
+        "source": "ICI",
+        "sourceTitle": "Euro féminin de handball : les Bleues qualifiées pour le tour principal, après leur victoire face aux Îles Féroé (38-18)",
+        "sourceDate": "2026-12-07",
+        "url": "https://www.ici.fr/sports/basket-handball-volley/euro-feminin-de-handball-les-bleues-se-qualifient-pour-le-tour-principal-face-aux-iles-feroe-38-18-2438122",
+        "lieu": { "nom": "Katowice, Pologne", "nom_en": "Katowice, Poland", "lat": 50.26, "lon": 19.02 }
+      }
+    ] }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
