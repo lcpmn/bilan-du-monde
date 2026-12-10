@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-10",
+  "updatedAt": "2026-12-10T07:56:12+01:00",
+  "une": {
+    "key": "monde",
+    "index": 0
+  },
+  "overview": [
+    "En Allemagne, l'AfD Ulrich Siegmund a été élu mercredi ministre-président de Saxe-Anhalt, avec 44 voix au second tour.",
+    "La Réserve fédérale américaine a relevé ses taux d'un quart de point, à 4 %-4,25 %, à l'unanimité.",
+    "En France, le gouvernement chiffre à 7,3 milliards d'euros le coût des catastrophes naturelles en 2026, un record porté par la sécheresse.",
+    "Sébastien Lecornu a engagé mardi le 49.3 sur le budget de la Sécurité sociale, et la gauche a déposé deux motions de censure.",
+    "En Ligue des champions, Lens a battu Bodø/Glimt 4-0 et Lille s'est imposé 1-0 à Stuttgart."
+  ],
+  "overview_en": [
+    "In Germany, the AfD's Ulrich Siegmund was elected minister-president of Saxony-Anhalt on Wednesday, with 44 votes in the second round.",
+    "The US Federal Reserve raised its rates by a quarter point, to 4%-4.25%, unanimously.",
+    "In France, the government puts the cost of natural disasters in 2026 at €7.3 billion, a record driven by drought.",
+    "Prime Minister Sébastien Lecornu used Article 49.3 on Tuesday to push through the social security budget, and the left filed two no-confidence motions.",
+    "In the Champions League, Lens beat Bodø/Glimt 4-0 and Lille won 1-0 in Stuttgart."
+  ],
+  "chiffres": [
+    {
+      "value": "44",
+      "label": "Voix obtenues par Ulrich Siegmund (AfD) au second tour, pour 42 nécessaires, en Saxe-Anhalt",
+      "value_en": "44",
+      "label_en": "Votes won by Ulrich Siegmund (AfD) in the second round, 42 being needed, in Saxony-Anhalt",
+      "key": "monde"
+    },
+    {
+      "value": "4 %-4,25 %",
+      "label": "Nouvelle fourchette des taux directeurs de la Fed après une hausse d'un quart de point",
+      "value_en": "4%-4.25%",
+      "label_en": "The Fed's new policy rate range after a quarter-point hike",
+      "key": "eco"
+    },
+    {
+      "value": "7,3 Md€",
+      "label": "Coût estimé des catastrophes naturelles en France en 2026, un record",
+      "value_en": "€7.3bn",
+      "label_en": "Estimated cost of natural disasters in France in 2026, a record",
+      "key": "climat"
+    },
+    {
+      "value": "+39 %",
+      "label": "Risque d'hypertension chez les plus forts consommateurs de colorants alimentaires (NutriNet-Santé)",
+      "value_en": "+39%",
+      "label_en": "Hypertension risk among the heaviest consumers of food colourings (NutriNet-Santé study)",
+      "key": "sciences"
+    }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "L'AfD obtient pour la première fois la tête d'un Land allemand",
+          "summary": "Ulrich Siegmund (AfD) a été élu ministre-président de Saxe-Anhalt mercredi 9 décembre par le Landtag de Magdebourg. Aucun des trois candidats n'avait obtenu la majorité au premier tour ; au second, il a recueilli 44 voix, pour 42 nécessaires. Il a présenté son gouvernement dans l'après-midi.",
+          "why": "C'est la première fois que l'extrême droite dirige un Land en Allemagne, premier partenaire de la France dans l'Union européenne.",
+          "en": {
+            "title": "The AfD takes the helm of a German state for the first time",
+            "summary": "Ulrich Siegmund (AfD) was elected minister-president of Saxony-Anhalt by the state parliament in Magdeburg on Wednesday, December 9. None of the three candidates won a majority in the first round; in the second, he received 44 votes, with 42 needed. He presented his government in the afternoon.",
+            "why": "It is the first time the far right has led a German state, in France's main partner in the European Union."
+          },
+          "source": "Stuttgarter Zeitung",
+          "sourceTitle": "Liveticker zur Wahl in Sachsen-Anhalt: Woher kamen die Siegmund-Stimmen? Merz gegen Nachforschungen",
+          "sourceDate": "2026-12-09",
+          "url": "https://www.stuttgarter-zeitung.de/politik/wahl-sachsen-anhalt-ministerpraesident-liveticker-ulrich-siegmund-magdeburg-79828089.html",
+          "lieu": {
+            "nom": "Magdebourg, Allemagne",
+            "nom_en": "Magdeburg, Germany",
+            "lat": 52.13,
+            "lon": 11.63
+          }
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "Budget de la Sécu : Lecornu recourt au 49.3, la gauche dépose deux motions",
+          "summary": "Le Premier ministre Sébastien Lecornu a engagé mardi 8 décembre la responsabilité du gouvernement sur la première partie du budget 2027 de la Sécurité sociale. Les groupes de gauche ont annoncé deux motions de censure. Au total, sept recours au 49.3 sont attendus sur les textes budgétaires.",
+          "why": "Le sort du gouvernement dépend du Rassemblement national, dont l'abstention a été évoquée par Jordan Bardella.",
+          "en": {
+            "title": "Social security budget: Lecornu uses 49.3, the left files two motions",
+            "summary": "Prime Minister Sébastien Lecornu on Tuesday, December 8, staked his government's survival on the first part of the 2027 social security budget, using Article 49.3 to pass it without a vote. Left-wing groups announced two no-confidence motions. In all, seven uses of 49.3 are expected on the budget bills.",
+            "why": "The government's fate rests with the far-right Rassemblement national, whose abstention was floated by Jordan Bardella."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Budget de la Sécurité sociale : Sébastien Lecornu recourt au 49.3 et s'expose à deux motions de censure",
+          "sourceDate": "2026-12-08",
+          "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-sebastien-lecornu-recourt-au-49-3-et-s-expose-a-deux-motions-de-censure_8320752.html",
+          "lieu": {
+            "nom": "Paris",
+            "nom_en": "Paris, France",
+            "lat": 48.86,
+            "lon": 2.35
+          }
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": [
+        {
+          "title": "La Fed relève ses taux d'un quart de point, à 4 %-4,25 %",
+          "summary": "La Réserve fédérale américaine a relevé mercredi 9 décembre ses taux directeurs de 0,25 point, à une fourchette de 4 % à 4,25 %. La décision a été prise à l'unanimité, par 12 voix contre 0. Le comité juge que l'inflation « reste élevée » et que l'activité progresse à un rythme soutenu.",
+          "why": "Des taux américains plus élevés renchérissent le dollar et le crédit mondial, avec des effets sur les marchés européens.",
+          "en": {
+            "title": "The Fed raises rates by a quarter point, to 4%-4.25%",
+            "summary": "The US Federal Reserve raised its policy rates by 0.25 point on Wednesday, December 9, to a range of 4% to 4.25%. The decision was unanimous, 12 votes to 0. The committee says inflation \"remains elevated\" and that activity is growing at a strong pace.",
+            "why": "Higher US rates push up the dollar and the cost of credit worldwide, with knock-on effects for European markets."
+          },
+          "source": "Réserve fédérale américaine",
+          "sourceTitle": "Federal Reserve issues FOMC statement",
+          "sourceDate": "2026-12-09",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "lieu": {
+            "nom": "Washington, États-Unis",
+            "nom_en": "Washington, United States",
+            "lat": 38.9,
+            "lon": -77.04
+          }
+        },
+        {
+          "title": "Le CAC 40 gagne 0,79 %, Nexans chute de 20,6 %",
+          "summary": "La Bourse de Paris a clôturé mercredi 9 décembre à 8 375,78 points, en hausse de 0,79 %, avant la décision de la Fed. Nexans a reculé de 20,6 % après l'annonce du rachat du câblier mexicain Viakable. Inventiva s'est effondré de 84,6 % après le report d'une étude clé.",
+          "en": {
+            "title": "CAC 40 gains 0.79%, Nexans falls 20.6%",
+            "summary": "The Paris stock exchange closed at 8,375.78 points on Wednesday, December 9, up 0.79%, ahead of the Fed decision. Nexans fell 20.6% after announcing the purchase of Mexican cable maker Viakable. Inventiva plunged 84.6% after a key study was postponed."
+          },
+          "source": "BFM Bourse",
+          "sourceTitle": "Cac 40 : Avant le verdict de la Fed sur ses taux, le CAC 40 a repris de la hauteur",
+          "sourceDate": "2026-12-09",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-le-verdict-de-la-fed-sur-ses-taux-le-cac-40-a-repris-de-la-hauteur-1175309.html"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": []
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": [
+        {
+          "title": "Colorants et contaminants alimentaires associés à l'hypertension",
+          "summary": "Deux études de la cohorte NutriNet-Santé (Inserm) lient certaines substances de l'alimentation à des risques cardiovasculaires. Chez 112 395 adultes, les plus forts consommateurs de colorants ont un risque d'hypertension accru de 39 %. Une seconde étude associe certains contaminants, comme l'acrylamide, à l'hypertension et au diabète de type 2 ; il s'agit d'associations, pas de liens de cause à effet.",
+          "why": "Ces résultats nourrissent le débat sur une réglementation plus stricte des additifs alimentaires.",
+          "en": {
+            "title": "Food colourings and contaminants linked to high blood pressure",
+            "summary": "Two studies from France's NutriNet-Santé cohort (Inserm) link certain food substances to cardiovascular risks. Among 112,395 adults, the heaviest consumers of colourings had a 39% higher risk of hypertension. A second study associates some contaminants, such as acrylamide, with hypertension and type 2 diabetes; these are associations, not proven cause and effect.",
+            "why": "The findings feed the debate on stricter regulation of food additives."
+          },
+          "source": "Futura Sciences",
+          "sourceTitle": "Hypertension, diabète, maladies cardiovasculaires : deux études françaises pointent des substances présentes dans nos aliments",
+          "sourceDate": "2026-12-08",
+          "url": "https://www.futura-sciences.com/sante/actualites/additif-alimentaire-hypertension-diabete-maladies-cardiovasculaires-deux-etudes-francaises-pointent-substances-presentes-nos-aliments-139985/"
+        }
+      ]
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": [
+        {
+          "title": "Catastrophes naturelles : un coût record de 7,3 milliards d'euros en 2026",
+          "summary": "Le coût des catastrophes naturelles en France est estimé à 7,3 milliards d'euros en 2026, a annoncé mercredi 9 décembre Roland Lescure, d'après les données de la Caisse centrale de réassurance. C'est près du double du précédent record, établi en 2022, en raison surtout de la sécheresse. Les assureurs anticipent des hausses de 5 % à 7 % des primes d'assurance habitation.",
+          "why": "Cette facture se répercutera sur les contrats d'assurance des ménages dès 2027.",
+          "en": {
+            "title": "Natural disasters: a record €7.3 billion bill in 2026",
+            "summary": "The cost of natural disasters in France is estimated at €7.3 billion in 2026, Roland Lescure announced on Wednesday, December 9, based on data from the state reinsurer CCR. That is nearly twice the previous record, set in 2022, mainly because of drought. Insurers expect home insurance premiums to rise by 5% to 7%.",
+            "why": "The bill will feed through to households' insurance contracts from 2027."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Le coût des catastrophes naturelles en France estimé à 7,3 milliards d'euros en 2026, un \"record\", annonce le gouvernement",
+          "sourceDate": "2026-12-09",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/l-impact-des-catastrophes-naturelles-estime-a-7-3-milliards-d-euros-en-2026-un-record-annonce-le-gouvernement_8321862.html",
+          "lieu": {
+            "nom": "France",
+            "nom_en": "France",
+            "lat": 46.6,
+            "lon": 2.4,
+            "echelle": "pays"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Ligue des champions : Lens et Lille gagnent, le Real s'impose à Arsenal",
+          "summary": "Lors de la 6e journée, mercredi 9 décembre, Lens a battu Bodø/Glimt 4-0 et Lille s'est imposé 1-0 à Stuttgart. Le Real Madrid a gagné 4-2 à Arsenal, et Porto 2-1 à Liverpool.",
+          "en": {
+            "title": "Champions League: Lens and Lille win, Real triumph at Arsenal",
+            "summary": "On matchday 6, Wednesday, December 9, Lens beat Bodø/Glimt 4-0 and Lille won 1-0 in Stuttgart. Real Madrid won 4-2 at Arsenal, and Porto 2-1 at Liverpool."
+          },
+          "source": "Africa Top Sports",
+          "sourceTitle": "Ligue des champions UEFA : le Real Madrid fait tomber Arsenal, Porto renverse Liverpool, les résultats de ce mercredi",
+          "sourceDate": "2026-12-09",
+          "url": "https://africatopsports.com/football/ligue-des-champions-uefa-le-real-madrid-fait-tomber-arsenal-porto-renverse-liverpool-les-resultats-de-ce-mercredi/"
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
