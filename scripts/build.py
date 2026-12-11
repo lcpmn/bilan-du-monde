@@ -29,6 +29,8 @@ SITE_URL = "https://lcpmn.github.io/bilan-du-monde/"
 REPO_URL = "https://github.com/lcpmn/bilan-du-monde"
 SITE_NAME = "Bilan du monde"
 # Preuve de propriété pour Google Search Console (publique par nature, ce n'est pas un secret).
+# Compteur de visites GoatCounter (sans cookies) : code du compte, vide = désactivé.
+GOATCOUNTER = ""
 GOOGLE_VERIFICATION = "cUCzmjX2mB9QhqoviMd8fNPRZPCvZ6I0MRR_UIoaKqo"
 PARIS = ZoneInfo("Europe/Paris")
 PARIS_LAT, PARIS_LON = 48.8566, 2.3522
@@ -273,6 +275,13 @@ def ld_json(obj):
     txt = json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     return f'\n<script type="application/ld+json">{txt}</script>'
 
+def goatcounter():
+    """Compteur de visites sans cookies ni données personnelles (https://www.goatcounter.com)."""
+    if not GOATCOUNTER:
+        return ""
+    return (f'\n<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" '
+            'async src="https://gc.zgo.at/count.js"></script>')
+
 def head(L, title, desc, path, og_type="website", og_image=None, og_alt=SITE_NAME, alt_paths=None, extra="", ld=None):
     root = depth_root(path)
     canonical = SITE_URL + path
@@ -314,7 +323,7 @@ def head(L, title, desc, path, og_type="website", og_image=None, og_alt=SITE_NAM
 <link rel="stylesheet" href="{FONTS}">
 <link rel="stylesheet" href="{root}assets/style.css">
 <script>try{{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>{extra}{"".join(ld_json(x) for x in ld or [])}
-<script src="{root}assets/app.js" defer></script>
+<script src="{root}assets/app.js" defer></script>{goatcounter()}
 </head>
 <body>
 <a class="skip" href="#contenu">{L.s['skip']}</a>
