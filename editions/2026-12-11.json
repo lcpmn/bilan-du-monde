@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-11T11:48:32+01:00",
+  "une": { "key": "france", "index": 0 },
+  "overview": [
+    "L'Assemblée nationale a rejeté vendredi 11 décembre la motion de censure de la gauche contre le gouvernement Lecornu, déposée après le 49.3 sur le budget de la Sécurité sociale.",
+    "Une seconde motion, déposée par les socialistes, était soumise au vote dans la foulée.",
+    "En Colombie, quatre suspects ont été arrêtés après l'attaque au drone qui a visé le président Abelardo de la Espriella à Pasto.",
+    "À Paris, le CAC 40 a reculé de 1,4 % jeudi, plombé par Wall Street et les craintes sur l'IA, tandis que Broadcom a annoncé un chiffre d'affaires trimestriel en hausse de 97 %."
+  ],
+  "overview_en": [
+    "France's National Assembly on Friday, December 11, rejected the left's no-confidence motion against the Lecornu government, tabled after it forced the social security budget through with Article 49.3.",
+    "A second motion, tabled by the Socialists, was put to a vote immediately afterwards.",
+    "In Colombia, four suspects were arrested after the drone attack that targeted President Abelardo de la Espriella in Pasto.",
+    "In Paris, the CAC 40 fell 1.4% on Thursday, weighed down by Wall Street and AI worries, while Broadcom reported quarterly revenue up 97%."
+  ],
+  "chiffres": [
+    { "value": "125", "label": "députés ont voté la première motion de censure, loin des 288 voix requises", "value_en": "125", "label_en": "MPs voted for the first no-confidence motion, far short of the 288 needed", "key": "france" },
+    { "value": "4", "label": "suspects arrêtés après l'attaque au drone visant le président colombien", "value_en": "4", "label_en": "suspects arrested after the drone attack targeting Colombia's president", "key": "monde" },
+    { "value": "−1,4 %", "label": "recul du CAC 40 jeudi 10 décembre", "value_en": "−1.4%", "label_en": "fall in the CAC 40 on Thursday, December 10", "key": "eco" },
+    { "value": "35,44 Md$", "label": "chiffre d'affaires trimestriel record de Broadcom, en hausse de 97 %", "value_en": "$35.44bn", "label_en": "Broadcom's record quarterly revenue, up 97%", "key": "tech" }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "Colombie : quatre suspects arrêtés après l'attaque au drone visant le président",
+          "summary": "Un drone explosif a visé mercredi 9 décembre l'hélicoptère du président Abelardo de la Espriella à Pasto, dans le sud-ouest du pays ; le chef de l'État est sorti indemne. Les autorités ont annoncé jeudi l'arrestation de quatre suspects.",
+          "en": {
+            "title": "Colombia: four suspects arrested after drone attack targeting the president",
+            "summary": "An explosive drone targeted President Abelardo de la Espriella's helicopter in Pasto, in the south-west of the country, on Wednesday, December 9; the head of state was unhurt. The authorities announced the arrest of four suspects on Thursday."
+          },
+          "source": "Ouest-France",
+          "sourceTitle": "En Colombie, quatre suspects ont été arrêtés après l’attaque au drone visant le président Abelardo de la Espriella",
+          "url": "https://www.ouest-france.fr/monde/colombie/en-colombie-quatre-suspects-ont-ete-arretes-apres-lattaque-au-drone-visant-le-president-abelardo-de-la-espriella-ed358d7c-b62f-4aec-9168-347de03f5ce5",
+          "lieu": { "nom": "Pasto, Colombie", "nom_en": "Pasto, Colombia", "lat": 1.21, "lon": -77.28 }
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "Budget de la Sécu : la motion de censure de LFI rejetée par les députés",
+          "summary": "L'Assemblée nationale a rejeté vendredi 11 décembre la motion de censure déposée par les insoumis, les écologistes et les communistes après le 49.3 de Sébastien Lecornu. Elle n'a recueilli que 125 voix, loin des 288 nécessaires. Une seconde motion, déposée par les socialistes, était ensuite soumise au vote.",
+          "why": "Le sort du gouvernement et l'adoption du budget de la Sécurité sociale dépendent de ces votes, et d'autres 49.3 sont attendus d'ici la fin de l'année.",
+          "en": {
+            "title": "Social security budget: France Insoumise's no-confidence motion rejected",
+            "summary": "The National Assembly on Friday, December 11, rejected the no-confidence motion tabled by the hard-left France Insoumise (LFI), the Greens and the Communists after Prime Minister Sébastien Lecornu used Article 49.3 to pass the bill without a vote. It won only 125 votes, far short of the 288 needed. A second motion, tabled by the Socialists, was then put to a vote.",
+            "why": "The government's survival and the passage of the social security budget hinge on these votes, and further uses of Article 49.3 are expected before the end of the year."
+          },
+          "source": "ICI",
+          "sourceTitle": "Budget : la première motion de censure déposée par LFI rejetée par les députés",
+          "sourceDate": "2026-12-11",
+          "url": "https://www.ici.fr/infos/politique/budget-la-premiere-motion-de-censure-deposee-par-lfi-rejetee-par-les-deputes-8845705?at_locale=91",
+          "lieu": { "nom": "Paris", "nom_en": "Paris, France", "lat": 48.86, "lon": 2.32 }
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": [
+        {
+          "title": "Le CAC 40 recule de 1,4 %, plombé par Wall Street et les craintes sur l'IA",
+          "summary": "La Bourse de Paris a terminé en baisse de 1,4 % jeudi 10 décembre, à 8 260,81 points. Le repli des valeurs technologiques à Wall Street et les inquiétudes liées à l'intelligence artificielle ont pesé sur la cote.",
+          "en": {
+            "title": "CAC 40 falls 1.4%, dragged down by Wall Street and AI worries",
+            "summary": "The Paris stock exchange closed down 1.4% on Thursday, December 10, at 8,260.81 points. A tech sell-off on Wall Street and concerns about artificial intelligence weighed on the market."
+          },
+          "source": "BFM Bourse",
+          "sourceTitle": "Cac 40 : Plombé par Wall Street et les craintes sur l'IA, le CAC 40 recule de 1,4%",
+          "sourceDate": "2026-12-10",
+          "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-wall-street-et-les-craintes-sur-l-ia-le-cac-40-recule-de-14-1175408.html",
+          "lieu": { "nom": "Paris", "nom_en": "Paris, France", "lat": 48.87, "lon": 2.34 }
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": [
+        {
+          "title": "Porté par l'IA, Broadcom affiche un chiffre d'affaires en hausse de 97 %",
+          "summary": "Le fabricant américain de puces Broadcom a annoncé mercredi 9 décembre un chiffre d'affaires record de 35,44 milliards de dollars pour son quatrième trimestre, en hausse de 97 % sur un an, grâce à la demande de puces pour l'IA. Il prévoit environ 38,7 milliards de dollars au trimestre suivant.",
+          "why": "Ces résultats montrent que la course aux infrastructures d'IA continue d'enrichir les fournisseurs de puces, au moment où les marchés s'inquiètent d'une bulle.",
+          "en": {
+            "title": "Driven by AI, Broadcom posts 97% revenue growth",
+            "summary": "US chipmaker Broadcom on Wednesday, December 9, reported record fourth-quarter revenue of $35.44 billion, up 97% year on year, on the back of demand for AI chips. It expects about $38.7 billion in the following quarter.",
+            "why": "The results show the race to build AI infrastructure is still enriching chip suppliers, just as markets worry about a bubble."
+          },
+          "source": "The Star (Xinhua)",
+          "sourceTitle": "Broadcom quarterly revenue surges 97 pct on strong AI chip demand",
+          "sourceDate": "2026-12-10",
+          "url": "https://www.thestar.com.my/news/world/2026/12/10/broadcom-quarterly-revenue-surges-97-pct-on-strong-ai-chip-demand"
+        }
+      ]
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": []
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": []
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Ligue Europa : Lyon accroché par l'Union Saint-Gilloise, Rennes s'impose",
+          "summary": "Jeudi 10 décembre, Lyon a été rejoint dans le temps additionnel par l'Union Saint-Gilloise (2-2) au Groupama Stadium. Rennes, mené à la pause, a battu le Dinamo Zagreb (2-1) au Roazhon Park.",
+          "en": {
+            "title": "Europa League: Lyon held by Union Saint-Gilloise, Rennes win",
+            "summary": "On Thursday, December 10, Lyon conceded a stoppage-time equaliser to Union Saint-Gilloise (2-2) at the Groupama Stadium. Rennes, trailing at half-time, beat Dinamo Zagreb (2-1) at Roazhon Park."
+          },
+          "source": "RDS",
+          "sourceTitle": "Ligue Europa : Lyon fait du surplace, Rennes fait un pas vers la qualification",
+          "url": "https://www.rds.ca/soccer/article/lyon-fait-du-surplace-rennes-fait-un-pas-vers-la-qualification/"
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
