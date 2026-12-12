@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12T14:47:58+01:00",
+  "une": {
+    "key": "monde",
+    "index": 0
+  },
+  "overview": [
+    "Gadi Eisenkot est devenu jeudi 10 décembre le Premier ministre d'Israël, après un vote de confiance de la Knesset (58 voix contre 50) qui met fin à l'ère Netanyahu.",
+    "En France, les deux motions de censure de la gauche sur le budget de la Sécurité sociale ont été rejetées vendredi, le RN ne les ayant pas votées ; Sébastien Lecornu a aussitôt engagé un nouveau 49.3.",
+    "La Bulgarie et le Danemark bloquent encore le 22e paquet de sanctions de l'UE contre la Russie.",
+    "Selon Copernicus, la température mondiale a dépassé pour la première fois de 2 °C le niveau préindustriel sur un mois, en novembre 2026.",
+    "Aux Maldives, l'état de catastrophe a été déclaré à l'approche du cyclone Kaani, le premier à menacer l'archipel depuis près de 150 ans."
+  ],
+  "overview_en": [
+    "Gadi Eisenkot became Israel's prime minister on Thursday, December 10, after a 58–50 Knesset confidence vote that ends the Netanyahu era.",
+    "In France, the left's two no-confidence motions over the social security budget were defeated on Friday, as the far-right RN did not back them; Prime Minister Sébastien Lecornu immediately invoked Article 49.3 again.",
+    "Bulgaria and Denmark are still holding up the EU's 22nd package of sanctions against Russia.",
+    "According to Copernicus, global temperatures exceeded pre-industrial levels by more than 2°C over a full month for the first time, in November 2026.",
+    "In the Maldives, a state of disaster was declared as Cyclone Kaani approached, the first cyclone to threaten the archipelago in nearly 150 years."
+  ],
+  "chiffres": [
+    {
+      "value": "58-50",
+      "label": "Le score du vote de confiance qui a fait de Gadi Eisenkot le Premier ministre d'Israël",
+      "value_en": "58–50",
+      "label_en": "The confidence vote that made Gadi Eisenkot Israel's prime minister",
+      "key": "monde"
+    },
+    {
+      "value": "172",
+      "label": "Voix recueillies par la motion de censure socialiste, loin des 288 nécessaires",
+      "value_en": "172",
+      "label_en": "Votes won by the Socialist no-confidence motion, far short of the 288 needed",
+      "key": "france"
+    },
+    {
+      "value": "2 °C",
+      "label": "Le seuil de réchauffement dépassé pour la première fois sur un mois, en novembre 2026",
+      "value_en": "2°C",
+      "label_en": "The warming threshold exceeded over a full month for the first time, in November 2026",
+      "key": "climat"
+    },
+    {
+      "value": "150 ans",
+      "label": "Près d'un siècle et demi sans cyclone aux Maldives avant Kaani",
+      "value_en": "150 years",
+      "label_en": "Nearly a century and a half without a cyclone in the Maldives before Kaani",
+      "key": "climat"
+    }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "Gadi Eisenkot devient Premier ministre d'Israël, Netanyahu écarté",
+          "summary": "La Knesset a approuvé jeudi 10 décembre le gouvernement de Gadi Eisenkot par 58 voix contre 50. Le chef du parti Yashar devient le 15e Premier ministre d'Israël et remplace Benjamin Netanyahu, au pouvoir depuis fin 2022.",
+          "why": "Ce changement de dirigeant en Israël peut modifier la politique du pays au Proche-Orient, un dossier suivi de près par la diplomatie française.",
+          "en": {
+            "title": "Gadi Eisenkot becomes Israel's prime minister, ousting Netanyahu",
+            "summary": "On Thursday, December 10, the Knesset approved Gadi Eisenkot's government by 58 votes to 50. The Yashar party leader becomes Israel's 15th prime minister, replacing Benjamin Netanyahu, who had been in office since late 2022.",
+            "why": "This change of leader in Israel could reshape the country's Middle East policy, an issue closely watched by French diplomacy."
+          },
+          "source": "The Times of Israel",
+          "sourceDate": "2026-12-10",
+          "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
+          "lieu": {
+            "nom": "Jérusalem",
+            "nom_en": "Jerusalem",
+            "lat": 31.8,
+            "lon": 35.2,
+            "echelle": "pays"
+          }
+        },
+        {
+          "title": "Sanctions contre la Russie : la Bulgarie et le Danemark bloquent l'UE",
+          "summary": "La Bulgarie et le Danemark sont les derniers pays à retenir le 22e paquet de sanctions européennes contre la Russie. Sofia conteste notamment les mesures visant le sport, tandis que Copenhague juge le texte trop timide sur les visas des touristes russes.",
+          "why": "Sans unanimité des Vingt-Sept, la pression économique européenne sur Moscou ne peut pas être renforcée.",
+          "en": {
+            "title": "Russia sanctions: Bulgaria and Denmark hold up the EU",
+            "summary": "Bulgaria and Denmark are the last countries holding back the EU's 22nd package of sanctions against Russia. Sofia objects in particular to measures targeting sport, while Copenhagen considers the text too weak on visas for Russian tourists.",
+            "why": "Without unanimity among the 27 member states, European economic pressure on Moscow cannot be stepped up."
+          },
+          "source": "Euronews",
+          "sourceTitle": "Bulgaria and Denmark hold up new EU sanctions package against Russia",
+          "sourceDate": "2026-12-10",
+          "url": "https://euronews.com/2026/12/10/bulgaria-and-denmark-hold-up-new-eu-sanctions-package-against-russia",
+          "lieu": {
+            "nom": "Bruxelles, Belgique",
+            "nom_en": "Brussels, Belgium",
+            "lat": 50.85,
+            "lon": 4.35
+          }
+        },
+        {
+          "title": "Navi Pillay reçoit le prix Nobel de la paix à Oslo",
+          "summary": "La juriste sud-africaine Navi Pillay a reçu jeudi 10 décembre le prix Nobel de la paix 2026 à l'hôtel de ville d'Oslo. Ancienne haut-commissaire de l'ONU aux droits de l'homme, elle est récompensée pour son action en faveur de la paix et du droit international.",
+          "en": {
+            "title": "Navi Pillay receives the Nobel Peace Prize in Oslo",
+            "summary": "South African jurist Navi Pillay received the 2026 Nobel Peace Prize at Oslo City Hall on Thursday, December 10. A former UN High Commissioner for Human Rights, she was honoured for her work for peace and international law."
+          },
+          "source": "Euronews",
+          "sourceTitle": "La Sud-Africaine Navi Pillay reçoit le prix Nobel de la paix 2026 à Oslo",
+          "sourceDate": "2026-12-10",
+          "url": "https://fr.euronews.com/2026/12/10/la-sud-africaine-navi-pillay-recoit-le-prix-nobel-de-la-paix-2026-a-oslo",
+          "lieu": {
+            "nom": "Oslo, Norvège",
+            "nom_en": "Oslo, Norway",
+            "lat": 59.91,
+            "lon": 10.75
+          }
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "Budget de la Sécu : Lecornu survit à deux motions de censure",
+          "summary": "Vendredi 11 décembre, la motion de La France insoumise a recueilli 125 voix et celle des socialistes 172, loin des 288 nécessaires. Le RN ne les a pas votées. Sébastien Lecornu a aussitôt engagé un nouveau 49.3, sur la partie recettes du budget de la Sécurité sociale.",
+          "why": "Le gouvernement se rapproche de l'adoption du budget de la Sécurité sociale, mais reste à la merci d'un changement de position du RN.",
+          "en": {
+            "title": "Social security budget: Lecornu survives two no-confidence motions",
+            "summary": "On Friday, December 11, the motion tabled by the hard-left La France insoumise won 125 votes and the Socialists' motion 172, far short of the 288 needed. The far-right RN did not vote for them. Prime Minister Sébastien Lecornu immediately invoked Article 49.3 again, on the revenue part of the social security budget.",
+            "why": "The government is moving closer to passing the social security budget, but remains at the mercy of a shift in the RN's position."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "Le gouvernement Lecornu surmonte deux premières motions de censure sur le budget de la Sécurité sociale, l'examen se poursuit",
+          "sourceDate": "2026-12-11",
+          "url": "https://www.franceinfo.fr/economie/budget/le-gouvernement-lecornu-surmonte-deux-premieres-motions-de-censure-sur-le-budget-de-la-securite-sociale-l-examen-se-poursuit_8324778.html",
+          "lieu": {
+            "nom": "Paris",
+            "nom_en": "Paris, France",
+            "lat": 48.86,
+            "lon": 2.32,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": []
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": [
+        {
+          "title": "Nscale met en pause le chantier d'un centre de données pour Anthropic",
+          "summary": "Le groupe Nscale, soutenu par Nvidia, suspend temporairement la construction de son campus d'IA en Virginie-Occidentale, destiné à Anthropic, faute de financement bouclé.",
+          "why": "Ce coup d'arrêt illustre les difficultés de financement des grands projets d'infrastructures d'IA, qui pèsent sur les marchés.",
+          "en": {
+            "title": "Nscale pauses work on a data center for Anthropic",
+            "summary": "Nvidia-backed Nscale is temporarily halting construction of its AI campus in West Virginia, built for Anthropic, because its financing has not been secured.",
+            "why": "The halt highlights the funding difficulties facing large AI infrastructure projects, which are weighing on markets."
+          },
+          "source": "TechCrunch",
+          "sourceTitle": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+          "sourceDate": "2026-12-10",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "lieu": {
+            "nom": "Virginie-Occidentale, États-Unis",
+            "nom_en": "West Virginia, United States",
+            "lat": 38.6,
+            "lon": -80.6,
+            "echelle": "region"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": []
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": [
+        {
+          "title": "Novembre 2026 : le réchauffement dépasse 2 °C pour la première fois",
+          "summary": "Selon le service européen Copernicus, la température moyenne mondiale de novembre 2026 a dépassé de plus de 2 °C le niveau préindustriel, une première pour un mois entier. L'année 2026 est en passe de devenir la plus chaude jamais mesurée.",
+          "why": "Le seuil de 2 °C est la limite haute fixée par l'accord de Paris, même si un seul mois ne suffit pas à le considérer comme franchi.",
+          "en": {
+            "title": "November 2026: warming exceeds 2°C for the first time",
+            "summary": "According to the EU's Copernicus service, the global average temperature in November 2026 was more than 2°C above the pre-industrial level, a first for a full month. 2026 is on course to be the hottest year on record.",
+            "why": "The 2°C threshold is the upper limit set by the Paris Agreement, even though a single month is not enough to consider it crossed."
+          },
+          "source": "Al Jazeera",
+          "sourceTitle": "Global temperatures exceed 2 degrees for first time on record",
+          "sourceDate": "2026-12-10",
+          "url": "https://www.aljazeera.com/amp/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record"
+        },
+        {
+          "title": "Les Maldives en état de catastrophe face au cyclone Kaani",
+          "summary": "Le président des Maldives a déclaré l'état de catastrophe à l'approche du cyclone Kaani, le premier à menacer l'archipel depuis près de 150 ans. Les activités touristiques en mer ont été suspendues.",
+          "en": {
+            "title": "Maldives declares state of disaster as Cyclone Kaani nears",
+            "summary": "The Maldives' president declared a state of disaster as Cyclone Kaani approached, the first cyclone to threaten the archipelago in nearly 150 years. Tourist activities at sea have been suspended."
+          },
+          "source": "Free Malaysia Today",
+          "sourceTitle": "Maldives braces for first cyclone in nearly 150 years",
+          "sourceDate": "2026-12-10",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/maldives-braces-for-first-cyclone-in-nearly-150-years",
+          "lieu": {
+            "nom": "Malé, Maldives",
+            "nom_en": "Malé, Maldives",
+            "lat": 4.18,
+            "lon": 73.51,
+            "echelle": "pays"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Ligue 1 : Toulouse accroché à Auxerre (1-1)",
+          "summary": "En ouverture de la 14e journée, vendredi 11 décembre, Toulouse a concédé le nul à Auxerre. Ismaïl Diallo avait ouvert le score à la 49e minute avant un but contre son camp toulousain à la 79e.",
+          "en": {
+            "title": "Ligue 1: Toulouse held to a draw at Auxerre (1-1)",
+            "summary": "Opening the 14th round on Friday, December 11, Toulouse were held to a draw at Auxerre. Ismaïl Diallo had put them ahead in the 49th minute before a Toulouse own goal in the 79th."
+          },
+          "source": "Bénin Web TV",
+          "sourceTitle": "Ligue 1 : Toulouse laisse échapper la victoire à Auxerre",
+          "sourceDate": "2026-12-11",
+          "url": "https://beninwebtv.com/ligue-1-auxerre-toulouse-diallo-decembre-2026/",
+          "lieu": {
+            "nom": "Auxerre, Yonne",
+            "nom_en": "Auxerre, France",
+            "lat": 47.8,
+            "lon": 3.57,
+            "echelle": "ville"
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
