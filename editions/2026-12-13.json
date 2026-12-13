@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-13T13:58:40+01:00",
+  "une": {
+    "key": "monde",
+    "index": 0
+  },
+  "overview": [
+    "En Serbie, l'explosion d'une usine d'explosifs à Barič, près de Belgrade, a fait au moins 11 morts et plus de 1 700 blessés samedi.",
+    "Carles Puigdemont a été accueilli au Parlement de Catalogne à Barcelone, de retour en Espagne après neuf ans en Belgique.",
+    "En France, les adhérents des Écologistes ont approuvé à 67 % l'accord avec LFI : Marine Tondelier renonce à la présidentielle et le parti soutiendra Jean-Luc Mélenchon.",
+    "OpenAI a lancé son nouveau modèle phare, GPT-6.3 Astra, et l'État du Maryland a décrété l'état d'urgence après des cyberattaques.",
+    "En Ligue 1, le PSG a battu le Paris FC 2-0 ; en Champions Cup, Toulouse s'est imposé 28-7 à Johannesburg."
+  ],
+  "overview_en": [
+    "In Serbia, an explosion at an explosives factory in Barič, near Belgrade, killed at least 11 people and injured more than 1,700 on Saturday.",
+    "Carles Puigdemont was welcomed at the Catalan Parliament in Barcelona, back in Spain after nine years in Belgium.",
+    "In France, members of Les Écologistes (the Greens) approved the deal with La France insoumise (LFI) by 67%: Marine Tondelier is dropping her presidential bid and the party will back Jean-Luc Mélenchon.",
+    "OpenAI launched its new flagship model, GPT-6.3 Astra, and the US state of Maryland declared a state of emergency after cyberattacks.",
+    "In Ligue 1, PSG beat Paris FC 2-0; in the Champions Cup, Toulouse won 28-7 in Johannesburg."
+  ],
+  "chiffres": [
+    {
+      "value": "1 700+",
+      "label": "blessés dans l'explosion de l'usine d'explosifs de Barič, en Serbie",
+      "value_en": "1,700+",
+      "label_en": "people injured in the blast at the Barič explosives factory in Serbia",
+      "key": "monde"
+    },
+    {
+      "value": "67 %",
+      "label": "des voix des adhérents écologistes pour l'accord avec LFI",
+      "value_en": "67%",
+      "label_en": "of Green party members' votes in favour of the deal with LFI",
+      "key": "france"
+    },
+    {
+      "value": "−4,6 %",
+      "label": "pour TotalEnergies vendredi, plus forte baisse du CAC 40",
+      "value_en": "−4.6%",
+      "label_en": "for TotalEnergies on Friday, the CAC 40's biggest faller",
+      "key": "eco"
+    },
+    {
+      "value": "83 %",
+      "label": "de risque de décès en moins avec le Kindosys, selon la FDA",
+      "value_en": "83%",
+      "label_en": "lower risk of death with Kindosys, according to the FDA",
+      "key": "sciences"
+    }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "Serbie : l'explosion d'une usine d'explosifs fait au moins 11 morts",
+          "summary": "Une forte explosion a détruit samedi 12 décembre une usine d'explosifs à Barič, près de Belgrade. Le bilan est d'au moins 11 morts et de plus de 1 700 blessés. La cause de l'explosion n'est pas encore connue.",
+          "why": "Ce bilan très lourd, en Europe, relance la question de la sécurité des sites industriels sensibles.",
+          "en": {
+            "title": "Serbia: explosives factory blast kills at least 11",
+            "summary": "A powerful explosion destroyed an explosives factory in Barič, near Belgrade, on Saturday 12 December. At least 11 people were killed and more than 1,700 injured. The cause of the blast is not yet known.",
+            "why": "This very heavy toll, in Europe, raises again the question of safety at sensitive industrial sites."
+          },
+          "source": "PBS NewsHour",
+          "sourceTitle": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,700",
+          "sourceDate": "2026-12-12",
+          "url": "https://www.pbs.org/newshour/world/huge-blast-levels-serbian-explosives-factory-killing-at-least-11-and-injuring-over-1700",
+          "lieu": {
+            "nom": "Barič, Serbie",
+            "nom_en": "Barič, Serbia",
+            "lat": 44.65,
+            "lon": 20.26,
+            "echelle": "proche"
+          }
+        },
+        {
+          "title": "Carles Puigdemont accueilli au Parlement de Catalogne",
+          "summary": "L'ancien président catalan Carles Puigdemont est arrivé samedi 12 décembre peu avant midi au Parlement de Catalogne, à Barcelone, entouré de partisans et d'environ 500 maires et élus locaux. Il revenait en Espagne après neuf ans en Belgique. Un acte institutionnel puis un discours en plein air étaient prévus.",
+          "why": "Le retour de l'ancien dirigeant indépendantiste relance le débat sur l'avenir de la Catalogne, région voisine de la France.",
+          "en": {
+            "title": "Carles Puigdemont welcomed at the Catalan Parliament",
+            "summary": "Former Catalan president Carles Puigdemont arrived at the Catalan Parliament in Barcelona shortly before noon on Saturday 12 December, surrounded by supporters and some 500 mayors and local councillors. He was returning to Spain after nine years in Belgium. An institutional ceremony and an open-air speech were planned.",
+            "why": "The return of the former pro-independence leader revives the debate on the future of Catalonia, which borders France."
+          },
+          "source": "Infobae (EFE)",
+          "sourceTitle": "Puigdemont llega al Parlament arropado por sus fieles y medio millar de alcaldes y ediles",
+          "sourceDate": "2026-12-12",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/12/puigdemont-llega-al-parlament-arropado-por-sus-fieles-y-medio-millar-de-alcaldes-y-ediles/",
+          "lieu": {
+            "nom": "Barcelone, Espagne",
+            "nom_en": "Barcelona, Spain",
+            "lat": 41.39,
+            "lon": 2.19
+          }
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "Présidentielle : les Écologistes votent à 67 % pour soutenir Mélenchon",
+          "summary": "Les adhérents des Écologistes ont approuvé dimanche 13 décembre, à 67 % des voix, l'accord de coalition signé avec La France insoumise. Marine Tondelier retire sa candidature à la présidentielle de 2027 et le parti soutiendra Jean-Luc Mélenchon.",
+          "why": "La gauche réduit son nombre de candidats à quelques mois de la présidentielle, au prix de divisions internes chez les écologistes.",
+          "en": {
+            "title": "Presidential race: Greens vote 67% to back Mélenchon",
+            "summary": "Members of Les Écologistes (the Greens) on Sunday 13 December approved, with 67% of the vote, the coalition agreement signed with La France insoumise (LFI). Marine Tondelier is withdrawing from the 2027 presidential race and the party will back Jean-Luc Mélenchon.",
+            "why": "The left is cutting its number of candidates months before the presidential election, at the cost of internal divisions among the Greens."
+          },
+          "source": "France 24",
+          "sourceTitle": "Présidentielle 2027 : les Écologistes choisissent à 67 % de soutenir Jean-Luc Mélenchon",
+          "sourceDate": "2026-12-13",
+          "url": "https://www.france24.com/fr/france/20261213-pr%C3%A9sidentielle-2027-les-%C3%A9cologistes-choisissent-67-soutenir-jean-luc-m%C3%A9lenchon-abandon-marine-tondelier"
+        },
+        {
+          "title": "Budget 2027 : Lecornu engage un 49.3 sur la partie recettes",
+          "summary": "Sébastien Lecornu a engagé la responsabilité de son gouvernement, par l'article 49.3, sur la partie recettes du projet de loi de finances pour 2027, sur fond de bras de fer avec le Rassemblement national.",
+          "en": {
+            "title": "2027 budget: Lecornu uses Article 49.3 on the revenue section",
+            "summary": "Prime Minister Sébastien Lecornu staked his government's survival on the revenue section of the 2027 budget bill, using Article 49.3 of the Constitution to pass it without a vote, amid a standoff with the far-right Rassemblement national."
+          },
+          "source": "MoneyVox",
+          "url": "https://www.moneyvox.fr/impot/actualites/111687/budget-2027-lecornu-degaine-un-493-sur-la-partie-recettes-du-plf-au-coeur-un-bras-de-fer-avec-le-rn"
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": [
+        {
+          "title": "Le CAC 40 finit la semaine en baisse, les pétrolières reculent",
+          "summary": "La Bourse de Paris a terminé vendredi 11 décembre en recul de 0,37 %, à 8 230,29 points. TotalEnergies a perdu 4,6 %, Viridien 6,6 % et Maurel et Prom 5,8 %.",
+          "en": {
+            "title": "CAC 40 ends the week lower as oil stocks fall",
+            "summary": "The Paris stock exchange closed down 0.37% at 8,230.29 points on Friday 11 December. TotalEnergies lost 4.6%, Viridien 6.6% and Maurel et Prom 5.8%."
+          },
+          "source": "ABC Bourse",
+          "sourceTitle": "L'Europe achève la semaine dans le rouge, les pétrolières au tapis",
+          "sourceDate": "2026-12-11",
+          "url": "https://www.abcbourse.com/marches/l-europe-acheve-la-semaine-dans-le-rouge-les-petrolieres-au-tapis_707532"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": [
+        {
+          "title": "OpenAI lance GPT-6.3 Astra, son nouveau modèle phare",
+          "summary": "OpenAI a lancé vendredi 11 décembre GPT-6.3 Astra, son nouveau modèle phare, dans ChatGPT et Codex pour les abonnés payants et via son API. Il arrive environ un mois après GPT-6.2, critiqué pour ses performances.",
+          "why": "Le rythme rapide des nouveaux modèles d'IA change en continu les outils utilisés par les entreprises et le public.",
+          "en": {
+            "title": "OpenAI launches GPT-6.3 Astra, its new flagship model",
+            "summary": "On Friday 11 December OpenAI launched GPT-6.3 Astra, its new flagship model, in ChatGPT and Codex for paying subscribers and through its API. It comes about a month after GPT-6.2, which was criticised for its performance.",
+            "why": "The fast pace of new AI models keeps changing the tools used by businesses and the public."
+          },
+          "source": "Fortune",
+          "sourceTitle": "OpenAI launches new flagship model GPT-6.3 Astra",
+          "sourceDate": "2026-12-11",
+          "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+        },
+        {
+          "title": "Cyberattaques : le Maryland décrète l'état d'urgence",
+          "summary": "Le gouverneur du Maryland, Wes Moore, a décrété vendredi 11 décembre l'état d'urgence après des cyberattaques qui ont mis hors service le portail d'assurance chômage de l'État. C'est le premier État américain à le faire face à des attaques contre ses administrations.",
+          "en": {
+            "title": "Cyberattacks: Maryland declares a state of emergency",
+            "summary": "Maryland Governor Wes Moore declared a state of emergency on Friday 11 December after cyberattacks knocked the state's unemployment insurance portal offline. It is the first US state to do so in response to attacks on its government agencies."
+          },
+          "source": "Anchorage Daily News (AP)",
+          "sourceTitle": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+          "sourceDate": "2026-12-11",
+          "url": "https://www.adn.com/nation-world/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+          "lieu": {
+            "nom": "Maryland, États-Unis",
+            "nom_en": "Maryland, United States",
+            "lat": 39.0,
+            "lon": -76.7,
+            "echelle": "region"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": [
+        {
+          "title": "Feu vert américain au premier traitement d'une maladie rare de l'énergie cellulaire",
+          "summary": "L'Agence américaine du médicament (FDA) a autorisé vendredi 11 décembre le Kindosys (dichloroacétate de sodium), premier traitement du déficit primaire en pyruvate déshydrogénase, une maladie rare qui touche surtout les enfants. Selon la FDA, les patients traités avaient un risque de décès inférieur d'environ 83 % sur trois ans et demi, par rapport à des patients comparables non traités.",
+          "en": {
+            "title": "US approves first treatment for a rare cellular energy disease",
+            "summary": "The US Food and Drug Administration (FDA) on Friday 11 December approved Kindosys (sodium dichloroacetate), the first treatment for primary pyruvate dehydrogenase complex deficiency, a rare disease that mainly affects children. According to the FDA, treated patients had about an 83% lower risk of death over three and a half years than comparable untreated patients."
+          },
+          "source": "FDA",
+          "sourceTitle": "FDA Approves First Treatment for Primary Pyruvate Dehydrogenase Complex Deficiency",
+          "sourceDate": "2026-12-11",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency"
+        }
+      ]
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": [
+        {
+          "title": "La loi sur l'adaptation au changement climatique publiée au Journal officiel",
+          "summary": "La loi du 11 décembre 2026 visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance a été publiée au Journal officiel du 12 décembre. Elle inscrit dans le code de l'environnement le plan national d'adaptation et la trajectoire de réchauffement de référence, que les plans climat locaux devront prendre en compte.",
+          "why": "Les collectivités devront désormais se préparer à un climat nettement plus chaud, ce qui touchera l'urbanisme et l'assurance.",
+          "en": {
+            "title": "Climate adaptation law published in France's Official Journal",
+            "summary": "The law of 11 December 2026 recognising a national climate change adaptation policy and adapting insurance mechanisms was published in the Journal officiel (Official Journal) on 12 December. It writes the national adaptation plan and the reference warming trajectory into the environment code, and local climate plans will have to take them into account.",
+            "why": "Local authorities will now have to prepare for a much warmer climate, which will affect urban planning and insurance."
+          },
+          "source": "Landot & associés",
+          "sourceTitle": "Adaptation au climat : la loi du 11 décembre 2026 fait entrer le +4 °C dans les PCAET, les PPR, les ventes de terrains… et les contrats d’assurance des collectivités",
+          "sourceDate": "2026-12-12",
+          "url": "https://blog.landot-avocats.net/2026/12/12/adaptation-au-climat-la-loi-du-11-decembre-2026-fait-entrer-le-4-c-dans-les-pcaet-les-ppr-les-ventes-de-terrains-et-les-contrats-dassurance-des-collectivites/"
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Ligue 1 : le PSG remporte le derby contre le Paris FC (2-0)",
+          "summary": "Le PSG a battu le Paris FC 2-0 samedi 12 décembre au Parc des Princes, lors de la 14e journée de Ligue 1. Vitinha a ouvert le score sur penalty avant un but de Quentin Ndjantou avant la pause.",
+          "en": {
+            "title": "Ligue 1: PSG win the derby against Paris FC (2-0)",
+            "summary": "PSG beat Paris FC 2-0 at the Parc des Princes on Saturday 12 December, in round 14 of Ligue 1. Vitinha opened the scoring from the penalty spot before Quentin Ndjantou scored before half-time."
+          },
+          "source": "ESPN",
+          "sourceDate": "2026-12-12",
+          "url": "https://www.espn.co.uk/football/report/_/gameId/401876370",
+          "lieu": {
+            "nom": "Paris",
+            "nom_en": "Paris, France",
+            "lat": 48.84,
+            "lon": 2.25
+          }
+        },
+        {
+          "title": "Ligue 1 : Lens s'impose à Nice (2-1)",
+          "summary": "Lens a battu Nice 2-1 samedi 12 décembre grâce à Florian Sotoca et Samson Baidoo ; Jonathan Clauss a réduit l'écart pour Nice. C'est la première victoire de Lens à Nice depuis 20 ans.",
+          "en": {
+            "title": "Ligue 1: Lens win at Nice (2-1)",
+            "summary": "Lens beat Nice 2-1 on Saturday 12 December thanks to Florian Sotoca and Samson Baidoo; Jonathan Clauss pulled one back for Nice. It is Lens's first win in Nice in 20 years."
+          },
+          "source": "Flashscore",
+          "sourceTitle": "Ligue 1: Nice vs Lens match report",
+          "sourceDate": "2026-12-12",
+          "url": "https://www.flashscore.com/news/nice-lens-ligue-1-report-december-12-2026/vLnxmNLq/",
+          "lieu": {
+            "nom": "Nice",
+            "nom_en": "Nice, France",
+            "lat": 43.7,
+            "lon": 7.27
+          }
+        },
+        {
+          "title": "Champions Cup : Toulouse s'impose 28-7 chez les Lions",
+          "summary": "Le Stade toulousain a battu les Lions 28-7 à Johannesburg samedi 12 décembre, avec le bonus offensif. Montpellier et Clermont ont été battus par les Bulls et Leicester, tandis que La Rochelle s'est imposé chez les Saracens.",
+          "en": {
+            "title": "Champions Cup: Toulouse win 28-7 against the Lions",
+            "summary": "Stade Toulousain beat the Lions 28-7 in Johannesburg on Saturday 12 December, with a try bonus point. Montpellier and Clermont were beaten by the Bulls and Leicester, while La Rochelle won away at Saracens."
+          },
+          "source": "France 24 (AFP)",
+          "sourceTitle": "Champions Cup : Toulouse frappe fort à Johannesburg, Montpellier et Clermont défaits",
+          "sourceDate": "2026-12-12",
+          "url": "https://www.france24.com/fr/info-en-continu/20261212-champions-cup-toulouse-frappe-fort-%C3%A0-johannesburg-montpellier-et-clermont-d%C3%A9faits",
+          "lieu": {
+            "nom": "Johannesburg, Afrique du Sud",
+            "nom_en": "Johannesburg, South Africa",
+            "lat": -26.2,
+            "lon": 28.04
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
