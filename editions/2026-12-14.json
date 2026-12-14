@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T12:19:12+01:00",
+  "une": {
+    "key": "monde",
+    "index": 0
+  },
+  "overview": [
+    "Le sommet du G20 s'ouvre lundi 14 décembre au golf de Donald Trump à Doral, près de Miami, sans Volodymyr Zelensky et avec Vladimir Poutine en visioconférence.",
+    "En France, 67 % des adhérents écologistes ont approuvé l'accord de coalition avec La France insoumise pour 2027.",
+    "L'Équateur a décrété l'état d'urgence pour trois mois face aux pluies liées à El Niño, qui ont fait 63 morts depuis fin août.",
+    "Les marchés européens abordent une semaine de décisions de la BCE, de la Banque d'Angleterre et de la Banque du Japon.",
+    "En Champions Cup, Bordeaux-Bègles et le Racing 92 ont gagné dimanche avec le bonus offensif pour l'UBB."
+  ],
+  "overview_en": [
+    "The G20 summit opens on Monday, December 14, at Donald Trump's golf resort in Doral, near Miami, without Volodymyr Zelensky and with Vladimir Putin joining by video.",
+    "In France, 67% of members of Les Écologistes (the Greens) approved the coalition deal with La France insoumise (LFI) for 2027.",
+    "Ecuador declared a three-month state of emergency over El Niño rains, which have killed 63 people since late August.",
+    "European markets head into a week of decisions from the ECB, the Bank of England and the Bank of Japan.",
+    "In the Champions Cup, Bordeaux-Bègles and Racing 92 won on Sunday, with a bonus point for UBB."
+  ],
+  "chiffres": [
+    {
+      "value": "67 %",
+      "label": "des adhérents écologistes ont approuvé l'accord avec LFI",
+      "value_en": "67%",
+      "label_en": "of Green party members approved the deal with LFI",
+      "key": "france"
+    },
+    {
+      "value": "95",
+      "label": "circonscriptions législatives réservées aux Écologistes dans l'accord",
+      "value_en": "95",
+      "label_en": "parliamentary constituencies reserved for the Greens under the deal",
+      "key": "france"
+    },
+    {
+      "value": "63",
+      "label": "morts en Équateur depuis fin août à cause des pluies liées à El Niño",
+      "value_en": "63",
+      "label_en": "deaths in Ecuador since late August from El Niño rains",
+      "key": "climat"
+    },
+    {
+      "value": "52-24",
+      "label": "victoire du Racing 92 sur Gloucester en Champions Cup",
+      "value_en": "52-24",
+      "label_en": "Racing 92's Champions Cup win over Gloucester",
+      "key": "sport"
+    }
+  ],
+  "categories": [
+    {
+      "key": "monde",
+      "name": "International",
+      "items": [
+        {
+          "title": "Le G20 s'ouvre à Doral, Poutine en visio et Zelensky absent",
+          "summary": "Donald Trump accueille lundi 14 et mardi 15 décembre le sommet du G20 dans son golf de Doral, près de Miami. Vladimir Poutine doit y participer par visioconférence, Volodymyr Zelensky n'est pas invité. Un dîner avec Xi Jinping est prévu.",
+          "why": "Ce sommet se tient en pleine guerre en Ukraine, un dossier central pour la sécurité européenne, et sans le président ukrainien.",
+          "en": {
+            "title": "G20 opens in Doral, with Putin on video and Zelensky absent",
+            "summary": "Donald Trump hosts the G20 summit on Monday, December 14, and Tuesday, December 15, at his golf resort in Doral, near Miami. Vladimir Putin is due to take part by video link; Volodymyr Zelensky has not been invited. A dinner with Xi Jinping is planned.",
+            "why": "The summit takes place amid the war in Ukraine, a central issue for European security, and without Ukraine's president."
+          },
+          "source": "France 24",
+          "sourceTitle": "Trump’s G20 to feature Putin on ‘Zoom’, dinner with Xi – and no Zelensky",
+          "sourceDate": "2026-12-13",
+          "url": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky",
+          "lieu": {
+            "nom": "Doral, États-Unis",
+            "nom_en": "Doral, United States",
+            "lat": 25.82,
+            "lon": -80.36,
+            "echelle": "ville"
+          }
+        }
+      ]
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "items": [
+        {
+          "title": "Présidentielle : 67 % des écologistes valident l'accord avec LFI",
+          "summary": "Les adhérents des Écologistes ont approuvé dimanche 13 décembre, à 67 %, l'accord de coalition conclu avec La France insoumise. Marine Tondelier renonce à se présenter en 2027 au profit de Jean-Luc Mélenchon, et l'accord réserve 95 circonscriptions aux écologistes pour les législatives.",
+          "why": "L'accord redessine la gauche à l'approche de la présidentielle de 2027 et fixe déjà le partage des législatives.",
+          "en": {
+            "title": "Presidential race: 67% of Greens back the deal with LFI",
+            "summary": "Members of Les Écologistes (the Greens) approved the coalition deal with La France insoumise (LFI) by 67% on Sunday, December 13. Marine Tondelier gives up running in 2027 in favour of Jean-Luc Mélenchon, and the deal reserves 95 constituencies for the Greens in the parliamentary elections.",
+            "why": "The deal reshapes the left ahead of the 2027 presidential election and already sets the split for the parliamentary elections."
+          },
+          "source": "Public Sénat",
+          "sourceTitle": "Présidentielle : 67% des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon",
+          "sourceDate": "2026-12-13",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
+        }
+      ]
+    },
+    {
+      "key": "eco",
+      "name": "Économie & marchés",
+      "items": [
+        {
+          "title": "Semaine chargée pour les banques centrales, l'Europe prudente",
+          "summary": "Les Bourses européennes abordent lundi 14 décembre une semaine dominée par les décisions de la BCE, de la Banque d'Angleterre et de la Banque du Japon, attendues jeudi et vendredi. Les marchés anticipent des hausses de taux.",
+          "en": {
+            "title": "Busy week for central banks as Europe treads carefully",
+            "summary": "European stock markets start a week on Monday, December 14, dominated by decisions from the ECB, the Bank of England and the Bank of Japan, due on Thursday and Friday. Markets expect rate hikes."
+          },
+          "source": "Boursorama (Reuters)",
+          "sourceTitle": "L'Europe vue sur de faibles variations avant une semaine chargée pour les banques centrales",
+          "sourceDate": "2026-12-14",
+          "url": "https://www.boursorama.com/bourse/actualites/l-europe-vue-sur-de-faibles-variations-avant-une-semaine-chargee-pour-les-banques-centrales-f88d5a6f239bbe52e0a73a41f09759bb"
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "name": "Tech & IA",
+      "items": []
+    },
+    {
+      "key": "sciences",
+      "name": "Sciences & santé",
+      "items": []
+    },
+    {
+      "key": "climat",
+      "name": "Climat & environnement",
+      "items": [
+        {
+          "title": "L'Équateur décrète trois mois d'état d'urgence face à El Niño",
+          "summary": "L'Équateur a décrété dimanche 13 décembre l'état d'urgence pour trois mois face aux pluies et inondations liées à El Niño. Depuis fin août, 63 personnes sont mortes et environ 123 000 ont été affectées, selon le Secrétariat national de gestion des risques. La fin de l'année scolaire est avancée au 8 janvier.",
+          "why": "L'épisode El Niño en cours illustre la multiplication des événements extrêmes qui pèsent sur les pays les plus exposés.",
+          "en": {
+            "title": "Ecuador declares three-month state of emergency over El Niño",
+            "summary": "Ecuador declared a three-month state of emergency on Sunday, December 13, over rains and floods linked to El Niño. Since late August, 63 people have died and about 123,000 have been affected, according to the National Risk Management Secretariat. The end of the school year has been brought forward to January 8.",
+            "why": "The current El Niño episode illustrates the growing number of extreme events weighing on the most exposed countries."
+          },
+          "source": "franceinfo",
+          "sourceTitle": "L'Equateur déclare l'état d'urgence face aux fortes pluies et inondations liées à El Niño",
+          "sourceDate": "2026-12-13",
+          "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/l-equateur-declare-l-etat-d-urgence-face-aux-fortes-pluies-et-inondations-liees-a-el-nino_8328303.html",
+          "lieu": {
+            "nom": "Équateur",
+            "nom_en": "Ecuador",
+            "lat": -1.8,
+            "lon": -78.2,
+            "echelle": "pays"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sport",
+      "name": "Sport",
+      "items": [
+        {
+          "title": "Champions Cup : le Racing 92 écrase Gloucester 52-24",
+          "summary": "Le Racing 92 a largement battu Gloucester (52-24) dimanche 13 décembre lors de la 2e journée de Champions Cup, face à une équipe anglaise remaniée. Les Franciliens restent dans la course à la phase finale.",
+          "en": {
+            "title": "Champions Cup: Racing 92 crush Gloucester 52-24",
+            "summary": "Racing 92 beat Gloucester 52-24 on Sunday, December 13, in the second round of the Champions Cup, against a much-changed English side. The Paris-area club stay in the race for the knockout stage."
+          },
+          "source": "Ouest-France",
+          "sourceTitle": "Champions Cup. Le Racing 92 s’impose facilement face à Gloucester et reste dans la course à la phase finale",
+          "sourceDate": "2026-12-13",
+          "url": "https://www.ouest-france.fr/sport/rugby/coupe-d-europe/champions-cup-le-racing-92-simpose-facilement-face-a-gloucester-et-reste-dans-la-course-a-la-phase-finale-a8073cd4-f72c-11f1-a42a-9e0dd52ecb90",
+          "lieu": {
+            "nom": "Nanterre, Hauts-de-Seine",
+            "nom_en": "Nanterre, France",
+            "lat": 48.9,
+            "lon": 2.2,
+            "echelle": "ville"
+          }
+        },
+        {
+          "title": "Champions Cup : l'UBB bat les Stormers avec le bonus",
+          "summary": "Bordeaux-Bègles a battu les Stormers 31-17 dimanche 13 décembre et pris le bonus offensif. Les doubles champions d'Europe remontent à la deuxième place de leur poule, un point derrière le Munster.",
+          "en": {
+            "title": "Champions Cup: UBB beat the Stormers with a bonus point",
+            "summary": "Bordeaux-Bègles beat the Stormers 31-17 on Sunday, December 13, and earned a try bonus point. The two-time European champions move up to second in their pool, one point behind Munster."
+          },
+          "source": "ICI (France Bleu)",
+          "sourceTitle": "Champions Cup - \"On a su trouver l'énergie pour prendre le bonus\" : mission accomplie pour l'UBB face aux Stormers",
+          "sourceDate": "2026-12-13",
+          "url": "https://www.ici.fr/nouvelle-aquitaine/gironde-33/bordeaux/champions-cup-on-a-su-trouver-l-energie-pour-prendre-le-bonus-mission-accomplie-pour-l-ubb-face-aux-stormers-9221104",
+          "lieu": {
+            "nom": "Bordeaux, Gironde",
+            "nom_en": "Bordeaux, France",
+            "lat": 44.84,
+            "lon": -0.58,
+            "echelle": "ville"
+          }
+        }
+      ]
+    }
+  ],
+  "note": "Résumé rédigé automatiquement à partir d'articles de presse publiés dans les dernières 24 à 48 heures. Chaque sujet renvoie à l'article d'origine : vérifiez-y les points importants.",
+  "note_en": "Summary written automatically from press articles published in the last 24 to 48 hours. Every story links to the original article: check the key points there."
+}
